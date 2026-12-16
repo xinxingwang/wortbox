@@ -1,0 +1,386 @@
+{
+  "kind": "historical-word-index-not-original-source",
+  "note": "依據使用者保留的第1–4單元詞彙與日期清單重建；未取得原始 lessons.js，因此未提供原版例句、四格表或測驗。",
+  "units": [
+    {
+      "unit": 1,
+      "days": [
+        {
+          "date": "2026-11-12",
+          "day": 1,
+          "nouns": [
+            "der Lehrer",
+            "die Schule",
+            "das Kind",
+            "der Freund",
+            "die Hausaufgabe"
+          ],
+          "verbs": [
+            "gehen",
+            "machen",
+            "lernen",
+            "essen",
+            "sprechen"
+          ]
+        },
+        {
+          "date": "2026-11-13",
+          "day": 2,
+          "nouns": [
+            "der Tisch",
+            "das Buch",
+            "die Mutter",
+            "der Apfel",
+            "das Haus"
+          ],
+          "verbs": [
+            "sein",
+            "haben",
+            "kommen",
+            "trinken",
+            "spielen"
+          ]
+        },
+        {
+          "date": "2026-11-14",
+          "day": 3,
+          "nouns": [
+            "der Vater",
+            "die Schwester",
+            "der Stuhl",
+            "die Tasche",
+            "der Hund"
+          ],
+          "verbs": [
+            "fahren",
+            "sehen",
+            "kaufen",
+            "schlafen",
+            "laufen"
+          ]
+        },
+        {
+          "date": "2026-11-15",
+          "day": 4,
+          "nouns": [
+            "das Wasser",
+            "die Tür",
+            "das Fenster",
+            "der Bruder",
+            "die Zeit"
+          ],
+          "verbs": [
+            "lesen",
+            "schreiben",
+            "helfen",
+            "brauchen",
+            "finden"
+          ]
+        },
+        {
+          "date": "2026-11-16",
+          "day": 5,
+          "nouns": [
+            "die Familie",
+            "der Tag",
+            "das Zimmer",
+            "der Ball",
+            "die Frage"
+          ],
+          "verbs": [
+            "wohnen",
+            "fragen",
+            "antworten",
+            "geben",
+            "nehmen"
+          ]
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "days": [
+        {
+          "date": "2026-11-19",
+          "day": 1,
+          "nouns": [
+            "der Bus",
+            "die Straße",
+            "das Fahrrad",
+            "der Stift",
+            "das Heft"
+          ],
+          "verbs": [
+            "hören",
+            "warten",
+            "öffnen",
+            "treffen",
+            "tragen"
+          ]
+        },
+        {
+          "date": "2026-11-20",
+          "day": 2,
+          "nouns": [
+            "die Milch",
+            "das Brot",
+            "die Banane",
+            "der Computer",
+            "die Uhr"
+          ],
+          "verbs": [
+            "kochen",
+            "arbeiten",
+            "suchen",
+            "bezahlen",
+            "sitzen"
+          ]
+        },
+        {
+          "date": "2026-11-21",
+          "day": 3,
+          "nouns": [
+            "das Bett",
+            "der Schrank",
+            "die Jacke",
+            "der Schuh",
+            "die Küche"
+          ],
+          "verbs": [
+            "stehen",
+            "liegen",
+            "waschen",
+            "bleiben",
+            "schließen"
+          ]
+        },
+        {
+          "date": "2026-11-22",
+          "day": 4,
+          "nouns": [
+            "die Tomate",
+            "die Karotte",
+            "das Glas",
+            "der Teller",
+            "der Löffel"
+          ],
+          "verbs": [
+            "schneiden",
+            "stellen",
+            "putzen",
+            "teilen",
+            "packen"
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "day": 5,
+          "nouns": [
+            "die Zitrone",
+            "der Kürbis",
+            "die Zwiebel",
+            "die Gabel",
+            "das Messer"
+          ],
+          "verbs": [
+            "spülen",
+            "schälen",
+            "gießen",
+            "rühren",
+            "probieren"
+          ]
+        }
+      ]
+    },
+    {
+      "unit": 3,
+      "days": [
+        {
+          "date": "2026-11-26",
+          "day": 1,
+          "nouns": [
+            "das Klassenzimmer",
+            "der Schüler",
+            "die Tafel",
+            "der Bleistift",
+            "der Radiergummi"
+          ],
+          "verbs": [
+            "verstehen",
+            "erklären",
+            "üben",
+            "zeigen",
+            "vergessen"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "day": 2,
+          "nouns": [
+            "der Fußball",
+            "der Park",
+            "das Schwimmbad",
+            "das Wochenende",
+            "die Musik"
+          ],
+          "verbs": [
+            "schwimmen",
+            "springen",
+            "tanzen",
+            "singen",
+            "gewinnen"
+          ]
+        },
+        {
+          "date": "2026-11-28",
+          "day": 3,
+          "nouns": [
+            "der Supermarkt",
+            "das Geld",
+            "der Bahnhof",
+            "der Zug",
+            "die Fahrkarte"
+          ],
+          "verbs": [
+            "verkaufen",
+            "kosten",
+            "schenken",
+            "verlieren",
+            "besuchen"
+          ]
+        },
+        {
+          "date": "2026-11-29",
+          "day": 4,
+          "nouns": [
+            "der Kopf",
+            "die Hand",
+            "der Fuß",
+            "das Auge",
+            "der Arzt"
+          ],
+          "verbs": [
+            "können",
+            "müssen",
+            "wollen",
+            "lachen",
+            "weinen"
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "day": 5,
+          "nouns": [
+            "der Wald",
+            "der Baum",
+            "der Berg",
+            "der Schnee",
+            "die Sonne"
+          ],
+          "verbs": [
+            "schneien",
+            "regnen",
+            "scheinen",
+            "wandern",
+            "klettern"
+          ]
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "days": [
+        {
+          "date": "2026-12-03",
+          "day": 1,
+          "nouns": [
+            "die Hose",
+            "das T-Shirt",
+            "die Mütze",
+            "das Geschäft",
+            "der Preis"
+          ],
+          "verbs": [
+            "anziehen",
+            "ausziehen",
+            "passen",
+            "gefallen",
+            "bestellen"
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "day": 2,
+          "nouns": [
+            "die Ampel",
+            "die Brücke",
+            "der Unfall",
+            "die Polizei",
+            "die Kreuzung"
+          ],
+          "verbs": [
+            "halten",
+            "überqueren",
+            "abbiegen",
+            "bremsen",
+            "fallen"
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "day": 3,
+          "nouns": [
+            "der Hals",
+            "das Fieber",
+            "die Spritze",
+            "die Apotheke",
+            "das Pflaster"
+          ],
+          "verbs": [
+            "husten",
+            "niesen",
+            "untersuchen",
+            "sich ausruhen",
+            "messen"
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "day": 4,
+          "nouns": [
+            "die Schublade",
+            "der Vorhang",
+            "der Eimer",
+            "das Handtuch",
+            "der Staubsauger"
+          ],
+          "verbs": [
+            "kehren",
+            "wischen",
+            "reparieren",
+            "falten",
+            "aufhängen"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "day": 5,
+          "nouns": [
+            "der Schal",
+            "die Kerze",
+            "der Schlitten",
+            "der Handschuh",
+            "der Weihnachtsbaum"
+          ],
+          "verbs": [
+            "schmücken",
+            "frieren",
+            "einpacken",
+            "anzünden",
+            "schmelzen"
+          ]
+        }
+      ]
+    }
+  ]
+}
