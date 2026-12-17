@@ -97,7 +97,8 @@ function showWordMatches(value){
  const exactSaved=saved.some(c=>normWord(c.word)===normWord(q));
  const learnedHTML=found.length?found.slice(0,30).map(x=>'<div class="foundWord"><strong lang="de">'+esc(x.word)+'</strong>　'+esc(x.meaning)+'<p class="searchHint">第'+x.unit+'單元 · 第'+x.day+'天 · '+esc(x.date)+'</p><a class="back" href="'+x.href+'">直接開啟原課程 →</a></div>').join('')+(found.length>30?'<p class="searchHint">結果較多，請輸入更完整的詞。</p>':''):'<p class="searchHint">沒有符合的已學課程。</p>';
  const savedHTML=saved.map(x=>'<div class="foundWord"><strong lang="de">'+esc(x.word)+'</strong>　'+esc(x.meaning||'（尚未填寫中文意思）')+'<p class="searchHint">個人新詞卡 · 尚未列入正式課程</p>'+(x.example?'<p lang="de">'+esc(x.example)+'</p>':'')+'<button type="button" class="editNewWord" data-word="'+esc(x.word)+'">查看／編輯詞卡</button></div>').join('');
- const candidate=(!exactLearned&&!exactSaved)?'<div class="newWordCard"><strong lang="de">'+esc(q)+'</strong><p class="searchHint">尚未作為完整詞條收錄在已學課程或個人詞卡中。</p><button id="makeWordCard" type="button">查詞典並建立新詞卡</button></div>':'';
+ const candidate=(!found.length&&!exactSaved)?'<div class="newWordCard"><strong lang="de">'+esc(q)+'</strong><p class="searchHint">尚未作為完整詞條收錄在已學課程或個人詞卡中。</p><button id="makeWordCard" type="button">查詞典並建立新詞卡</button></div>':'';
+ if(found.length){target.innerHTML='<section class="searchGroup searchLearned" aria-label="已學過的單字"><h3>✓ 已學過 <small>('+found.length+')</small></h3>'+learnedHTML+'</section>';return}
  target.innerHTML='<section class="searchGroup searchLearned" aria-label="已學過的單字"><h3>✓ 已學過 <small>('+found.length+')</small></h3>'+learnedHTML+'</section><section class="searchGroup searchUnlearned" aria-label="未學過的單字"><h3>＋ 未學過／個人新詞卡 <small>('+saved.length+')</small></h3>'+(savedHTML||'<p class="searchHint">沒有符合的個人新詞卡。</p>')+candidate+'<div id="newWordPanel"></div></section>';
  const button=document.getElementById('makeWordCard');
  if(button)button.addEventListener('click',()=>createWordCard(q));
