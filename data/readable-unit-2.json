@@ -1,0 +1,733 @@
+{
+  "unit": 2,
+  "updated": "2026-12-17",
+  "source": "data/original-unit-2.json",
+  "status": "逐詞還原的閱讀版，原始檔保留；罕見詞形改以註解呈現",
+  "lessons": [
+    {
+      "unit": 2,
+      "day": 1,
+      "date": "2026-11-19",
+      "title": "第 1 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "der Bus",
+          "meaning": "公車",
+          "example": "Ich fahre mit dem Bus zur Schule.",
+          "zh": "我搭公車去學校。",
+          "plural": "die Busse",
+          "nom": "der Bus",
+          "gen": "des Busses",
+          "dat": "dem Bus",
+          "acc": "den Bus"
+        },
+        {
+          "order": 2,
+          "word": "die Straße",
+          "meaning": "街道、馬路",
+          "example": "Die Straße ist sehr lang.",
+          "zh": "這條街道很長。",
+          "plural": "die Straßen",
+          "nom": "die Straße",
+          "gen": "der Straße",
+          "dat": "der Straße",
+          "acc": "die Straße"
+        },
+        {
+          "order": 3,
+          "word": "das Fahrrad",
+          "meaning": "腳踏車",
+          "example": "Mein Bruder hat ein neues Fahrrad.",
+          "zh": "我的哥哥或弟弟有一輛新的腳踏車。",
+          "plural": "die Fahrräder",
+          "nom": "das Fahrrad",
+          "gen": "des Fahrrads",
+          "dat": "dem Fahrrad",
+          "acc": "das Fahrrad"
+        },
+        {
+          "order": 4,
+          "word": "der Stift",
+          "meaning": "筆",
+          "example": "Ich schreibe mit dem Stift.",
+          "zh": "我用這支筆寫字。",
+          "plural": "die Stifte",
+          "nom": "der Stift",
+          "gen": "des Stiftes",
+          "dat": "dem Stift",
+          "acc": "den Stift"
+        },
+        {
+          "order": 5,
+          "word": "das Heft",
+          "meaning": "筆記本、練習簿",
+          "example": "Das Heft liegt auf dem Tisch.",
+          "zh": "練習簿放在桌子上。",
+          "plural": "die Hefte",
+          "nom": "das Heft",
+          "gen": "des Heftes",
+          "dat": "dem Heft",
+          "acc": "das Heft"
+        },
+        {
+          "order": 6,
+          "word": "hören",
+          "meaning": "聽、聽見",
+          "example": "Ich höre gerne Musik.",
+          "zh": "我喜歡聽音樂。",
+          "forms": [
+            "höre",
+            "hörst",
+            "hört",
+            "hören",
+            "hört",
+            "hören"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "warten",
+          "meaning": "等待",
+          "example": "Wir warten auf den Bus.",
+          "zh": "我們正在等公車。",
+          "forms": [
+            "warte",
+            "wartest",
+            "wartet",
+            "warten",
+            "wartet",
+            "warten"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "öffnen",
+          "meaning": "打開",
+          "example": "Meine Mutter öffnet das Fenster.",
+          "zh": "我媽媽打開窗戶。",
+          "forms": [
+            "öffne",
+            "öffnest",
+            "öffnet",
+            "öffnen",
+            "öffnet",
+            "öffnen"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "treffen",
+          "meaning": "見面、遇見",
+          "example": "Ich treffe heute meinen Freund.",
+          "zh": "我今天和朋友見面。",
+          "forms": [
+            "treffe",
+            "triffst",
+            "trifft",
+            "treffen",
+            "trefft",
+            "treffen"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "tragen",
+          "meaning": "穿戴、攜帶、搬運",
+          "example": "Meine Schwester trägt eine schwere Tasche.",
+          "zh": "我的姊姊或妹妹提著一個很重的包包。",
+          "forms": [
+            "trage",
+            "trägst",
+            "trägt",
+            "tragen",
+            "tragt",
+            "tragen"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    },
+    {
+      "unit": 2,
+      "day": 2,
+      "date": "2026-11-20",
+      "title": "第 2 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "die Milch",
+          "meaning": "牛奶",
+          "example": "Ich trinke jeden Morgen Milch.",
+          "zh": "我每天早上喝牛奶。",
+          "plural": "日常用法通常不使用複數（不同奶種另有專門用法）",
+          "nom": "die Milch",
+          "gen": "der Milch",
+          "dat": "der Milch",
+          "acc": "die Milch"
+        },
+        {
+          "order": 2,
+          "word": "das Brot",
+          "meaning": "麵包",
+          "example": "Mein Vater kauft frisches Brot.",
+          "zh": "我爸爸買新鮮的麵包。",
+          "plural": "die Brote（不同麵包或整條麵包）",
+          "nom": "das Brot",
+          "gen": "des Brotes",
+          "dat": "dem Brot",
+          "acc": "das Brot"
+        },
+        {
+          "order": 3,
+          "word": "die Banane",
+          "meaning": "香蕉",
+          "example": "Das Kind isst eine Banane.",
+          "zh": "孩子吃一根香蕉。",
+          "plural": "die Bananen",
+          "nom": "die Banane",
+          "gen": "der Banane",
+          "dat": "der Banane",
+          "acc": "die Banane"
+        },
+        {
+          "order": 4,
+          "word": "der Computer",
+          "meaning": "電腦",
+          "example": "Der Computer steht auf dem Tisch.",
+          "zh": "電腦放在桌子上。",
+          "plural": "die Computer",
+          "nom": "der Computer",
+          "gen": "des Computers",
+          "dat": "dem Computer",
+          "acc": "den Computer"
+        },
+        {
+          "order": 5,
+          "word": "die Uhr",
+          "meaning": "時鐘、手錶",
+          "example": "Die Uhr hängt an der Wand.",
+          "zh": "時鐘掛在牆上。",
+          "plural": "die Uhren",
+          "nom": "die Uhr",
+          "gen": "der Uhr",
+          "dat": "der Uhr",
+          "acc": "die Uhr"
+        },
+        {
+          "order": 6,
+          "word": "kochen",
+          "meaning": "烹飪、煮飯",
+          "example": "Meine Mutter kocht heute Abend.",
+          "zh": "我媽媽今天晚上做飯。",
+          "forms": [
+            "koche",
+            "kochst",
+            "kocht",
+            "kochen",
+            "kocht",
+            "kochen"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "arbeiten",
+          "meaning": "工作",
+          "example": "Mein Vater arbeitet im Büro.",
+          "zh": "我爸爸在辦公室工作。",
+          "forms": [
+            "arbeite",
+            "arbeitest",
+            "arbeitet",
+            "arbeiten",
+            "arbeitet",
+            "arbeiten"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "suchen",
+          "meaning": "尋找",
+          "example": "Ich suche meine Tasche.",
+          "zh": "我在找我的包包。",
+          "forms": [
+            "suche",
+            "suchst",
+            "sucht",
+            "suchen",
+            "sucht",
+            "suchen"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "bezahlen",
+          "meaning": "付款、支付",
+          "example": "Meine Mutter bezahlt das Brot.",
+          "zh": "我媽媽付了麵包的錢。",
+          "forms": [
+            "bezahle",
+            "bezahlst",
+            "bezahlt",
+            "bezahlen",
+            "bezahlt",
+            "bezahlen"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "sitzen",
+          "meaning": "坐",
+          "example": "Der Lehrer sitzt auf dem Stuhl.",
+          "zh": "老師坐在椅子上。",
+          "forms": [
+            "sitze",
+            "sitzt",
+            "sitzt",
+            "sitzen",
+            "sitzt",
+            "sitzen"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    },
+    {
+      "unit": 2,
+      "day": 3,
+      "date": "2026-11-21",
+      "title": "第 3 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "das Bett",
+          "meaning": "床",
+          "example": "Das Kind schläft im Bett.",
+          "zh": "孩子在床上睡覺。",
+          "plural": "die Betten",
+          "nom": "das Bett",
+          "gen": "des Bettes",
+          "dat": "dem Bett",
+          "acc": "das Bett"
+        },
+        {
+          "order": 2,
+          "word": "der Schrank",
+          "meaning": "櫃子、衣櫃",
+          "example": "Die Tasche ist im Schrank.",
+          "zh": "包包在櫃子裡。",
+          "plural": "die Schränke",
+          "nom": "der Schrank",
+          "gen": "des Schrankes",
+          "dat": "dem Schrank",
+          "acc": "den Schrank"
+        },
+        {
+          "order": 3,
+          "word": "die Jacke",
+          "meaning": "外套",
+          "example": "Mein Bruder trägt eine blaue Jacke.",
+          "zh": "我的哥哥或弟弟穿著一件藍色外套。",
+          "plural": "die Jacken",
+          "nom": "die Jacke",
+          "gen": "der Jacke",
+          "dat": "der Jacke",
+          "acc": "die Jacke"
+        },
+        {
+          "order": 4,
+          "word": "der Schuh",
+          "meaning": "鞋子",
+          "example": "Ich suche meine Schuhe.",
+          "zh": "我正在找我的鞋子。",
+          "plural": "die Schuhe",
+          "nom": "der Schuh",
+          "gen": "des Schuhes",
+          "dat": "dem Schuh",
+          "acc": "den Schuh"
+        },
+        {
+          "order": 5,
+          "word": "die Küche",
+          "meaning": "廚房",
+          "example": "Meine Mutter kocht in der Küche.",
+          "zh": "我的媽媽在廚房做飯。",
+          "plural": "die Küchen",
+          "nom": "die Küche",
+          "gen": "der Küche",
+          "dat": "der Küche",
+          "acc": "die Küche"
+        },
+        {
+          "order": 6,
+          "word": "stehen",
+          "meaning": "站立、直立放置",
+          "example": "Der Lehrer steht vor dem Tisch.",
+          "zh": "老師站在桌子前面。",
+          "forms": [
+            "stehe",
+            "stehst",
+            "steht",
+            "stehen",
+            "steht",
+            "stehen"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "liegen",
+          "meaning": "躺著、平放",
+          "example": "Das Buch liegt auf dem Bett.",
+          "zh": "書放在床上。",
+          "forms": [
+            "liege",
+            "liegst",
+            "liegt",
+            "liegen",
+            "liegt",
+            "liegen"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "waschen",
+          "meaning": "清洗",
+          "example": "Ich wasche meine Hände.",
+          "zh": "我洗手。",
+          "forms": [
+            "wasche",
+            "wäschst",
+            "wäscht",
+            "waschen",
+            "wascht",
+            "waschen"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "bleiben",
+          "meaning": "停留、留下",
+          "example": "Wir bleiben heute zu Hause.",
+          "zh": "我們今天留在家裡。",
+          "forms": [
+            "bleibe",
+            "bleibst",
+            "bleibt",
+            "bleiben",
+            "bleibt",
+            "bleiben"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "schließen",
+          "meaning": "關閉",
+          "example": "Mein Vater schließt die Tür.",
+          "zh": "我的爸爸關上門。",
+          "forms": [
+            "schließe",
+            "schließt",
+            "schließt",
+            "schließen",
+            "schließt",
+            "schließen"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    },
+    {
+      "unit": 2,
+      "day": 4,
+      "date": "2026-11-22",
+      "title": "第 4 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "die Tomate",
+          "meaning": "番茄",
+          "example": "Ich esse eine Tomate.",
+          "zh": "我吃一顆番茄。",
+          "plural": "die Tomaten",
+          "nom": "die Tomate",
+          "gen": "der Tomate",
+          "dat": "der Tomate",
+          "acc": "die Tomate"
+        },
+        {
+          "order": 2,
+          "word": "die Karotte",
+          "meaning": "紅蘿蔔",
+          "example": "Der Hund isst eine Karotte.",
+          "zh": "那隻狗吃一根紅蘿蔔。",
+          "plural": "die Karotten",
+          "nom": "die Karotte",
+          "gen": "der Karotte",
+          "dat": "der Karotte",
+          "acc": "die Karotte"
+        },
+        {
+          "order": 3,
+          "word": "das Glas",
+          "meaning": "玻璃杯",
+          "example": "Das Glas steht auf dem Tisch.",
+          "zh": "玻璃杯放在桌子上。",
+          "plural": "die Gläser",
+          "nom": "das Glas",
+          "gen": "des Glases",
+          "dat": "dem Glas",
+          "acc": "das Glas"
+        },
+        {
+          "order": 4,
+          "word": "der Teller",
+          "meaning": "盤子",
+          "example": "Der Teller steht auf dem Tisch.",
+          "zh": "盤子放在桌子上。",
+          "plural": "die Teller",
+          "nom": "der Teller",
+          "gen": "des Tellers",
+          "dat": "dem Teller",
+          "acc": "den Teller"
+        },
+        {
+          "order": 5,
+          "word": "der Löffel",
+          "meaning": "湯匙",
+          "example": "Ich esse mit dem Löffel.",
+          "zh": "我用湯匙吃東西。",
+          "plural": "die Löffel",
+          "nom": "der Löffel",
+          "gen": "des Löffels",
+          "dat": "dem Löffel",
+          "acc": "den Löffel"
+        },
+        {
+          "order": 6,
+          "word": "schneiden",
+          "meaning": "切、剪",
+          "example": "Meine Mutter schneidet die Tomate.",
+          "zh": "我媽媽切番茄。",
+          "forms": [
+            "schneide",
+            "schneidest",
+            "schneidet",
+            "schneiden",
+            "schneidet",
+            "schneiden"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "stellen",
+          "meaning": "放置（直立）",
+          "example": "Ich stelle das Glas auf den Tisch.",
+          "zh": "我把玻璃杯放到桌子上。",
+          "forms": [
+            "stelle",
+            "stellst",
+            "stellt",
+            "stellen",
+            "stellt",
+            "stellen"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "putzen",
+          "meaning": "清潔、擦拭",
+          "example": "Ich putze den Tisch.",
+          "zh": "我擦乾淨桌子。",
+          "forms": [
+            "putze",
+            "putzt",
+            "putzt",
+            "putzen",
+            "putzt",
+            "putzen"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "teilen",
+          "meaning": "分享、分開",
+          "example": "Ich teile meinen Apfel mit meinem Freund.",
+          "zh": "我和朋友分享我的蘋果。",
+          "forms": [
+            "teile",
+            "teilst",
+            "teilt",
+            "teilen",
+            "teilt",
+            "teilen"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "packen",
+          "meaning": "收拾、打包",
+          "example": "Ich packe meine Schultasche.",
+          "zh": "我收拾我的書包。",
+          "forms": [
+            "packe",
+            "packst",
+            "packt",
+            "packen",
+            "packt",
+            "packen"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    },
+    {
+      "unit": 2,
+      "day": 5,
+      "date": "2026-11-23",
+      "title": "第 5 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "die Zitrone",
+          "meaning": "檸檬",
+          "example": "Ich kaufe eine Zitrone.",
+          "zh": "我買一顆檸檬。",
+          "plural": "die Zitronen",
+          "nom": "die Zitrone",
+          "gen": "der Zitrone",
+          "dat": "der Zitrone",
+          "acc": "die Zitrone"
+        },
+        {
+          "order": 2,
+          "word": "der Kürbis",
+          "meaning": "南瓜",
+          "example": "Meine Mutter kocht einen Kürbis.",
+          "zh": "我媽媽煮一顆南瓜。",
+          "plural": "die Kürbisse",
+          "nom": "der Kürbis",
+          "gen": "des Kürbisses",
+          "dat": "dem Kürbis",
+          "acc": "den Kürbis"
+        },
+        {
+          "order": 3,
+          "word": "die Zwiebel",
+          "meaning": "洋蔥",
+          "example": "Ich schneide die Zwiebel.",
+          "zh": "我切洋蔥。",
+          "plural": "die Zwiebeln",
+          "nom": "die Zwiebel",
+          "gen": "der Zwiebel",
+          "dat": "der Zwiebel",
+          "acc": "die Zwiebel"
+        },
+        {
+          "order": 4,
+          "word": "die Gabel",
+          "meaning": "叉子",
+          "example": "Ich esse mit der Gabel.",
+          "zh": "我用叉子吃東西。",
+          "plural": "die Gabeln",
+          "nom": "die Gabel",
+          "gen": "der Gabel",
+          "dat": "der Gabel",
+          "acc": "die Gabel"
+        },
+        {
+          "order": 5,
+          "word": "das Messer",
+          "meaning": "刀子",
+          "example": "Das Messer liegt auf dem Tisch.",
+          "zh": "刀子放在桌子上。",
+          "plural": "die Messer",
+          "nom": "das Messer",
+          "gen": "des Messers",
+          "dat": "dem Messer",
+          "acc": "das Messer"
+        },
+        {
+          "order": 6,
+          "word": "spülen",
+          "meaning": "沖洗、洗滌",
+          "example": "Ich spüle die Tomate mit Wasser ab.",
+          "zh": "我用水沖洗番茄。",
+          "forms": [
+            "spüle",
+            "spülst",
+            "spült",
+            "spülen",
+            "spült",
+            "spülen"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "schälen",
+          "meaning": "削皮、去皮",
+          "example": "Meine Mutter schält eine Karotte.",
+          "zh": "我媽媽削一根紅蘿蔔的皮。",
+          "forms": [
+            "schäle",
+            "schälst",
+            "schält",
+            "schälen",
+            "schält",
+            "schälen"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "gießen",
+          "meaning": "倒、澆",
+          "example": "Ich gieße Wasser in das Glas.",
+          "zh": "我把水倒進玻璃杯。",
+          "forms": [
+            "gieße",
+            "gießt",
+            "gießt",
+            "gießen",
+            "gießt",
+            "gießen"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "rühren",
+          "meaning": "攪拌",
+          "example": "Meine Mutter rührt die Suppe mit einem Löffel.",
+          "zh": "我媽媽用湯匙攪拌湯。",
+          "forms": [
+            "rühre",
+            "rührst",
+            "rührt",
+            "rühren",
+            "rührt",
+            "rühren"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "probieren",
+          "meaning": "嘗試、品嚐",
+          "example": "Das Kind probiert die Suppe.",
+          "zh": "孩子品嚐那碗湯。",
+          "forms": [
+            "probiere",
+            "probierst",
+            "probiert",
+            "probieren",
+            "probiert",
+            "probieren"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    }
+  ]
+}
