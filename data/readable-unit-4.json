@@ -1,0 +1,733 @@
+{
+  "unit": 4,
+  "updated": "2026-12-17",
+  "source": "data/original-unit-4.json",
+  "status": "逐詞還原的閱讀版，原始檔保留；罕見詞形改以註解呈現",
+  "lessons": [
+    {
+      "unit": 4,
+      "day": 1,
+      "date": "2026-12-03",
+      "title": "第 1 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "die Hose",
+          "meaning": "長褲、褲子",
+          "example": "Ich kaufe eine neue Hose.",
+          "zh": "我買一條新褲子。",
+          "plural": "die Hosen",
+          "nom": "die Hose",
+          "gen": "der Hose",
+          "dat": "der Hose",
+          "acc": "die Hose"
+        },
+        {
+          "order": 2,
+          "word": "das T-Shirt",
+          "meaning": "T恤、短袖上衣",
+          "example": "Mein Bruder trägt ein weißes T-Shirt.",
+          "zh": "我的哥哥或弟弟穿著一件白色T恤。",
+          "plural": "die T-Shirts",
+          "nom": "das T-Shirt",
+          "gen": "des T-Shirts",
+          "dat": "dem T-Shirt",
+          "acc": "das T-Shirt"
+        },
+        {
+          "order": 3,
+          "word": "die Mütze",
+          "meaning": "帽子（通常指軟帽、毛帽）",
+          "example": "Im Winter trage ich eine Mütze.",
+          "zh": "冬天我戴毛帽。",
+          "plural": "die Mützen",
+          "nom": "die Mütze",
+          "gen": "der Mütze",
+          "dat": "der Mütze",
+          "acc": "die Mütze"
+        },
+        {
+          "order": 4,
+          "word": "das Geschäft",
+          "meaning": "商店、店鋪",
+          "example": "Meine Mutter arbeitet in einem Geschäft.",
+          "zh": "我媽媽在一家商店工作。",
+          "plural": "die Geschäfte",
+          "nom": "das Geschäft",
+          "gen": "des Geschäfts",
+          "dat": "dem Geschäft",
+          "acc": "das Geschäft"
+        },
+        {
+          "order": 5,
+          "word": "der Preis",
+          "meaning": "價格、價錢",
+          "example": "Der Preis ist zu hoch.",
+          "zh": "價格太高了。",
+          "plural": "die Preise",
+          "nom": "der Preis",
+          "gen": "des Preises",
+          "dat": "dem Preis",
+          "acc": "den Preis"
+        },
+        {
+          "order": 6,
+          "word": "anziehen",
+          "meaning": "穿上（衣服、鞋子）",
+          "example": "Ich ziehe meine Jacke an.",
+          "zh": "我穿上我的外套。",
+          "forms": [
+            "ziehe an",
+            "ziehst an",
+            "zieht an",
+            "ziehen an",
+            "zieht an",
+            "ziehen an"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "ausziehen",
+          "meaning": "脫下（衣服、鞋子）",
+          "example": "Du ziehst deine Schuhe aus.",
+          "zh": "你脫下你的鞋子。",
+          "forms": [
+            "ziehe aus",
+            "ziehst aus",
+            "zieht aus",
+            "ziehen aus",
+            "zieht aus",
+            "ziehen aus"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "passen",
+          "meaning": "合適、合身",
+          "example": "Die Hose passt mir gut.",
+          "zh": "這條褲子很適合我。",
+          "forms": [
+            "passe",
+            "passt",
+            "passt",
+            "passen",
+            "passt",
+            "passen"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "gefallen",
+          "meaning": "使人喜歡、討人喜歡",
+          "example": "Das T-Shirt gefällt mir.",
+          "zh": "我喜歡這件T恤。",
+          "forms": [
+            "gefalle",
+            "gefällst",
+            "gefällt",
+            "gefallen",
+            "gefallt",
+            "gefallen"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "bestellen",
+          "meaning": "訂購、點餐",
+          "example": "Wir bestellen eine Pizza.",
+          "zh": "我們點了一份披薩。",
+          "forms": [
+            "bestelle",
+            "bestellst",
+            "bestellt",
+            "bestellen",
+            "bestellt",
+            "bestellen"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    },
+    {
+      "unit": 4,
+      "day": 2,
+      "date": "2026-12-04",
+      "title": "第 2 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "die Ampel",
+          "meaning": "交通號誌、紅綠燈",
+          "example": "Die Ampel ist rot.",
+          "zh": "交通號誌是紅燈。",
+          "plural": "die Ampeln",
+          "nom": "die Ampel",
+          "gen": "der Ampel",
+          "dat": "der Ampel",
+          "acc": "die Ampel"
+        },
+        {
+          "order": 2,
+          "word": "die Brücke",
+          "meaning": "橋、橋梁",
+          "example": "Wir gehen über die Brücke.",
+          "zh": "我們走過那座橋。",
+          "plural": "die Brücken",
+          "nom": "die Brücke",
+          "gen": "der Brücke",
+          "dat": "der Brücke",
+          "acc": "die Brücke"
+        },
+        {
+          "order": 3,
+          "word": "der Unfall",
+          "meaning": "事故、意外",
+          "example": "Der Unfall ist auf der Straße passiert.",
+          "zh": "事故發生在馬路上。",
+          "plural": "die Unfälle",
+          "nom": "der Unfall",
+          "gen": "des Unfalls / des Unfalles",
+          "dat": "dem Unfall",
+          "acc": "den Unfall"
+        },
+        {
+          "order": 4,
+          "word": "die Polizei",
+          "meaning": "警察、警察機關",
+          "example": "Die Polizei hilft den Menschen.",
+          "zh": "警察幫助人們。",
+          "plural": "日常用法通常無複數",
+          "nom": "die Polizei",
+          "gen": "der Polizei",
+          "dat": "der Polizei",
+          "acc": "die Polizei"
+        },
+        {
+          "order": 5,
+          "word": "die Kreuzung",
+          "meaning": "十字路口、交叉路口",
+          "example": "An der Kreuzung steht eine Ampel.",
+          "zh": "十字路口有一個交通號誌。",
+          "plural": "die Kreuzungen",
+          "nom": "die Kreuzung",
+          "gen": "der Kreuzung",
+          "dat": "der Kreuzung",
+          "acc": "die Kreuzung"
+        },
+        {
+          "order": 6,
+          "word": "halten",
+          "meaning": "停下、握住",
+          "example": "Der Bus hält an der Ampel.",
+          "zh": "公車在交通號誌前停下。",
+          "forms": [
+            "halte",
+            "hältst",
+            "hält",
+            "halten",
+            "haltet",
+            "halten"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "überqueren",
+          "meaning": "穿越、橫越",
+          "example": "Wir überqueren die Straße.",
+          "zh": "我們穿越馬路。",
+          "forms": [
+            "überquere",
+            "überquerst",
+            "überquert",
+            "überqueren",
+            "überquert",
+            "überqueren"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "abbiegen",
+          "meaning": "轉彎",
+          "example": "Du biegst nach rechts ab.",
+          "zh": "你向右轉彎。",
+          "forms": [
+            "biege ab",
+            "biegst ab",
+            "biegt ab",
+            "biegen ab",
+            "biegt ab",
+            "biegen ab"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "bremsen",
+          "meaning": "煞車、減速",
+          "example": "Der Fahrer bremst vor der Ampel.",
+          "zh": "駕駛在交通號誌前煞車。",
+          "forms": [
+            "bremse",
+            "bremst",
+            "bremst",
+            "bremsen",
+            "bremst",
+            "bremsen"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "fallen",
+          "meaning": "掉落、跌倒",
+          "example": "Das Kind fällt vom Fahrrad.",
+          "zh": "那個孩子從腳踏車上摔下來。",
+          "forms": [
+            "falle",
+            "fällst",
+            "fällt",
+            "fallen",
+            "fallt",
+            "fallen"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    },
+    {
+      "unit": 4,
+      "day": 3,
+      "date": "2026-12-05",
+      "title": "第 3 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "der Hals",
+          "meaning": "喉嚨、頸部",
+          "example": "Mein Hals tut weh.",
+          "zh": "我的喉嚨痛。",
+          "plural": "die Hälse",
+          "nom": "der Hals",
+          "gen": "des Halses",
+          "dat": "dem Hals",
+          "acc": "den Hals"
+        },
+        {
+          "order": 2,
+          "word": "das Fieber",
+          "meaning": "發燒",
+          "example": "Das Kind hat Fieber.",
+          "zh": "那個孩子發燒了。",
+          "plural": "日常通常不使用複數",
+          "nom": "das Fieber",
+          "gen": "des Fiebers",
+          "dat": "dem Fieber",
+          "acc": "das Fieber"
+        },
+        {
+          "order": 3,
+          "word": "die Spritze",
+          "meaning": "針筒、注射",
+          "example": "Der Arzt gibt mir eine Spritze.",
+          "zh": "醫生幫我打一針。",
+          "plural": "die Spritzen",
+          "nom": "die Spritze",
+          "gen": "der Spritze",
+          "dat": "der Spritze",
+          "acc": "die Spritze"
+        },
+        {
+          "order": 4,
+          "word": "die Apotheke",
+          "meaning": "藥局、藥房",
+          "example": "Meine Mutter geht in die Apotheke.",
+          "zh": "我媽媽去藥局。",
+          "plural": "die Apotheken",
+          "nom": "die Apotheke",
+          "gen": "der Apotheke",
+          "dat": "der Apotheke",
+          "acc": "die Apotheke"
+        },
+        {
+          "order": 5,
+          "word": "das Pflaster",
+          "meaning": "OK繃、傷口貼布",
+          "example": "Ich brauche ein Pflaster.",
+          "zh": "我需要一片OK繃。",
+          "plural": "die Pflaster",
+          "nom": "das Pflaster",
+          "gen": "des Pflasters",
+          "dat": "dem Pflaster",
+          "acc": "das Pflaster"
+        },
+        {
+          "order": 6,
+          "word": "husten",
+          "meaning": "咳嗽",
+          "example": "Mein Bruder hustet die ganze Nacht.",
+          "zh": "我的哥哥或弟弟整晚都在咳嗽。",
+          "forms": [
+            "huste",
+            "hustest",
+            "hustet",
+            "husten",
+            "hustet",
+            "husten"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "niesen",
+          "meaning": "打噴嚏",
+          "example": "Warum niest du so oft?",
+          "zh": "你為什麼經常打噴嚏？",
+          "forms": [
+            "niese",
+            "niest",
+            "niest",
+            "niesen",
+            "niest",
+            "niesen"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "untersuchen",
+          "meaning": "檢查、診察",
+          "example": "Der Arzt untersucht meine Augen.",
+          "zh": "醫生檢查我的眼睛。",
+          "forms": [
+            "untersuche",
+            "untersuchst",
+            "untersucht",
+            "untersuchen",
+            "untersucht",
+            "untersuchen"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "sich ausruhen",
+          "meaning": "休息、讓自己放鬆",
+          "example": "Ich ruhe mich heute zu Hause aus.",
+          "zh": "我今天在家休息。",
+          "forms": [
+            "ruhe mich aus",
+            "ruhst dich aus",
+            "ruht sich aus",
+            "ruhen uns aus",
+            "ruht euch aus",
+            "ruhen sich aus"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "messen",
+          "meaning": "測量",
+          "example": "Meine Mutter misst meine Temperatur.",
+          "zh": "我媽媽測量我的體溫。",
+          "forms": [
+            "messe",
+            "misst",
+            "misst",
+            "messen",
+            "messt",
+            "messen"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    },
+    {
+      "unit": 4,
+      "day": 4,
+      "date": "2026-12-06",
+      "title": "第 4 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "die Schublade",
+          "meaning": "抽屜",
+          "example": "Der Stift liegt in der Schublade.",
+          "zh": "筆放在抽屜裡。",
+          "plural": "die Schubladen",
+          "nom": "die Schublade",
+          "gen": "der Schublade",
+          "dat": "der Schublade",
+          "acc": "die Schublade"
+        },
+        {
+          "order": 2,
+          "word": "der Vorhang",
+          "meaning": "窗簾、布簾",
+          "example": "Der Vorhang ist blau.",
+          "zh": "窗簾是藍色的。",
+          "plural": "die Vorhänge",
+          "nom": "der Vorhang",
+          "gen": "des Vorhangs / des Vorhanges",
+          "dat": "dem Vorhang",
+          "acc": "den Vorhang"
+        },
+        {
+          "order": 3,
+          "word": "der Eimer",
+          "meaning": "水桶、桶子",
+          "example": "Ich brauche einen Eimer mit Wasser.",
+          "zh": "我需要一桶水。",
+          "plural": "die Eimer",
+          "nom": "der Eimer",
+          "gen": "des Eimers",
+          "dat": "dem Eimer",
+          "acc": "den Eimer"
+        },
+        {
+          "order": 4,
+          "word": "das Handtuch",
+          "meaning": "毛巾",
+          "example": "Das Handtuch liegt auf dem Bett.",
+          "zh": "毛巾放在床上。",
+          "plural": "die Handtücher",
+          "nom": "das Handtuch",
+          "gen": "des Handtuchs / des Handtuches",
+          "dat": "dem Handtuch",
+          "acc": "das Handtuch"
+        },
+        {
+          "order": 5,
+          "word": "der Staubsauger",
+          "meaning": "吸塵器",
+          "example": "Mein Vater benutzt den Staubsauger.",
+          "zh": "我爸爸使用吸塵器。",
+          "plural": "die Staubsauger",
+          "nom": "der Staubsauger",
+          "gen": "des Staubsaugers",
+          "dat": "dem Staubsauger",
+          "acc": "den Staubsauger"
+        },
+        {
+          "order": 6,
+          "word": "kehren",
+          "meaning": "掃地、清掃",
+          "example": "Ich kehre den Boden in der Küche.",
+          "zh": "我清掃廚房的地板。",
+          "forms": [
+            "kehre",
+            "kehrst",
+            "kehrt",
+            "kehren",
+            "kehrt",
+            "kehren"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "wischen",
+          "meaning": "擦拭、拖地",
+          "example": "Meine Schwester wischt den Tisch.",
+          "zh": "我的姊姊或妹妹擦桌子。",
+          "forms": [
+            "wische",
+            "wischst",
+            "wischt",
+            "wischen",
+            "wischt",
+            "wischen"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "reparieren",
+          "meaning": "修理、修復",
+          "example": "Wir reparieren den Computer.",
+          "zh": "我們修理電腦。",
+          "forms": [
+            "repariere",
+            "reparierst",
+            "repariert",
+            "reparieren",
+            "repariert",
+            "reparieren"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "falten",
+          "meaning": "摺疊、摺起來",
+          "example": "Du faltest das Handtuch.",
+          "zh": "你摺疊毛巾。",
+          "forms": [
+            "falte",
+            "faltest",
+            "faltet",
+            "falten",
+            "faltet",
+            "falten"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "aufhängen",
+          "meaning": "掛起來、懸掛",
+          "example": "Meine Mutter hängt den Vorhang auf.",
+          "zh": "我媽媽掛起窗簾。",
+          "forms": [
+            "hänge auf",
+            "hängst auf",
+            "hängt auf",
+            "hängen auf",
+            "hängt auf",
+            "hängen auf"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    },
+    {
+      "unit": 4,
+      "day": 5,
+      "date": "2026-12-07",
+      "title": "第 5 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "der Schal",
+          "meaning": "圍巾",
+          "example": "Mein Bruder trägt einen blauen Schal.",
+          "zh": "我的哥哥或弟弟戴著一條藍色圍巾。",
+          "plural": "die Schals（最常用；die Schale 也正確但少見）",
+          "nom": "der Schal",
+          "gen": "des Schals / des Schales",
+          "dat": "dem Schal",
+          "acc": "den Schal"
+        },
+        {
+          "order": 2,
+          "word": "die Kerze",
+          "meaning": "蠟燭",
+          "example": "Die Kerze steht auf dem Tisch.",
+          "zh": "蠟燭放在桌子上。",
+          "plural": "die Kerzen",
+          "nom": "die Kerze",
+          "gen": "der Kerze",
+          "dat": "der Kerze",
+          "acc": "die Kerze"
+        },
+        {
+          "order": 3,
+          "word": "der Schlitten",
+          "meaning": "雪橇",
+          "example": "Wir fahren mit dem Schlitten.",
+          "zh": "我們坐雪橇滑行。",
+          "plural": "die Schlitten",
+          "nom": "der Schlitten",
+          "gen": "des Schlittens",
+          "dat": "dem Schlitten",
+          "acc": "den Schlitten"
+        },
+        {
+          "order": 4,
+          "word": "der Handschuh",
+          "meaning": "手套",
+          "example": "Ich habe meine Handschuhe vergessen.",
+          "zh": "我忘記帶手套了。",
+          "plural": "die Handschuhe",
+          "nom": "der Handschuh",
+          "gen": "des Handschuhs / des Handschuhes",
+          "dat": "dem Handschuh",
+          "acc": "den Handschuh"
+        },
+        {
+          "order": 5,
+          "word": "der Weihnachtsbaum",
+          "meaning": "聖誕樹",
+          "example": "Der Weihnachtsbaum steht im Wohnzimmer.",
+          "zh": "聖誕樹放在客廳裡。",
+          "plural": "die Weihnachtsbäume",
+          "nom": "der Weihnachtsbaum",
+          "gen": "des Weihnachtsbaums / des Weihnachtsbaumes",
+          "dat": "dem Weihnachtsbaum",
+          "acc": "den Weihnachtsbaum"
+        },
+        {
+          "order": 6,
+          "word": "schmücken",
+          "meaning": "裝飾、布置",
+          "example": "Wir schmücken den Weihnachtsbaum.",
+          "zh": "我們裝飾聖誕樹。",
+          "forms": [
+            "schmücke",
+            "schmückst",
+            "schmückt",
+            "schmücken",
+            "schmückt",
+            "schmücken"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "frieren",
+          "meaning": "覺得冷、受凍",
+          "example": "Ich friere ohne meine Handschuhe.",
+          "zh": "我沒戴手套，覺得很冷。",
+          "forms": [
+            "friere",
+            "frierst",
+            "friert",
+            "frieren",
+            "friert",
+            "frieren"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "einpacken",
+          "meaning": "包裝、裝進去",
+          "example": "Meine Mutter packt das Geschenk ein.",
+          "zh": "我媽媽把禮物包裝起來。",
+          "forms": [
+            "packe ein",
+            "packst ein",
+            "packt ein",
+            "packen ein",
+            "packt ein",
+            "packen ein"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "anzünden",
+          "meaning": "點燃、點亮",
+          "example": "Mein Vater zündet die Kerze an.",
+          "zh": "我爸爸點燃蠟燭。",
+          "forms": [
+            "zünde an",
+            "zündest an",
+            "zündet an",
+            "zünden an",
+            "zündet an",
+            "zünden an"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "schmelzen",
+          "meaning": "融化、熔化",
+          "example": "Der Schnee schmilzt in der Sonne.",
+          "zh": "雪在陽光下融化。",
+          "forms": [
+            "schmelze",
+            "schmilzt",
+            "schmilzt",
+            "schmelzen",
+            "schmelzt",
+            "schmelzen"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    }
+  ]
+}
