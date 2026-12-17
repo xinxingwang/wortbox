@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-17",
-  "version": 2,
+  "version": 3,
   "lessons": [
     {
       "date": "2026-12-13",
@@ -178,7 +178,8 @@
           "zh": "我們訂正錯誤。",
           "grammar": "wir 使用原形。"
         }
-      ]
+      ],
+      "learned": true
     },
     {
       "date": "2026-12-14",
@@ -392,116 +393,282 @@
           "zh": "學生填寫學習單。",
           "grammar": "可分前綴 aus 在句尾。"
         }
-      ]
+      ],
+      "learned": true
     },
     {
       "date": "2026-12-14",
       "unit": 5,
       "day": 3,
-      "theme": "早晨生活",
+      "theme": "放學路上的雷雨",
+      "originalId": "storm",
+      "source": "user-original-day503-day504",
+      "learned": true,
       "nouns": [
         {
-          "word": "die Zahnbürste",
-          "meaning": "牙刷",
-          "plural": "die Zahnbürsten",
-          "gen": "der Zahnbürste",
-          "dat": "der Zahnbürste",
-          "acc": "die Zahnbürste",
-          "example": "Ich brauche eine neue Zahnbürste.",
-          "zh": "我需要一支新牙刷。",
-          "icon": "🪥"
+          "word": "der Wind",
+          "meaning": "風",
+          "plural": "die Winde",
+          "gen": "des Windes",
+          "dat": "dem Wind",
+          "acc": "den Wind",
+          "example": "Der Wind ist heute stark.",
+          "zh": "今天風很大。",
+          "icon": "📘"
         },
         {
-          "word": "der Spiegel",
-          "meaning": "鏡子",
-          "plural": "die Spiegel",
-          "gen": "des Spiegels",
-          "dat": "dem Spiegel",
-          "acc": "den Spiegel",
-          "example": "Ich sehe mich im Spiegel.",
-          "zh": "我在鏡子裡看見自己。",
-          "icon": "🪞"
+          "word": "die Wolke",
+          "meaning": "雲",
+          "plural": "die Wolken",
+          "gen": "der Wolke",
+          "dat": "der Wolke",
+          "acc": "die Wolke",
+          "example": "Ich sehe eine dunkle Wolke.",
+          "zh": "我看見一朵烏雲。",
+          "icon": "📘"
         },
         {
-          "word": "der Wecker",
-          "meaning": "鬧鐘",
-          "plural": "die Wecker",
-          "gen": "des Weckers",
-          "dat": "dem Wecker",
-          "acc": "den Wecker",
-          "example": "Der Wecker klingelt um sieben Uhr.",
-          "zh": "鬧鐘七點響。",
-          "icon": "⏰"
+          "word": "das Gewitter",
+          "meaning": "雷雨",
+          "plural": "die Gewitter",
+          "gen": "des Gewitters",
+          "dat": "dem Gewitter",
+          "acc": "das Gewitter",
+          "example": "Ein Gewitter kommt.",
+          "zh": "雷雨要來了。",
+          "icon": "📘"
         },
         {
-          "word": "die Seife",
-          "meaning": "肥皂",
-          "plural": "die Seifen",
-          "gen": "der Seife",
-          "dat": "der Seife",
-          "acc": "die Seife",
-          "example": "Ich wasche meine Hände mit Seife.",
-          "zh": "我用肥皂洗手。",
-          "icon": "🧼"
+          "word": "der Regenschirm",
+          "meaning": "雨傘",
+          "plural": "die Regenschirme",
+          "gen": "des Regenschirms",
+          "dat": "dem Regenschirm",
+          "acc": "den Regenschirm",
+          "example": "Ich nehme den Regenschirm mit.",
+          "zh": "我帶上雨傘。",
+          "icon": "📘"
         },
         {
-          "word": "das Frühstück",
-          "meaning": "早餐",
-          "plural": "die Frühstücke（少用）",
-          "gen": "des Frühstücks",
-          "dat": "dem Frühstück",
-          "acc": "das Frühstück",
-          "example": "Zum Frühstück esse ich Brot.",
-          "zh": "早餐我吃麵包。",
-          "icon": "🥐"
+          "word": "die Pfütze",
+          "meaning": "水窪",
+          "plural": "die Pfützen",
+          "gen": "der Pfütze",
+          "dat": "der Pfütze",
+          "acc": "die Pfütze",
+          "example": "Der Hund springt in die Pfütze.",
+          "zh": "狗跳進水窪。",
+          "icon": "📘"
         }
       ],
       "verbs": [
         {
-          "word": "aufstehen",
-          "meaning": "起床",
+          "word": "blitzen",
+          "meaning": "閃電",
           "forms": [
-            "stehe auf",
-            "stehst auf",
-            "steht auf",
-            "stehen auf",
-            "steht auf",
-            "stehen auf"
+            "blitze",
+            "blitzt",
+            "blitzt",
+            "blitzen",
+            "blitzt",
+            "blitzen"
           ],
-          "example": "Ich stehe um sieben Uhr auf.",
-          "zh": "我七點起床。",
-          "icon": "🛏️"
+          "example": "Es blitzt.",
+          "zh": "閃電了。",
+          "icon": "📝"
         },
         {
-          "word": "duschen",
-          "meaning": "淋浴",
+          "word": "donnern",
+          "meaning": "打雷",
           "forms": [
-            "dusche",
-            "duschst",
-            "duscht",
-            "duschen",
-            "duscht",
-            "duschen"
+            "donnere",
+            "donnerst",
+            "donnert",
+            "donnern",
+            "donnert",
+            "donnern"
           ],
-          "example": "Ich dusche am Morgen.",
-          "zh": "我早上洗澡。",
-          "icon": "🚿"
+          "example": "Es donnert laut.",
+          "zh": "雷聲很響。",
+          "icon": "📝"
         },
         {
-          "word": "kämmen",
-          "meaning": "梳頭",
+          "word": "wehen",
+          "meaning": "吹（風）",
           "forms": [
-            "kämme",
-            "kämmst",
-            "kämmt",
-            "kämmen",
-            "kämmt",
-            "kämmen"
+            "wehe",
+            "wehst",
+            "weht",
+            "wehen",
+            "weht",
+            "wehen"
           ],
-          "example": "Ich kämme meine Haare.",
-          "zh": "我梳頭。",
-          "icon": "🪮"
+          "example": "Der Wind weht heute stark.",
+          "zh": "今天風刮得很大。",
+          "icon": "📝"
         },
+        {
+          "word": "mitnehmen",
+          "meaning": "隨身帶上",
+          "forms": [
+            "nehme mit",
+            "nimmst mit",
+            "nimmt mit",
+            "nehmen mit",
+            "nehmt mit",
+            "nehmen mit"
+          ],
+          "example": "Nimmst du einen Regenschirm mit?",
+          "zh": "你會帶傘嗎？",
+          "icon": "📝"
+        },
+        {
+          "word": "aufhören",
+          "meaning": "停止",
+          "forms": [
+            "höre auf",
+            "hörst auf",
+            "hört auf",
+            "hören auf",
+            "hört auf",
+            "hören auf"
+          ],
+          "example": "Der Regen hört auf.",
+          "zh": "雨停了。",
+          "icon": "📝"
+        }
+      ],
+      "review": [
+        {
+          "sentence": "Die Lehrerin legt ___ neben die Tafel.",
+          "answer": "die Kreide",
+          "word": "die Kreide",
+          "hint": "粉筆"
+        },
+        {
+          "sentence": "Auf ___ stehen fünf Fragen.",
+          "answer": "dem Arbeitsblatt",
+          "word": "das Arbeitsblatt",
+          "hint": "學習單"
+        },
+        {
+          "sentence": "Du ___ dir heute ein Buch aus.",
+          "answer": "leihst",
+          "word": "ausleihen",
+          "hint": "借閱"
+        },
+        {
+          "sentence": "Mia ___ die neuen Wörter gelb.",
+          "answer": "markiert",
+          "word": "markieren",
+          "hint": "標記"
+        },
+        {
+          "sentence": "Wir ___ das Verb mit einem roten Stift.",
+          "answer": "unterstreichen",
+          "word": "unterstreichen",
+          "hint": "畫底線"
+        }
+      ],
+      "post": [
+        {
+          "sentence": "Heute ist ___ sehr stark.",
+          "answer": "der Wind",
+          "word": "der Wind",
+          "hint": "風"
+        },
+        {
+          "sentence": "Am Himmel sehe ich ___.",
+          "answer": "die Wolke",
+          "word": "die Wolke",
+          "hint": "雲"
+        },
+        {
+          "sentence": "Ich nehme ___ mit.",
+          "answer": "den Regenschirm",
+          "word": "der Regenschirm",
+          "hint": "雨傘"
+        },
+        {
+          "sentence": "Es blitzt und es ___.",
+          "answer": "donnert",
+          "word": "donnern",
+          "hint": "打雷"
+        },
+        {
+          "sentence": "Der Regen ___ endlich auf.",
+          "answer": "hört",
+          "word": "aufhören",
+          "hint": "停止"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "unit": 5,
+      "day": 4,
+      "theme": "在麵包店買早餐",
+      "originalId": "bakery",
+      "source": "user-original-day503-day504",
+      "learned": true,
+      "nouns": [
+        {
+          "word": "die Bäckerei",
+          "meaning": "麵包店",
+          "plural": "die Bäckereien",
+          "gen": "der Bäckerei",
+          "dat": "der Bäckerei",
+          "acc": "die Bäckerei",
+          "example": "Wir gehen in die Bäckerei.",
+          "zh": "我們走進麵包店。",
+          "icon": "📘"
+        },
+        {
+          "word": "das Brötchen",
+          "meaning": "小圓麵包",
+          "plural": "die Brötchen",
+          "gen": "des Brötchens",
+          "dat": "dem Brötchen",
+          "acc": "das Brötchen",
+          "example": "Ich möchte zwei Brötchen.",
+          "zh": "我想要兩個小圓麵包。",
+          "icon": "📘"
+        },
+        {
+          "word": "der Käse",
+          "meaning": "起司",
+          "plural": "die Käse（不同種類）",
+          "gen": "des Käses",
+          "dat": "dem Käse",
+          "acc": "den Käse",
+          "example": "Der Käse schmeckt gut.",
+          "zh": "這個起司很好吃。",
+          "icon": "📘"
+        },
+        {
+          "word": "die Tüte",
+          "meaning": "袋子",
+          "plural": "die Tüten",
+          "gen": "der Tüte",
+          "dat": "der Tüte",
+          "acc": "die Tüte",
+          "example": "Brauchen Sie eine Tüte?",
+          "zh": "您需要袋子嗎？",
+          "icon": "📘"
+        },
+        {
+          "word": "die Münze",
+          "meaning": "硬幣",
+          "plural": "die Münzen",
+          "gen": "der Münze",
+          "dat": "der Münze",
+          "acc": "die Münze",
+          "example": "Ich bezahle mit einer Münze.",
+          "zh": "我用一枚硬幣付款。",
+          "icon": "📘"
+        }
+      ],
+      "verbs": [
         {
           "word": "frühstücken",
           "meaning": "吃早餐",
@@ -513,990 +680,136 @@
             "frühstückt",
             "frühstücken"
           ],
-          "example": "Wir frühstücken zusammen.",
-          "zh": "我們一起吃早餐。",
-          "icon": "🍳"
+          "example": "Wir frühstücken um acht Uhr.",
+          "zh": "我們八點吃早餐。",
+          "icon": "📝"
         },
         {
-          "word": "klingeln",
-          "meaning": "響鈴",
+          "word": "backen",
+          "meaning": "烘焙",
           "forms": [
-            "klingele",
-            "klingelst",
-            "klingelt",
-            "klingeln",
-            "klingelt",
-            "klingeln"
+            "backe",
+            "bäckst",
+            "bäckt",
+            "backen",
+            "backt",
+            "backen"
           ],
-          "example": "Mein Wecker klingelt jeden Morgen.",
-          "zh": "我的鬧鐘每天早上響。",
-          "icon": "🔔"
+          "example": "Mein Vater bäckt Brot.",
+          "zh": "爸爸烤麵包。",
+          "icon": "📝"
+        },
+        {
+          "word": "wählen",
+          "meaning": "選擇",
+          "forms": [
+            "wähle",
+            "wählst",
+            "wählt",
+            "wählen",
+            "wählt",
+            "wählen"
+          ],
+          "example": "Ich wähle das kleine Brötchen.",
+          "zh": "我選小的那個麵包。",
+          "icon": "📝"
+        },
+        {
+          "word": "schmecken",
+          "meaning": "嚐起來、合口味",
+          "forms": [
+            "schmecke",
+            "schmeckst",
+            "schmeckt",
+            "schmecken",
+            "schmeckt",
+            "schmecken"
+          ],
+          "example": "Schmeckt dir der Käse?",
+          "zh": "你覺得這個起司好吃嗎？",
+          "icon": "📝"
+        },
+        {
+          "word": "liefern",
+          "meaning": "配送、送貨",
+          "forms": [
+            "liefere",
+            "lieferst",
+            "liefert",
+            "liefern",
+            "liefert",
+            "liefern"
+          ],
+          "example": "Die Bäckerei liefert auch nach Hause.",
+          "zh": "這家麵包店也提供外送服務。",
+          "icon": "📝"
         }
       ],
       "review": [
         {
-          "sentence": "Der Lehrer schreibt mit ___.",
-          "hint": "粉筆（單數、第三格）",
-          "answer": "der Kreide",
-          "zh": "老師用粉筆寫字。",
-          "grammar": "mit 搭配第三格。"
+          "sentence": "Heute kommt ___.",
+          "answer": "das Gewitter",
+          "word": "das Gewitter",
+          "hint": "雷雨"
         },
         {
-          "sentence": "Du liest ___.",
-          "hint": "學習單（單數、第四格）",
-          "answer": "das Arbeitsblatt",
-          "zh": "你閱讀學習單。",
-          "grammar": "中性第四格 das。"
+          "sentence": "Der Hund steht in ___.",
+          "answer": "der Pfütze",
+          "word": "die Pfütze",
+          "hint": "水窪"
         },
         {
-          "sentence": "Wir ___ uns zwei Bücher aus.",
-          "hint": "借用",
-          "answer": "leihen",
-          "zh": "我們借兩本書。",
-          "grammar": "可分動詞 aus 在句尾。"
+          "sentence": "Es ___ und donnert.",
+          "answer": "blitzt",
+          "word": "blitzen",
+          "hint": "閃電"
         },
         {
-          "sentence": "Du ___ die wichtigen Wörter.",
-          "hint": "標記",
-          "answer": "markierst",
-          "zh": "你標記重要的詞。",
-          "grammar": "du：markierst。"
+          "sentence": "Der Wind ___ stark.",
+          "answer": "weht",
+          "word": "wehen",
+          "hint": "吹"
         },
         {
-          "sentence": "Ihr ___ den Satz.",
-          "hint": "畫底線",
-          "answer": "unterstreicht",
-          "zh": "你們在句子下面畫底線。",
-          "grammar": "ihr：unterstreicht。"
+          "sentence": "Du ___ deinen Rucksack mit.",
+          "answer": "nimmst",
+          "word": "mitnehmen",
+          "hint": "帶上"
         }
       ],
       "post": [
         {
-          "sentence": "Ich brauche ___.",
-          "hint": "牙刷（單數、第四格）",
-          "answer": "die Zahnbürste",
-          "zh": "我需要牙刷。",
-          "grammar": "陰性第四格 die。"
+          "sentence": "Wir gehen in ___.",
+          "answer": "die Bäckerei",
+          "word": "die Bäckerei",
+          "hint": "麵包店"
         },
         {
-          "sentence": "Neben ___ steht ein Stuhl.",
-          "hint": "鏡子（單數、第三格）",
-          "answer": "dem Spiegel",
-          "zh": "鏡子旁有一把椅子。",
-          "grammar": "neben 表示位置第三格。"
+          "sentence": "Ich esse ___ mit Butter.",
+          "answer": "das Brötchen",
+          "word": "das Brötchen",
+          "hint": "小圓麵包"
         },
         {
-          "sentence": "Ich höre ___.",
-          "hint": "鬧鐘（單數、第四格）",
-          "answer": "den Wecker",
-          "zh": "我聽見鬧鐘。",
-          "grammar": "陽性第四格 den。"
+          "sentence": "Ich bezahle mit ___.",
+          "answer": "der Münze",
+          "word": "die Münze",
+          "hint": "硬幣"
         },
         {
-          "sentence": "Du ___ um sieben Uhr auf.",
-          "hint": "起床",
-          "answer": "stehst",
-          "zh": "你七點起床。",
-          "grammar": "auf 位於句尾。"
-        },
-        {
-          "sentence": "Meine Schwester ___ jeden Morgen.",
-          "hint": "淋浴",
-          "answer": "duscht",
-          "zh": "我的姊妹每天早上淋浴。",
-          "grammar": "第三人稱單數 duscht。"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "unit": 5,
-      "day": 4,
-      "theme": "運動與休閒",
-      "nouns": [
-        {
-          "word": "die Sporthalle",
-          "meaning": "體育館",
-          "plural": "die Sporthallen",
-          "gen": "der Sporthalle",
-          "dat": "der Sporthalle",
-          "acc": "die Sporthalle",
-          "example": "Wir spielen Volleyball in der Sporthalle.",
-          "zh": "我們在體育館打排球。",
-          "icon": "🏐"
-        },
-        {
-          "word": "die Mannschaft",
-          "meaning": "球隊",
-          "plural": "die Mannschaften",
-          "gen": "der Mannschaft",
-          "dat": "der Mannschaft",
-          "acc": "die Mannschaft",
-          "example": "Unsere Mannschaft spielt heute gut.",
-          "zh": "我們球隊今天表現很好。",
-          "icon": "👥"
-        },
-        {
-          "word": "der Schläger",
-          "meaning": "球拍",
-          "plural": "die Schläger",
-          "gen": "des Schlägers",
-          "dat": "dem Schläger",
-          "acc": "den Schläger",
-          "example": "Mein Schläger liegt in der Tasche.",
-          "zh": "我的球拍在袋子裡。",
-          "icon": "🏸"
-        },
-        {
-          "word": "das Tor",
-          "meaning": "球門",
-          "plural": "die Tore",
-          "gen": "des Tors",
-          "dat": "dem Tor",
-          "acc": "das Tor",
-          "example": "Der Ball fliegt ins Tor.",
-          "zh": "球飛進球門。",
-          "icon": "🥅"
-        },
-        {
-          "word": "der Trainer",
-          "meaning": "教練（男性）",
-          "plural": "die Trainer",
-          "gen": "des Trainers",
-          "dat": "dem Trainer",
-          "acc": "den Trainer",
-          "example": "Der Trainer erklärt das Spiel.",
-          "zh": "教練講解比賽。",
-          "icon": "🧑‍🏫"
-        }
-      ],
-      "verbs": [
-        {
-          "word": "werfen",
-          "meaning": "投擲",
-          "forms": [
-            "werfe",
-            "wirfst",
-            "wirft",
-            "werfen",
-            "werft",
-            "werfen"
-          ],
-          "example": "Ich werfe den Ball.",
-          "zh": "我投球。",
-          "icon": "🤾"
-        },
-        {
-          "word": "fangen",
-          "meaning": "接住",
-          "forms": [
-            "fange",
-            "fängst",
-            "fängt",
-            "fangen",
-            "fangt",
-            "fangen"
-          ],
-          "example": "Das Kind fängt den Ball.",
-          "zh": "孩子接住球。",
-          "icon": "👐"
-        },
-        {
-          "word": "schießen",
-          "meaning": "射門",
-          "forms": [
-            "schieße",
-            "schießt",
-            "schießt",
-            "schießen",
-            "schießt",
-            "schießen"
-          ],
-          "example": "Er schießt ein Tor.",
-          "zh": "他踢進一球。",
-          "icon": "⚽"
-        },
-        {
-          "word": "trainieren",
-          "meaning": "訓練",
-          "forms": [
-            "trainiere",
-            "trainierst",
-            "trainiert",
-            "trainieren",
-            "trainiert",
-            "trainieren"
-          ],
-          "example": "Wir trainieren jeden Dienstag.",
-          "zh": "我們每週二訓練。",
-          "icon": "🏋️"
-        },
-        {
-          "word": "zuschauen",
-          "meaning": "在旁觀看",
-          "forms": [
-            "schaue zu",
-            "schaust zu",
-            "schaut zu",
-            "schauen zu",
-            "schaut zu",
-            "schauen zu"
-          ],
-          "example": "Mein Vater schaut beim Spiel zu.",
-          "zh": "爸爸在旁觀看比賽。",
-          "icon": "👀"
-        }
-      ],
-      "review": [
-        {
-          "sentence": "Ich wasche meine Hände mit ___.",
-          "hint": "肥皂（單數、第三格）",
-          "answer": "der Seife",
-          "zh": "我用肥皂洗手。",
-          "grammar": "mit 第三格。"
-        },
-        {
-          "sentence": "Nach ___ gehe ich zur Schule.",
-          "hint": "早餐（單數、第三格）",
-          "answer": "dem Frühstück",
-          "zh": "早餐後我去學校。",
-          "grammar": "nach 第三格。"
-        },
-        {
-          "sentence": "Du ___ deine Haare.",
-          "hint": "梳頭",
-          "answer": "kämmst",
-          "zh": "你梳頭髮。",
-          "grammar": "du：kämmst。"
-        },
-        {
-          "sentence": "Wir ___ jeden Morgen zusammen.",
-          "hint": "吃早餐",
-          "answer": "frühstücken",
-          "zh": "我們每天早晨一起吃早餐。",
-          "grammar": "wir 用原形。"
-        },
-        {
-          "sentence": "Der Wecker ___ um sechs Uhr.",
-          "hint": "響鈴",
-          "answer": "klingelt",
-          "zh": "鬧鐘六點響。",
-          "grammar": "第三人稱單數 -t。"
-        }
-      ],
-      "post": [
-        {
-          "sentence": "Ich gehe heute in ___.",
-          "hint": "體育館（單數、第四格）",
-          "answer": "die Sporthalle",
-          "zh": "我今天去體育館。",
-          "grammar": "in 方向第四格。"
-        },
-        {
-          "sentence": "Der Trainer hilft ___.",
-          "hint": "球隊（單數、第三格）",
-          "answer": "der Mannschaft",
-          "zh": "教練幫球隊。",
-          "grammar": "helfen 第三格。"
-        },
-        {
-          "sentence": "Ich brauche ___ für Tennis.",
-          "hint": "球拍（單數、第四格）",
-          "answer": "den Schläger",
-          "zh": "我打網球需要球拍。",
-          "grammar": "陽性第四格 den。"
-        },
-        {
-          "sentence": "Du ___ den Ball sehr weit.",
-          "hint": "投擲",
-          "answer": "wirfst",
-          "zh": "你把球扔得很遠。",
-          "grammar": "du：wirfst。"
-        },
-        {
-          "sentence": "Mein Bruder ___ den Ball.",
-          "hint": "接住",
-          "answer": "fängt",
-          "zh": "我的兄弟接住球。",
-          "grammar": "er：fängt。"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "unit": 5,
-      "day": 5,
-      "theme": "數位生活與溝通",
-      "nouns": [
-        {
-          "word": "das Handy",
-          "meaning": "手機",
-          "plural": "die Handys",
-          "gen": "des Handys",
-          "dat": "dem Handy",
-          "acc": "das Handy",
-          "example": "Mein Handy liegt auf dem Tisch.",
-          "zh": "我的手機在桌上。",
-          "icon": "📱"
-        },
-        {
-          "word": "die Nachricht",
-          "meaning": "訊息",
-          "plural": "die Nachrichten",
-          "gen": "der Nachricht",
-          "dat": "der Nachricht",
-          "acc": "die Nachricht",
-          "example": "Ich bekomme eine Nachricht von meinem Freund.",
-          "zh": "我收到朋友的訊息。",
-          "icon": "💬"
-        },
-        {
-          "word": "die Tastatur",
-          "meaning": "鍵盤",
-          "plural": "die Tastaturen",
-          "gen": "der Tastatur",
-          "dat": "der Tastatur",
-          "acc": "die Tastatur",
-          "example": "Ich schreibe mit der Tastatur.",
-          "zh": "我用鍵盤打字。",
-          "icon": "⌨️"
-        },
-        {
-          "word": "der Bildschirm",
-          "meaning": "螢幕",
-          "plural": "die Bildschirme",
-          "gen": "des Bildschirms",
-          "dat": "dem Bildschirm",
-          "acc": "den Bildschirm",
-          "example": "Auf dem Bildschirm sehe ich ein Bild.",
-          "zh": "我在螢幕上看見圖片。",
-          "icon": "🖥️"
-        },
-        {
-          "word": "das Passwort",
-          "meaning": "密碼",
-          "plural": "die Passwörter",
-          "gen": "des Passworts",
-          "dat": "dem Passwort",
-          "acc": "das Passwort",
-          "example": "Ich vergesse mein Passwort nicht.",
-          "zh": "我不忘記密碼。",
-          "icon": "🔐"
-        }
-      ],
-      "verbs": [
-        {
-          "word": "schicken",
-          "meaning": "發送",
-          "forms": [
-            "schicke",
-            "schickst",
-            "schickt",
-            "schicken",
-            "schickt",
-            "schicken"
-          ],
-          "example": "Ich schicke dir ein Foto.",
-          "zh": "我傳照片給你。",
-          "icon": "📤"
-        },
-        {
-          "word": "telefonieren",
-          "meaning": "打電話",
-          "forms": [
-            "telefoniere",
-            "telefonierst",
-            "telefoniert",
-            "telefonieren",
-            "telefoniert",
-            "telefonieren"
-          ],
-          "example": "Ich telefoniere mit meinem Freund.",
-          "zh": "我和朋友通電話。",
-          "icon": "☎️"
-        },
-        {
-          "word": "tippen",
-          "meaning": "打字",
-          "forms": [
-            "tippe",
-            "tippst",
-            "tippt",
-            "tippen",
-            "tippt",
-            "tippen"
-          ],
-          "example": "Du tippst sehr schnell.",
-          "zh": "你打字很快。",
-          "icon": "👨‍💻"
-        },
-        {
-          "word": "speichern",
-          "meaning": "儲存",
-          "forms": [
-            "speichere",
-            "speicherst",
-            "speichert",
-            "speichern",
-            "speichert",
-            "speichern"
-          ],
-          "example": "Ich speichere meine Hausaufgaben.",
-          "zh": "我儲存作業。",
-          "icon": "💾"
-        },
-        {
-          "word": "drucken",
-          "meaning": "列印",
-          "forms": [
-            "drucke",
-            "druckst",
-            "druckt",
-            "drucken",
-            "druckt",
-            "drucken"
-          ],
-          "example": "Der Lehrer druckt das Arbeitsblatt.",
-          "zh": "老師列印學習單。",
-          "icon": "🖨️"
-        }
-      ],
-      "review": [
-        {
-          "sentence": "Der Ball liegt neben ___.",
-          "hint": "球門（單數、第三格）",
-          "answer": "dem Tor",
-          "zh": "球在球門旁。",
-          "grammar": "neben 表示位置第三格。"
-        },
-        {
-          "sentence": "Die Kinder hören ___.",
-          "hint": "教練（單數、第四格）",
-          "answer": "den Trainer",
-          "zh": "孩子們聽教練說話。",
-          "grammar": "陽性第四格 den。"
-        },
-        {
-          "sentence": "Du ___ den Ball ins Tor.",
-          "hint": "射門",
-          "answer": "schießt",
-          "zh": "你把球踢進球門。",
-          "grammar": "du：schießt。"
-        },
-        {
-          "sentence": "Ihr ___ jeden Mittwoch.",
-          "hint": "訓練",
-          "answer": "trainiert",
-          "zh": "你們每週三訓練。",
-          "grammar": "ihr：trainiert。"
-        },
-        {
-          "sentence": "Meine Mutter ___ beim Spiel zu.",
-          "hint": "在旁觀看",
-          "answer": "schaut",
-          "zh": "媽媽在旁邊看比賽。",
-          "grammar": "可分前綴 zu 句尾。"
-        }
-      ],
-      "post": [
-        {
-          "sentence": "Ich suche ___.",
-          "hint": "手機（單數、第四格）",
-          "answer": "das Handy",
-          "zh": "我找手機。",
-          "grammar": "中性第四格 das。"
-        },
-        {
-          "sentence": "Du liest ___.",
-          "hint": "訊息（單數、第四格）",
-          "answer": "die Nachricht",
-          "zh": "你閱讀訊息。",
-          "grammar": "陰性第四格 die。"
-        },
-        {
-          "sentence": "Die Buchstaben stehen auf ___.",
-          "hint": "鍵盤（單數、第三格）",
-          "answer": "der Tastatur",
-          "zh": "字母在鍵盤上。",
-          "grammar": "auf 表示位置第三格。"
-        },
-        {
-          "sentence": "Du ___ mir eine Nachricht.",
-          "hint": "發送",
-          "answer": "schickst",
-          "zh": "你發給我一則訊息。",
-          "grammar": "du：schickst。"
-        },
-        {
-          "sentence": "Mein Vater ___ jeden Abend mit Oma.",
-          "hint": "打電話",
-          "answer": "telefoniert",
-          "zh": "爸爸每天晚上和奶奶通話。",
-          "grammar": "第三人稱單數。"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "unit": 5,
-      "day": 6,
-      "theme": "第五單元50詞大考",
-      "exam": [
-        {
-          "type": "noun",
-          "word": "der Stundenplan",
-          "sentence": "Der Lehrer erklärt ___.",
-          "hint": "課表（單數、第四格）",
-          "answer": "den Stundenplan",
-          "zh": "老師講解課表。",
-          "grammar": "erklären 的受詞使用第四格。"
-        },
-        {
-          "type": "noun",
-          "word": "die Pause",
-          "sentence": "Die Kinder spielen in ___.",
-          "hint": "休息時間（單數、第三格）",
-          "answer": "der Pause",
-          "zh": "孩子們在休息時間玩。",
-          "grammar": "表示時間情境的 in der Pause 用第三格。"
-        },
-        {
-          "type": "noun",
-          "word": "die Prüfung",
-          "sentence": "Morgen schreibe ich ___.",
-          "hint": "考試（單數、第四格）",
-          "answer": "die Prüfung",
-          "zh": "我明天參加考試。",
-          "grammar": "schreiben + Prüfung 使用第四格。"
-        },
-        {
-          "type": "noun",
-          "word": "die Note",
-          "sentence": "Ich freue mich über ___.",
-          "hint": "分數、成績（單數、第四格）",
-          "answer": "die Note",
-          "zh": "我對這個成績感到高興。",
-          "grammar": "über 後表示對某事高興時搭配第四格。"
-        },
-        {
-          "type": "noun",
-          "word": "das Wörterbuch",
-          "sentence": "Ich suche das Wort in ___.",
-          "hint": "字典（單數、第三格）",
-          "answer": "dem Wörterbuch",
-          "zh": "我在字典裡找這個詞。",
-          "grammar": "in 表示位置使用第三格。"
-        },
-        {
-          "type": "noun",
-          "word": "der Rucksack",
-          "sentence": "Ich trage ___.",
-          "hint": "背包（單數、第四格）",
-          "answer": "den Rucksack",
-          "zh": "我背著背包。",
-          "grammar": "tragen 的直接受詞使用第四格。"
-        },
-        {
-          "type": "noun",
-          "word": "die Bibliothek",
-          "sentence": "Wir lernen in ___.",
-          "hint": "圖書館（單數、第三格）",
-          "answer": "der Bibliothek",
-          "zh": "我們在圖書館學習。",
-          "grammar": "in 表示位置使用第三格。"
-        },
-        {
-          "type": "noun",
-          "word": "das Lineal",
-          "sentence": "Ich zeichne eine Linie mit ___.",
-          "hint": "直尺（單數、第三格）",
-          "answer": "dem Lineal",
-          "zh": "我用尺畫一條線。",
-          "grammar": "mit 使用第三格。"
-        },
-        {
-          "type": "noun",
-          "word": "die Kreide",
-          "sentence": "Der Lehrer schreibt mit ___.",
-          "hint": "粉筆（單數、第三格）",
-          "answer": "der Kreide",
-          "zh": "老師用粉筆寫字。",
-          "grammar": "mit 使用第三格。"
-        },
-        {
-          "type": "noun",
-          "word": "das Arbeitsblatt",
-          "sentence": "Die Kinder lesen ___.",
-          "hint": "學習單（單數、第四格）",
-          "answer": "das Arbeitsblatt",
-          "zh": "孩子們閱讀學習單。",
-          "grammar": "lesen 的直接受詞使用第四格。"
-        },
-        {
-          "type": "noun",
-          "word": "die Zahnbürste",
-          "sentence": "Ich kaufe ___.",
-          "hint": "牙刷（單數、第四格）",
-          "answer": "die Zahnbürste",
-          "zh": "我購買那支牙刷。",
-          "grammar": "kaufen 的直接受詞使用第四格。"
-        },
-        {
-          "type": "noun",
-          "word": "der Spiegel",
-          "sentence": "Ich sehe mich in ___.",
-          "hint": "鏡子（單數、第三格）",
-          "answer": "dem Spiegel",
-          "zh": "我在鏡子裡看見自己。",
-          "grammar": "in 表示位置使用第三格。"
-        },
-        {
-          "type": "noun",
-          "word": "der Wecker",
-          "sentence": "Ich höre ___.",
-          "hint": "鬧鐘（單數、第四格）",
-          "answer": "den Wecker",
-          "zh": "我聽到鬧鐘。",
-          "grammar": "hören 的直接受詞使用第四格。"
-        },
-        {
-          "type": "noun",
-          "word": "die Seife",
-          "sentence": "Ich wasche meine Hände mit ___.",
-          "hint": "肥皂（單數、第三格）",
-          "answer": "der Seife",
-          "zh": "我用肥皂洗手。",
-          "grammar": "mit 使用第三格。"
-        },
-        {
-          "type": "noun",
-          "word": "das Frühstück",
-          "sentence": "Nach ___ gehe ich zur Schule.",
-          "hint": "早餐（單數、第三格）",
-          "answer": "dem Frühstück",
-          "zh": "早餐後我去上學。",
-          "grammar": "nach 使用第三格。"
-        },
-        {
-          "type": "noun",
-          "word": "die Sporthalle",
-          "sentence": "Wir spielen in ___.",
-          "hint": "體育館（單數、第三格）",
-          "answer": "der Sporthalle",
-          "zh": "我們在體育館運動。",
-          "grammar": "in 表示位置使用第三格。"
-        },
-        {
-          "type": "noun",
-          "word": "die Mannschaft",
-          "sentence": "Der Trainer hilft ___.",
-          "hint": "球隊（單數、第三格）",
-          "answer": "der Mannschaft",
-          "zh": "教練幫助球隊。",
-          "grammar": "helfen 使用第三格。"
-        },
-        {
-          "type": "noun",
-          "word": "der Schläger",
-          "sentence": "Ich spiele mit ___.",
-          "hint": "球拍（單數、第三格）",
-          "answer": "dem Schläger",
-          "zh": "我使用球拍打球。",
-          "grammar": "mit 使用第三格。"
-        },
-        {
-          "type": "noun",
-          "word": "das Tor",
-          "sentence": "Der Ball fliegt in ___.",
-          "hint": "球門（單數、第四格）",
-          "answer": "das Tor",
-          "zh": "球飛進球門。",
-          "grammar": "in 表示方向使用第四格。"
-        },
-        {
-          "type": "noun",
-          "word": "der Trainer",
-          "sentence": "Die Kinder hören ___.",
-          "hint": "教練（男性）（單數、第四格）",
-          "answer": "den Trainer",
-          "zh": "孩子們聽教練說話。",
-          "grammar": "hören 的直接受詞使用第四格。"
-        },
-        {
-          "type": "noun",
-          "word": "das Handy",
-          "sentence": "Ich suche ___.",
-          "hint": "手機（單數、第四格）",
-          "answer": "das Handy",
-          "zh": "我正在找那部手機。",
-          "grammar": "suchen 的直接受詞使用第四格。"
-        },
-        {
-          "type": "noun",
-          "word": "die Nachricht",
-          "sentence": "Du liest ___.",
-          "hint": "訊息（單數、第四格）",
-          "answer": "die Nachricht",
-          "zh": "你閱讀那則訊息。",
-          "grammar": "lesen 的直接受詞使用第四格。"
-        },
-        {
-          "type": "noun",
-          "word": "die Tastatur",
-          "sentence": "Die Buchstaben stehen auf ___.",
-          "hint": "鍵盤（單數、第三格）",
-          "answer": "der Tastatur",
-          "zh": "字母印在鍵盤上。",
-          "grammar": "auf 表示位置使用第三格。"
-        },
-        {
-          "type": "noun",
-          "word": "der Bildschirm",
-          "sentence": "Ich sehe ein Bild auf ___.",
-          "hint": "螢幕（單數、第三格）",
-          "answer": "dem Bildschirm",
-          "zh": "我在螢幕上看見一張圖片。",
-          "grammar": "auf 表示位置使用第三格。"
-        },
-        {
-          "type": "noun",
-          "word": "das Passwort",
-          "sentence": "Ich vergesse ___.",
-          "hint": "密碼（單數、第四格）",
-          "answer": "das Passwort",
-          "zh": "我忘了密碼。",
-          "grammar": "vergessen 的直接受詞使用第四格。"
-        },
-        {
-          "type": "verb",
-          "word": "rechnen",
-          "sentence": "Ich ___ die Aufgabe.",
-          "hint": "計算",
-          "answer": "rechne",
-          "zh": "我計算這道題目。",
-          "grammar": "ich 的現在式詞尾為 -e。"
-        },
-        {
-          "type": "verb",
-          "word": "zählen",
-          "sentence": "Du ___ von eins bis zehn.",
-          "hint": "數數",
-          "answer": "zählst",
-          "zh": "你從一數到十。",
-          "grammar": "du 的現在式詞尾為 -st。"
-        },
-        {
-          "type": "verb",
-          "word": "wiederholen",
-          "sentence": "Wir ___ die neuen Wörter.",
-          "hint": "複習、重複",
-          "answer": "wiederholen",
-          "zh": "我們複習新詞。",
-          "grammar": "wir 使用動詞原形。"
-        },
-        {
-          "type": "verb",
-          "word": "kontrollieren",
-          "sentence": "Der Lehrer ___ unsere Antworten.",
-          "hint": "檢查",
-          "answer": "kontrolliert",
-          "zh": "老師檢查我們的答案。",
-          "grammar": "第三人稱單數使用 -t。"
-        },
-        {
-          "type": "verb",
-          "word": "verbessern",
-          "sentence": "Du ___ deine Fehler.",
-          "hint": "改善、訂正",
-          "answer": "verbesserst",
-          "zh": "你訂正自己的錯誤。",
-          "grammar": "du 使用 -st。"
-        },
-        {
-          "type": "verb",
-          "word": "zeichnen",
-          "sentence": "Meine Schwester ___ ein Haus.",
-          "hint": "畫圖",
-          "answer": "zeichnet",
-          "zh": "我的姊妹畫一棟房子。",
-          "grammar": "第三人稱單數使用 -t。"
-        },
-        {
-          "type": "verb",
-          "word": "ausleihen",
-          "sentence": "Ich ___ ein Buch aus.",
-          "hint": "借用",
-          "answer": "leihe",
-          "zh": "我借一本書。",
-          "grammar": "可分前綴 aus 已置於句末，只填變位動詞。"
-        },
-        {
-          "type": "verb",
-          "word": "markieren",
-          "sentence": "Wir ___ die wichtigen Wörter.",
-          "hint": "標記",
-          "answer": "markieren",
-          "zh": "我們標記重要的詞。",
-          "grammar": "wir 使用動詞原形。"
-        },
-        {
-          "type": "verb",
-          "word": "ausfüllen",
-          "sentence": "Du ___ das Arbeitsblatt aus.",
-          "hint": "填寫",
-          "answer": "füllst",
-          "zh": "你填寫學習單。",
-          "grammar": "可分前綴 aus 已置於句末。"
-        },
-        {
-          "type": "verb",
-          "word": "unterstreichen",
-          "sentence": "Ihr ___ den Satz.",
-          "hint": "畫底線",
-          "answer": "unterstreicht",
-          "zh": "你們在句子下畫底線。",
-          "grammar": "ihr 使用 -t；unterstreichen 不可分。"
-        },
-        {
-          "type": "verb",
-          "word": "aufstehen",
-          "sentence": "Ich ___ um sieben Uhr auf.",
-          "hint": "起床",
-          "answer": "stehe",
-          "zh": "我七點起床。",
-          "grammar": "可分前綴 auf 已置於句末。"
-        },
-        {
-          "type": "verb",
-          "word": "duschen",
-          "sentence": "Er ___ jeden Morgen.",
-          "hint": "淋浴",
-          "answer": "duscht",
-          "zh": "他每天早上淋浴。",
-          "grammar": "第三人稱單數使用 -t。"
-        },
-        {
-          "type": "verb",
-          "word": "kämmen",
-          "sentence": "Du ___ deine Haare.",
-          "hint": "梳頭",
-          "answer": "kämmst",
-          "zh": "你梳頭髮。",
-          "grammar": "du 使用 -st。"
-        },
-        {
-          "type": "verb",
+          "sentence": "Wann ___ du?",
+          "answer": "frühstückst",
           "word": "frühstücken",
-          "sentence": "Wir ___ zusammen.",
-          "hint": "吃早餐",
-          "answer": "frühstücken",
-          "zh": "我們一起吃早餐。",
-          "grammar": "wir 使用動詞原形。"
+          "hint": "吃早餐"
         },
         {
-          "type": "verb",
-          "word": "klingeln",
-          "sentence": "Der Wecker ___ um sechs Uhr.",
-          "hint": "響鈴",
-          "answer": "klingelt",
-          "zh": "鬧鐘在六點響。",
-          "grammar": "第三人稱單數使用 -t。"
-        },
-        {
-          "type": "verb",
-          "word": "werfen",
-          "sentence": "Du ___ den Ball.",
-          "hint": "投擲",
-          "answer": "wirfst",
-          "zh": "你丟球。",
-          "grammar": "werfen 在 du 變位發生 e → i。"
-        },
-        {
-          "type": "verb",
-          "word": "fangen",
-          "sentence": "Er ___ den Ball.",
-          "hint": "接住",
-          "answer": "fängt",
-          "zh": "他接住球。",
-          "grammar": "fangen 在 er 變位發生 a → ä。"
-        },
-        {
-          "type": "verb",
-          "word": "schießen",
-          "sentence": "Wir ___ aufs Tor.",
-          "hint": "射門",
-          "answer": "schießen",
-          "zh": "我們朝球門射門。",
-          "grammar": "wir 使用動詞原形。"
-        },
-        {
-          "type": "verb",
-          "word": "trainieren",
-          "sentence": "Ihr ___ jeden Mittwoch.",
-          "hint": "訓練",
-          "answer": "trainiert",
-          "zh": "你們每星期三訓練。",
-          "grammar": "ihr 使用 -t。"
-        },
-        {
-          "type": "verb",
-          "word": "zuschauen",
-          "sentence": "Ich ___ beim Spiel zu.",
-          "hint": "在旁觀看",
-          "answer": "schaue",
-          "zh": "我在旁觀看比賽。",
-          "grammar": "可分前綴 zu 已置於句末。"
-        },
-        {
-          "type": "verb",
-          "word": "schicken",
-          "sentence": "Ich ___ dir ein Foto.",
-          "hint": "發送",
-          "answer": "schicke",
-          "zh": "我傳一張照片給你。",
-          "grammar": "ich 的現在式詞尾為 -e。"
-        },
-        {
-          "type": "verb",
-          "word": "telefonieren",
-          "sentence": "Du ___ mit Oma.",
-          "hint": "打電話",
-          "answer": "telefonierst",
-          "zh": "你和奶奶通電話。",
-          "grammar": "du 使用 -st。"
-        },
-        {
-          "type": "verb",
-          "word": "tippen",
-          "sentence": "Die Kinder ___ sehr schnell.",
-          "hint": "打字",
-          "answer": "tippen",
-          "zh": "孩子們打字很快。",
-          "grammar": "複數第三人稱使用動詞原形。"
-        },
-        {
-          "type": "verb",
-          "word": "speichern",
-          "sentence": "Mein Vater ___ die Datei.",
-          "hint": "儲存",
-          "answer": "speichert",
-          "zh": "我爸爸儲存檔案。",
-          "grammar": "第三人稱單數使用 -t。"
-        },
-        {
-          "type": "verb",
-          "word": "drucken",
-          "sentence": "Wir ___ das Arbeitsblatt.",
-          "hint": "列印",
-          "answer": "drucken",
-          "zh": "我們列印學習單。",
-          "grammar": "wir 使用動詞原形。"
+          "sentence": "Wie ___ dir die Brötchen?",
+          "answer": "schmecken",
+          "word": "schmecken",
+          "hint": "合口味"
         }
-      ],
-      "nouns": [],
-      "verbs": [],
-      "review": [],
-      "post": []
+      ]
     }
-  ]
+  ],
+  "status": "第五單元目前確認已學第1至4天共40詞；原先早晨／運動／數位課未學，已移至下週待學；原50詞大考暫停，待正式學滿50詞後重建"
 }
