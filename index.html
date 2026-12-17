@@ -9,7 +9,7 @@
 #speak{background:#175449;color:white;box-shadow:0 4px #103a32}#speak:after{background:#fff9}
 </style>
 <div id="tools"><section><a class="drawer" id="speak" href="#voice" onclick="if(getStore().voiceUrl){openVoice();return false}"><small id="range">綜合練習</small><strong aria-hidden="true">▂▅▇▃▆▂</strong>德語口說練習</a>
-<div id="searchTools"><label for="wordSearch">搜尋德語單字或中文意思</label><div class="searchrow"><input id="wordSearch" type="search" autocomplete="off" placeholder="例如：Schule、學校、arbeiten" aria-label="搜尋德語單字或中文意思"><button id="micSearch" type="button" title="使用語音輸入">🎙 語音</button><button id="goSearch" type="button">搜尋</button></div><div class="searchHint">輸入文字或用麥克風說出單字；已學詞直接連到原課程，未學詞會另外建立新詞卡，不算入已學進度。</div><div id="searchResults" aria-live="polite"></div></div>
+<div id="searchTools"><label for="wordSearch">搜尋德語單字或中文意思</label><div class="searchrow"><input id="wordSearch" type="search" autocomplete="off" placeholder="例如：Schule、學校、arbeiten" aria-label="搜尋德語單字或中文意思"><button id="micSearch" type="button" title="使用語音輸入">🎙 語音</button><button id="goSearch" type="button">搜尋</button></div><div class="searchHint">輸入後按 Enter 即可搜尋，也可以使用麥克風；已學詞直接連到原課程，未學詞會另外建立新詞卡，不算入已學進度。</div><div id="searchResults" aria-live="polite"></div></div>
 <a class="drawer exam" href="#review"><small>交卷後即時更新</small><strong id="count">—</strong>需要再次鞏固的單字</a></section>
 <aside>口說練習可綁定固定的 ChatGPT 對話；所有已提交測驗與錯題會保存在本裝置。</aside></div>
 <style>
@@ -80,7 +80,7 @@ function learnedWordIndex(){const rows=[],seen=new Set();for(const e of allEntri
 function attachSearch(){
  const input=document.getElementById('wordSearch'),button=document.getElementById('goSearch'),mic=document.getElementById('micSearch');if(!input)return;
  const update=()=>showWordMatches(input.value);
- button.addEventListener('click',update);input.addEventListener('input',update);input.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();update()}});
+ button.addEventListener('click',update);input.addEventListener('input',update);input.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing&&e.keyCode!==229){e.preventDefault();update();const result=document.getElementById('searchResults');if(result&&result.textContent.trim())result.scrollIntoView({behavior:'smooth',block:'nearest'});}});
  const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
  if(!Recognition){mic.disabled=true;mic.title='此瀏覽器不支援語音辨識，請使用文字搜尋';return}
  mic.addEventListener('click',()=>{try{const rec=new Recognition();rec.lang='de-DE';rec.interimResults=false;rec.maxAlternatives=1;mic.textContent='🎙 聆聽中…';rec.onresult=e=>{input.value=e.results[0][0].transcript;update()};rec.onerror=e=>{document.getElementById('searchResults').innerHTML='<p class="warning">語音辨識未成功：'+esc(e.error)+'。請改用文字輸入，並確認麥克風權限。</p>'};rec.onend=()=>{mic.textContent='🎙 語音'};rec.start()}catch(err){mic.textContent='🎙 語音';alert('無法啟動語音辨識：'+err.message)}})
