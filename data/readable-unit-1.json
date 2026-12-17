@@ -2,7 +2,7 @@
   "unit": 1,
   "updated": "2026-12-17",
   "source": "data/original-unit-1.json",
-  "status": "可閱讀原版版型：已核對200詞結構、例句與現存詞形；對已經確認的 -s/-es 變體完整列出。原本未提供可作答大考題目，不偽造試卷。",
+  "status": "保留全部正確詞形，包括罕見但有效的複數及第二格變體；非日常常用形式以括號或註解標示。保留完整例句與翻譯。",
   "lessons": [
     {
       "unit": 1,
@@ -451,11 +451,12 @@
           "meaning": "水",
           "example": "Das Wasser ist kalt.",
           "zh": "水很冷。",
-          "plural": "日常用法通常不使用複數（不同水種另有專門用法）",
+          "plural": "die Wasser / die Wässer（依語意使用；日常談飲用水通常用單數）",
           "nom": "das Wasser",
           "gen": "des Wassers",
           "dat": "dem Wasser",
-          "acc": "das Wasser"
+          "acc": "das Wasser",
+          "note": "die Wasser 可指水域、水流；die Wässer 常見於不同水類或特殊液體，日常對話少用。"
         },
         {
           "order": 2,
