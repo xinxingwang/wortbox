@@ -35,10 +35,23 @@
 #tools #searchResults{max-height:520px;overflow:auto}
 @media(max-width:850px){#tools section{grid-template-columns:repeat(2,minmax(0,1fr))}#tools #searchTools{grid-column:span 1}}
 @media(max-width:650px){#tools section{grid-template-columns:1fr}#tools #searchTools{grid-column:auto}#tools #wordSearch{flex-basis:100%}#tools #goSearch,#tools #micSearch{flex:1}}
+
+/* Original Wortbox reading layout: one pictured word at a time; rows, not tables or a tile grid. */
+.studyWord{display:block;border-bottom:1px solid #e1e6e1;margin:0;padding:24px 0 30px}
+.wordTop{display:flex;align-items:center;gap:22px;min-height:180px;margin-bottom:20px}
+.wordPicture{display:grid;place-items:center;flex:0 0 185px;width:185px;height:185px;border-radius:20px;border:1px solid #e9eee7;background:#f9faf7;font-size:76px}
+.wordIdentity{min-width:0;font-size:18px}.wordIdentity strong{display:block;color:#202b27;font-size:21px;margin:6px 0 10px}.wordIdentity p{margin:8px 0}
+.inflectionRows{display:block;width:100%;margin:16px 0 26px}.inflectionRow{display:grid;grid-template-columns: minmax(0,62%) minmax(0,38%);gap:10px;padding:13px 0;border-bottom:1px solid #edf0ec;font-size:17px}
+.inflectionRow:last-child{border-bottom:0}.inflectionRow.heading{font-weight:750;border-bottom:1px solid #e0e6df}
+.inflectionRow .formValue{overflow-wrap:anywhere;white-space:normal}.exampleSentence{font-size:18px;margin:25px 0 18px}.exampleTranslation{font-size:18px;color:#303b36;margin:18px 0 6px}
+.studyNote{font-size:14px;color:#526962}.studyWord p{line-height:1.75}
+.oldcourse table,.oldcourse .mdTable{width:100%}.mdRow{display:grid;grid-template-columns:minmax(0,52%) minmax(0,48%);gap:12px;padding:9px 0;border-bottom:1px solid #edf0ec}.mdRow.heading{font-weight:700}
+.wordCollection{display:block}.wordCollection h2{color:#222;font-size:25px;margin:28px 0 8px}
+@media(max-width:600px){.wordTop{gap:14px;min-height:104px}.wordPicture{flex-basis:100px;width:100px;height:100px;font-size:45px}.wordIdentity{font-size:15px}.wordIdentity strong{font-size:19px}.inflectionRow{font-size:15px;grid-template-columns:50% 50%}.exampleSentence,.exampleTranslation{font-size:16px}}
 </style>
 <nav id="tracking" style="margin-top:16px"><a class="back" href="#records">查看每日成績與備份</a><a class="back" href="#voice">設定固定口說對話</a></nav><main></main><script>
 const main=document.querySelector('main');
-let DATA={lessons:[]},OLD={},LEGACY=null,filter=0;
+let DATA={lessons:[]},OLD={},READABLE={},LEGACY=null,filter=0;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function nfmt(d){return d.slice(5,7).replace(/^0/,'')+'/'+d.slice(8,10).replace(/^0/,'')}
 let EXTRA={lessons:[]};
@@ -117,10 +130,33 @@ function inline(s){return esc(s).replace(/\*\*(.*?)\*\*/g,'<b>$1</b>').replace(/
 function originalMarkdown(md){let out=[],cells=[],code=[],inCode=false;function flush(){if(!cells.length)return;out.push('<table>'+cells.map((line,i)=>{const a=line.trim().replace(/^\|\s*|\s*\|$/g,'').split('|').map(x=>x.trim());if(a.every(x=>/^[-: ]+$/.test(x)))return '';return '<tr>'+a.map(x=>'<td>'+inline(x)+'</td>').join('')+'</tr>'}).join('')+'</table>');cells=[]}
 for(const line of String(md||'').split('\n')){let t=line.trim();if(t.startsWith('```')){flush();if(inCode){out.push('<pre>'+esc(code.join('\n'))+'</pre>');code=[]}inCode=!inCode;continue}if(inCode){code.push(line);continue}if(t.startsWith('|')){cells.push(t);continue}flush();if(!t)continue;if(/^---+$/.test(t)){out.push('<hr>');continue}const h=t.match(/^(#{1,4})\s+(.+)/);if(h){let lv=Math.min(4,Number(h[1].length+1));out.push('<h'+lv+'>'+inline(h[2])+'</h'+lv+'>');continue}out.push('<p>'+inline(t)+'</p>')}flush();return out.join('')}
 function shell(e,body,notice){main.innerHTML='<nav><a class="back" href="#">← 學習櫃</a>　'+esc(e.date)+' · 單元 '+e.u+'</nav><aside>'+esc(notice)+'</aside><article>'+body+'</article><footer><a href="#">回學習櫃</a></footer>';window.scrollTo(0,0)}
-function showOriginal(e){shell(e,'<div class="oldcourse">'+originalMarkdown(e.original.markdown)+'</div>','原始教材 · 保留原版文字、四格表與動詞變位；原始互動考題及 art 圖片未包含在上傳資料中。')}
-function nounTable(n){return '<table><tr><td>單數格位</td><td>完整形式</td></tr>'+[['第一格',n.word],['第二格',n.gen],['第三格',n.dat],['第四格',n.acc]].map(x=>'<tr><td>'+x[0]+'</td><td>'+esc(x[1])+'</td></tr>').join('')+'</table>'}
-function verbTable(v){return '<table><tr><td>人稱</td><td>現在式（全部可接受形式）</td></tr>'+['ich','du','er / sie / es','wir','ihr','sie / Sie'].map((p,i)=>'<tr><td>'+p+'</td><td>'+esc(v.variants?.[i]?.join(' / ')||v.forms[i])+'</td></tr>').join('')+'</table>'}
-function vocabCards(ws,noun){return '<div class="deckwords">'+ws.map(w=>'<div class="vocab"><span class="pictureIcon" role="img" aria-label="'+esc(w.meaning)+'">'+esc(w.icon||'📚')+'</span><h3 lang="de">'+esc(w.word)+'</h3><div>'+esc(w.meaning)+'</div>'+(noun?'<p>複數：'+esc(w.plural)+'</p>'+nounTable(w):verbTable(w))+'<p lang="de">'+esc(w.example)+'</p><p>'+esc(w.zh)+'</p></div>').join('')+'</div>'}
+
+const PICTURE_EMOJI={
+"der Lehrer":"👨‍🏫","die Schule":"🏫","das Kind":"🧒","der Freund":"🤝","die Hausaufgabe":"📝","der Tisch":"🪑","das Buch":"📖","die Mutter":"👩","der Apfel":"🍎","das Haus":"🏠","der Vater":"👨","die Schwester":"👩","der Stuhl":"🪑","die Tasche":"👜","der Hund":"🐕","das Wasser":"💧","die Tür":"🚪","das Fenster":"🪟","der Bruder":"🧑","die Zeit":"🕒","die Familie":"👨‍👩‍👦","der Tag":"☀️","das Zimmer":"🛋️","der Ball":"⚽","die Frage":"❓",
+"der Bus":"🚌","die Straße":"🛣️","das Fahrrad":"🚲","der Stift":"🖊️","das Heft":"📒","die Milch":"🥛","das Brot":"🍞","die Banane":"🍌","der Computer":"💻","die Uhr":"⏰","das Bett":"🛏️","der Schrank":"🚪","die Jacke":"🧥","der Schuh":"👟","die Küche":"🍳","die Tomate":"🍅","die Karotte":"🥕","das Glas":"🥛","der Teller":"🍽️","der Löffel":"🥄","die Zitrone":"🍋","der Kürbis":"🎃","die Zwiebel":"🧅","die Gabel":"🍴","das Messer":"🔪",
+"das Klassenzimmer":"🏫","der Schüler":"👨‍🎓","die Tafel":"🧑‍🏫","der Bleistift":"✏️","der Radiergummi":"🧽","der Fußball":"⚽","der Park":"🌳","das Schwimmbad":"🏊","das Wochenende":"📅","die Musik":"🎵","der Supermarkt":"🛒","das Geld":"💶","der Bahnhof":"🚉","der Zug":"🚆","die Fahrkarte":"🎫","der Kopf":"🧑","die Hand":"✋","der Fuß":"🦶","das Auge":"👁️","der Arzt":"👩‍⚕️","der Wald":"🌲","der Baum":"🌳","der Berg":"⛰️","der Schnee":"❄️","die Sonne":"🌞",
+"die Hose":"👖","das T-Shirt":"👕","die Mütze":"🧢","das Geschäft":"🏪","der Preis":"💶","die Ampel":"🚦","die Brücke":"🌉","der Unfall":"🚧","die Polizei":"👮","die Kreuzung":"🚦","der Hals":"🗣️","das Fieber":"🌡️","die Spritze":"💉","die Apotheke":"💊","das Pflaster":"🩹","die Schublade":"🗄️","der Vorhang":"🪟","der Eimer":"🪣","das Handtuch":"🧺","der Staubsauger":"🧹","der Schal":"🧣","die Kerze":"🕯️","der Schlitten":"🛷","der Handschuh":"🧤","der Weihnachtsbaum":"🎄",
+"der Stundenplan":"📅","die Pause":"⏸️","die Prüfung":"📝","die Note":"💯","das Wörterbuch":"📘","der Rucksack":"🎒","die Bibliothek":"📚","das Lineal":"📏","die Kreide":"🖍️","das Arbeitsblatt":"📄","der Wind":"🌬️","die Wolke":"☁️","das Gewitter":"⛈️","der Regenschirm":"☂️","die Pfütze":"💦","die Bäckerei":"🏪","das Brötchen":"🥯","der Käse":"🧀","die Tüte":"🛍️","die Münze":"🪙"
+};
+function oneWord(w,index,noun){
+ const word=esc(w.word),icon=esc(w.icon||PICTURE_EMOJI[w.word]||(noun?'📚':'🔤'));
+ const forms=noun?[['第一格 Nominativ',w.nom||w.word],['第二格 Genitiv',w.gen],['第三格 Dativ',w.dat],['第四格 Akkusativ',w.acc]]:[['ich',w.forms?.[0]],['du',w.variants?.[1]?.join(' / ')||w.forms?.[1]],['er / sie / es',w.variants?.[2]?.join(' / ')||w.forms?.[2]],['wir',w.forms?.[3]],['ihr',w.forms?.[4]],['sie / Sie',w.forms?.[5]]];
+ const cols=forms.map(([key,value])=>'<div class="inflectionRow"><span>'+esc(key)+'</span><span class="formValue" lang="de">'+esc(value||'—')+'</span></div>').join('');
+ const plural=noun?'<p>複數： '+esc(w.plural||'—')+'</p>':'';
+ return '<section class="studyWord"><div class="wordTop"><span class="wordPicture" role="img" aria-label="'+word+'">'+icon+'</span><div class="wordIdentity"><strong>'+(index+1)+'. <span lang="de">'+word+'</span></strong><p>'+esc(w.meaning||'')+'</p>'+plural+'</div></div><div class="inflectionRows"><div class="inflectionRow heading"><span>'+(noun?'格位':'人稱')+'</span><span>完整形式</span></div>'+cols+'</div><p class="exampleSentence"><b>例句：</b> <span lang="de">'+esc(w.example||'')+'</span></p><p class="exampleTranslation">'+esc(w.zh||'')+'</p>'+(w.note?'<p class="studyNote">'+esc(w.note)+'</p>':'')+'</section>';
+}
+function studyContent(nouns,verbs){return '<div class="wordCollection"><h2>二、今日5個新名詞（Nomen）</h2>'+nouns.map((w,i)=>oneWord(w,i,true)).join('')+'<h2>三、今日5個新動詞（Verben）</h2>'+verbs.map((w,i)=>oneWord(w,i+5,false)).join('')+'</div>'}
+function showOriginal(e){
+ if(e.day===6){shell(e,'<h1>第'+e.u+'單元 · '+esc(e.title)+'</h1><p class="warning">原始檔僅保存此場考試的說明文字，沒有可還原的完整題目與答案；為避免出錯，暫不顯示虛構的互動試卷。</p><details><summary>查看原始考試說明</summary><div class="oldcourse">'+originalMarkdown(e.original.markdown)+'</div></details>','原始考試說明 · 無法還原原題');return}
+ const src=READABLE[e.u]?.lessons?.find(l=>l.day===e.day);
+ if(!src){shell(e,'<div class="warning">教材資料載入中或不可用，請重新整理。</div>','原始教材');return}
+ const nouns=src.words.filter(w=>w.order<=5),verbs=src.words.filter(w=>w.order>5);
+ const body='<h1>第'+e.u+'單元 · 第'+e.day+'天</h1><p>'+esc(e.date)+'</p>'+studyContent(nouns,verbs)+'<details style="margin-top:24px"><summary>查看當日原教材的補充文法與說明</summary><div class="oldcourse">'+originalMarkdown(e.original.markdown)+'</div></details>';
+ shell(e,body,'原始課程的逐詞閱讀版：圖片、完整四格／六人稱變位及例句，保留原始教材供核對。')
+}
+function nounTable(n){return oneWord(n,0,true)}
+function verbTable(v){return oneWord(v,5,false)}
+function vocabCards(ws,noun){return '<div class="wordCollection">'+ws.map((w,i)=>oneWord(w,i+(noun?0:5),noun)).join('')+'</div>'}
 function quizPart(lesson,kind){const qs=lesson[kind]||[];if(!qs.length)return '';const key=resultKey(lesson,kind);return '<h2>'+(kind==='review'?'昨日複習（100分）':'今日後測（100分）')+'</h2>'+quizHistory(key)+'<form id="q-'+kind+'">'+qs.map((q,i)=>'<div class="quizrow"><label>'+(i+1)+'. <span lang="de">'+esc(q.sentence)+'</span></label><div class="hint">提示：'+esc(q.hint)+'</div><input name="a'+i+'" required autocomplete="off" placeholder="填寫德語答案"><div id="r-'+kind+'-'+i+'"></div></div>').join('')+'<p><button class="primary" type="submit">提交並批改（自動保存）</button> <strong id="score-'+kind+'"></strong></p></form>'}
 function feedback(q,ok,a){return '<div class="result"><b class="'+(ok?'good':'bad')+'">'+(ok?'✓ 正確':'✗ 需訂正，已加入複習')+'</b><p>你的答案：'+esc(a||'（未填）')+' · 正確答案：'+esc(q.answer)+'</p><p lang="de">'+esc(q.sentence.replace('___',q.answer))+'</p><p>'+esc(q.zh||'')+'</p><small>'+esc(q.grammar||'')+'</small></div>'}
 function wireQuiz(lesson,kind){const qs=lesson[kind]||[];if(!qs.length)return;const form=document.getElementById('q-'+kind),key=resultKey(lesson,kind);bindQuizDraft(form,key);form.addEventListener('submit',ev=>{ev.preventDefault();const answers=qs.map((_,i)=>form.elements['a'+i].value);const res=recordAnswerSet(lesson,kind,qs,answers,20);qs.forEach((q,i)=>document.getElementById('r-'+kind+'-'+i).innerHTML=feedback(q,res.items[i].correct,answers[i]));document.getElementById('score-'+kind).textContent=res.score+'/100 · 已保存；可訂正後重考';form.insertAdjacentHTML('beforeend',quizHistory(key));})}
@@ -130,6 +166,6 @@ function showExam(e){const qs=e.modern.exam||[],l=e.modern,key=resultKey(l,'exam
 function review(){const items=mistakes();main.innerHTML='<nav><a class="back" href="#">← 學習櫃</a></nav><h1>需要再次鞏固的單字與錯題</h1><p>每次交卷後，所有答錯的題目會自動進來。重新填寫正確答案才能移出；不會直接顯示答案讓你跳過練習。</p>'+(items.length?'<article><p>目前 '+items.length+' 題待複習。</p>'+items.map((q,i)=>'<div class="quizrow"><label>'+(i+1)+'. <span lang="de">'+esc(q.sentence||'')+'</span></label><small>'+esc(q.date||'')+' · '+esc(q.source||'')+' · 提示：'+esc(q.hint||'')+'</small><form data-wrong="'+esc(q.id)+'"><input name="answer" required autocomplete="off" placeholder="重新填寫答案"><button type="submit">再次作答</button><div class="review-feedback"></div></form></div>').join('')+'</article>':'<article><p>目前沒有待複習的錯題。完成每日前測、後測或大考後，錯題會自動出現在這裡。</p></article>');for(const form of main.querySelectorAll('form[data-wrong]'))form.addEventListener('submit',ev=>{ev.preventDefault();const id=form.dataset.wrong,p=getStore(),q=p.wrong[id];if(!q){review();return}const answer=form.elements.answer.value.trim().normalize('NFC').replace(/\s+/g,' ');if(answer===q.answer){delete p.wrong[id];saveStore(p);review()}else{form.querySelector('.review-feedback').innerHTML='<div class="result bad">還不正確。請再試一次；題目會繼續保留。</div>'}});counts()}
 function render(){const hash=location.hash;if(hash==='#review'){review();return}if(hash==='#records'){recordCenter();return}if(hash==='#voice'){configureVoice();return}const ex=hash.match(/^#extra-([a-z]+)$/);if(ex){const l=EXTRA.lessons.find(x=>x.id===ex[1]);if(l)showExtra({u:5,day:l.originalDay,date:l.date,extra:l});else home();return}const m=hash.match(/^#lesson-(\d+)-(\d+)$/);if(!m){home();return}const e=allEntries().find(x=>!x.extra&&x.u===Number(m[1])&&x.day===Number(m[2]));if(!e){home();return}if(e.original)showOriginal(e);else showModern(e)}
 function getJSON(path){return fetch(path+'?v='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(path+': HTTP '+r.status);return r.json()})}
-async function init(){try{const paths=['data/lessons.json',...[1,2,3,4].map(i=>'data/original-unit-'+i+'.json'),'data/dec14-original.json'];const all=await Promise.all(paths.map(p=>getJSON(p)));DATA=all[0];for(let i=1;i<=4;i++)OLD[i]=all[i];EXTRA=all[5];render();attachSearch()}catch(err){main.innerHTML='<h1>無法載入課程</h1><p>'+esc(err.message)+'</p><p>請從 GitHub Pages 網址開啟 Wortbox，並重新整理網頁。</p>'}}
+async function init(){try{const paths=['data/lessons.json',...[1,2,3,4].map(i=>'data/original-unit-'+i+'.json'),'data/dec14-original.json',...[1,2,3,4].map(i=>'data/readable-unit-'+i+'.json')];const all=await Promise.all(paths.map(p=>getJSON(p)));DATA=all[0];for(let i=1;i<=4;i++){OLD[i]=all[i];READABLE[i]=all[i+5]}EXTRA=all[5];render();attachSearch()}catch(err){main.innerHTML='<h1>無法載入課程</h1><p>'+esc(err.message)+'</p><p>請從 GitHub Pages 網址開啟 Wortbox，並重新整理網頁。</p>'}}
 window.addEventListener('hashchange',render);init();
 </script></html>
