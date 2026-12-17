@@ -2,7 +2,7 @@
   "unit": 2,
   "updated": "2026-12-17",
   "source": "data/original-unit-2.json",
-  "status": "可閱讀原版版型：已核對200詞結構、例句與現存詞形；對已經確認的 -s/-es 變體完整列出。原本未提供可作答大考題目，不偽造試卷。",
+  "status": "保留全部正確詞形，包括罕見但有效的複數及第二格變體；非日常常用形式以括號或註解標示。保留完整例句與翻譯。",
   "lessons": [
     {
       "unit": 2,
@@ -161,11 +161,12 @@
           "meaning": "牛奶",
           "example": "Ich trinke jeden Morgen Milch.",
           "zh": "我每天早上喝牛奶。",
-          "plural": "日常用法通常不使用複數（不同奶種另有專門用法）",
+          "plural": "die Milche / die Milchen（專業領域使用，日常通常用單數）",
           "nom": "die Milch",
           "gen": "der Milch",
           "dat": "der Milch",
-          "acc": "die Milch"
+          "acc": "die Milch",
+          "note": "日常說「牛奶」通常用單數 die Milch；複數主要在專業語境出現。"
         },
         {
           "order": 2,
