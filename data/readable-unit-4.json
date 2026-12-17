@@ -2,7 +2,7 @@
   "unit": 4,
   "updated": "2026-12-17",
   "source": "data/original-unit-4.json",
-  "status": "逐詞還原的閱讀版，原始檔保留；罕見詞形改以註解呈現",
+  "status": "可閱讀原版版型：已核對200詞結構、例句與現存詞形；對已經確認的 -s/-es 變體完整列出。原本未提供可作答大考題目，不偽造試卷。",
   "lessons": [
     {
       "unit": 4,
@@ -596,7 +596,7 @@
           "meaning": "圍巾",
           "example": "Mein Bruder trägt einen blauen Schal.",
           "zh": "我的哥哥或弟弟戴著一條藍色圍巾。",
-          "plural": "die Schals（最常用；die Schale 也正確但少見）",
+          "plural": "die Schals（常用）；另一個正確但少見的形式：die Schale",
           "nom": "der Schal",
           "gen": "des Schals / des Schales",
           "dat": "dem Schal",
