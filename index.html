@@ -24,6 +24,17 @@
 <style>
 /* Functional controls only: leave all original layout selectors untouched. */
 .quizrow{border-bottom:1px solid #e3ebe5;padding:13px 0}.quizrow label{display:block;font-weight:600}.quizrow input{display:block;max-width:95%;width:490px;padding:11px;margin:6px 0;border:1px solid #b9cbbf;border-radius:10px;font-size:16px}.quizrow .hint{font-size:13px;color:#526962}.result{padding:10px;border-radius:7px;background:#edf5ee;margin-top:8px}.bad{color:#aa2d2d}.good{color:#147345}.primary{background:#173c36;color:white}.pictureIcon{font-size:45px;padding:12px;display:inline-block;background:#e5efe7;border-radius:15px}.deckwords{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.vocab{border:1px solid #dfe6dc;padding:15px;border-radius:12px}.vocab h3{margin:9px 0 0}.vocab table{font-size:13px}.vocab th{background:#e5efe7}.vocab td,.vocab th{border:1px solid #d9e3da;padding:5px 8px;text-align:left}.warning{padding:12px 15px;background:#fff0d4;border-radius:10px}.lessonHeading{font-size:22px;margin-top:25px}.oldcourse h3{font-size:19px;color:#175449}.oldcourse p{margin:8px 0}.oldcourse table{max-width:100%}.oldcourse pre{white-space:pre-wrap;overflow:auto}.reviewCard{padding:16px;border:1px solid #d9e3da;border-radius:12px;background:white}
+
+/* 搜尋固定在口說練習旁，手機版自動改為單欄。 */
+#tools section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;align-items:stretch}
+#tools #searchTools{grid-column:span 2;margin:0;padding:19px 22px;min-width:0;background:#e8f0e9;border:2px solid #175449;box-shadow:0 4px #b6cabc}
+#tools #searchTools label{font-size:23px;margin:0 0 12px;font-weight:750;color:#173c36}
+#tools #wordSearch{min-height:56px;font-size:19px;padding:12px 15px;flex:1 1 270px;min-width:0}
+#tools #goSearch,#tools #micSearch{font-size:17px;font-weight:650;min-height:52px;padding:10px 18px;background:#fff}
+#tools #goSearch{background:#175449;color:#fff}
+#tools #searchResults{max-height:520px;overflow:auto}
+@media(max-width:850px){#tools section{grid-template-columns:repeat(2,minmax(0,1fr))}#tools #searchTools{grid-column:span 1}}
+@media(max-width:650px){#tools section{grid-template-columns:1fr}#tools #searchTools{grid-column:auto}#tools #wordSearch{flex-basis:100%}#tools #goSearch,#tools #micSearch{flex:1}}
 </style>
 <nav id="tracking" style="margin-top:16px"><a class="back" href="#records">查看每日成績與備份</a><a class="back" href="#voice">設定固定口說對話</a></nav><main></main><script>
 const main=document.querySelector('main');
