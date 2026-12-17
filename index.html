@@ -127,8 +127,27 @@ for(let u=0;u<=5;u++){const b=document.createElement('button');b.textContent=u?'
 const target=main.querySelector('#courses');for(const e of entries){if(filter&&filter!==e.u)continue;const a=document.createElement('a');a.href=e.extra?'#extra-'+e.extra.id:'#lesson-'+e.u+'-'+e.day;a.className='drawer '+(e.day===6?'exam':e.u===5&&e.day===5&&!e.extra?'latest':'');a.innerHTML='<footer style="margin:0"><small>單元 0'+e.u+'</small><small>'+esc(e.date)+'</small></footer><strong>'+nfmt(e.date)+'</strong>'+esc(e.title)+(e.u===5&&e.day===6?' · 50題大考':'');target.append(a)}
 if(!target.children.length)target.innerHTML='<aside>此單元尚無課程。</aside>';counts()}
 function inline(s){return esc(s).replace(/\*\*(.*?)\*\*/g,'<b>$1</b>').replace(/\*(.*?)\*/g,'<i>$1</i>')}
-function originalMarkdown(md){let out=[],cells=[],code=[],inCode=false;function flush(){if(!cells.length)return;out.push('<table>'+cells.map((line,i)=>{const a=line.trim().replace(/^\|\s*|\s*\|$/g,'').split('|').map(x=>x.trim());if(a.every(x=>/^[-: ]+$/.test(x)))return '';return '<tr>'+a.map(x=>'<td>'+inline(x)+'</td>').join('')+'</tr>'}).join('')+'</table>');cells=[]}
-for(const line of String(md||'').split('\n')){let t=line.trim();if(t.startsWith('```')){flush();if(inCode){out.push('<pre>'+esc(code.join('\n'))+'</pre>');code=[]}inCode=!inCode;continue}if(inCode){code.push(line);continue}if(t.startsWith('|')){cells.push(t);continue}flush();if(!t)continue;if(/^---+$/.test(t)){out.push('<hr>');continue}const h=t.match(/^(#{1,4})\s+(.+)/);if(h){let lv=Math.min(4,Number(h[1].length+1));out.push('<h'+lv+'>'+inline(h[2])+'</h'+lv+'>');continue}out.push('<p>'+inline(t)+'</p>')}flush();return out.join('')}
+function originalMarkdown(md){
+ let out=[],cells=[],code=[],inCode=false;
+ function flush(){
+  if(!cells.length)return;
+  out.push('<div class="mdRows">'+cells.map((line,i)=>{
+   const a=line.trim().replace(/^\|\s*|\s*\|$/g,'').split('|').map(v=>v.trim());
+   if(a.every(v=>/^[-: ]+$/.test(v)))return '';
+   return '<div class="mdRow '+(i===0?'heading':'')+'">'+a.map(v=>'<span>'+inline(v)+'</span>').join('')+'</div>';
+  }).join('')+'</div>');cells=[];
+ }
+ for(const line of String(md||'').split('\n')){let t=line.trim();
+  if(t.startsWith('\x60\x60\x60')){flush();if(inCode){out.push('<pre>'+esc(code.join('\n'))+'</pre>');code=[]}inCode=!inCode;continue}
+  if(inCode){code.push(line);continue}
+  if(t.startsWith('|')){cells.push(t);continue}
+  flush();if(!t)continue;
+  if(/^---+$/.test(t)){out.push('<hr>');continue}
+  const m=t.match(/^(#{1,4})\s+(.+)/);if(m){let lv=Math.min(4,m[1].length+1);out.push('<h'+lv+'>'+inline(m[2])+'</h'+lv+'>');continue}
+  out.push('<p>'+inline(t)+'</p>')
+ }
+ flush();return out.join('');
+}
 function shell(e,body,notice){main.innerHTML='<nav><a class="back" href="#">← 學習櫃</a>　'+esc(e.date)+' · 單元 '+e.u+'</nav><aside>'+esc(notice)+'</aside><article>'+body+'</article><footer><a href="#">回學習櫃</a></footer>';window.scrollTo(0,0)}
 
 const PICTURE_EMOJI={
