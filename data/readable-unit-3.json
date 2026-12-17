@@ -1,0 +1,735 @@
+{
+  "unit": 3,
+  "updated": "2026-12-17",
+  "source": "data/original-unit-3.json",
+  "status": "逐詞還原的閱讀版，原始檔保留；罕見詞形改以註解呈現",
+  "lessons": [
+    {
+      "unit": 3,
+      "day": 1,
+      "date": "2026-11-26",
+      "title": "第 1 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "das Klassenzimmer",
+          "meaning": "教室",
+          "example": "Die Kinder lernen im Klassenzimmer.",
+          "zh": "孩子們在教室裡學習。",
+          "plural": "die Klassenzimmer",
+          "nom": "das Klassenzimmer",
+          "gen": "des Klassenzimmers",
+          "dat": "dem Klassenzimmer",
+          "acc": "das Klassenzimmer"
+        },
+        {
+          "order": 2,
+          "word": "der Schüler",
+          "meaning": "男學生",
+          "example": "Der Schüler liest ein Buch.",
+          "zh": "那位男學生正在閱讀一本書。",
+          "plural": "die Schüler",
+          "nom": "der Schüler",
+          "gen": "des Schülers",
+          "dat": "dem Schüler",
+          "acc": "den Schüler"
+        },
+        {
+          "order": 3,
+          "word": "die Tafel",
+          "meaning": "黑板",
+          "example": "Der Lehrer schreibt an die Tafel.",
+          "zh": "老師在黑板上寫字。",
+          "plural": "die Tafeln",
+          "nom": "die Tafel",
+          "gen": "der Tafel",
+          "dat": "der Tafel",
+          "acc": "die Tafel"
+        },
+        {
+          "order": 4,
+          "word": "der Bleistift",
+          "meaning": "鉛筆",
+          "example": "Ich schreibe mit einem Bleistift.",
+          "zh": "我用一支鉛筆寫字。",
+          "plural": "die Bleistifte",
+          "nom": "der Bleistift",
+          "gen": "des Bleistifts",
+          "dat": "dem Bleistift",
+          "acc": "den Bleistift"
+        },
+        {
+          "order": 5,
+          "word": "der Radiergummi",
+          "meaning": "橡皮擦",
+          "example": "Ich brauche einen Radiergummi.",
+          "zh": "我需要一個橡皮擦。",
+          "plural": "die Radiergummis",
+          "nom": "der Radiergummi",
+          "gen": "des Radiergummis",
+          "dat": "dem Radiergummi",
+          "acc": "den Radiergummi"
+        },
+        {
+          "order": 6,
+          "word": "verstehen",
+          "meaning": "理解、明白",
+          "example": "Ich verstehe die Frage nicht.",
+          "zh": "我不明白這個問題。",
+          "forms": [
+            "verstehe",
+            "verstehst",
+            "versteht",
+            "verstehen",
+            "versteht",
+            "verstehen"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "erklären",
+          "meaning": "解釋、說明",
+          "example": "Der Lehrer erklärt dem Schüler die Aufgabe.",
+          "zh": "老師向那位男學生解釋題目。",
+          "forms": [
+            "erkläre",
+            "erklärst",
+            "erklärt",
+            "erklären",
+            "erklärt",
+            "erklären"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "üben",
+          "meaning": "練習",
+          "example": "Wir üben jeden Tag Deutsch.",
+          "zh": "我們每天練習德語。",
+          "forms": [
+            "übe",
+            "übst",
+            "übt",
+            "üben",
+            "übt",
+            "üben"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "zeigen",
+          "meaning": "展示、指給別人看",
+          "example": "Ich zeige meinem Freund das Buch.",
+          "zh": "我把這本書給我的朋友看。",
+          "forms": [
+            "zeige",
+            "zeigst",
+            "zeigt",
+            "zeigen",
+            "zeigt",
+            "zeigen"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "vergessen",
+          "meaning": "忘記",
+          "example": "Mein Bruder vergisst seine Hausaufgaben.",
+          "zh": "我的哥哥或弟弟忘記了他的家庭作業。",
+          "forms": [
+            "vergesse",
+            "vergisst",
+            "vergisst",
+            "vergessen",
+            "vergesst",
+            "vergessen"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    },
+    {
+      "unit": 3,
+      "day": 2,
+      "date": "2026-11-27",
+      "title": "第 2 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "der Fußball",
+          "meaning": "足球",
+          "example": "Ich spiele mit dem Fußball.",
+          "zh": "我拿著足球玩。",
+          "plural": "die Fußbälle",
+          "nom": "der Fußball",
+          "gen": "des Fußballs",
+          "dat": "dem Fußball",
+          "acc": "den Fußball"
+        },
+        {
+          "order": 2,
+          "word": "der Park",
+          "meaning": "公園",
+          "example": "Die Kinder spielen im Park.",
+          "zh": "孩子們在公園裡玩耍。",
+          "plural": "die Parks",
+          "nom": "der Park",
+          "gen": "des Parks",
+          "dat": "dem Park",
+          "acc": "den Park"
+        },
+        {
+          "order": 3,
+          "word": "das Schwimmbad",
+          "meaning": "游泳池、游泳館",
+          "example": "Wir gehen heute ins Schwimmbad.",
+          "zh": "我們今天去游泳館。",
+          "plural": "die Schwimmbäder",
+          "nom": "das Schwimmbad",
+          "gen": "des Schwimmbades",
+          "dat": "dem Schwimmbad",
+          "acc": "das Schwimmbad"
+        },
+        {
+          "order": 4,
+          "word": "das Wochenende",
+          "meaning": "週末",
+          "example": "Am Wochenende spiele ich Fußball.",
+          "zh": "我週末踢足球。",
+          "plural": "die Wochenenden",
+          "nom": "das Wochenende",
+          "gen": "des Wochenendes",
+          "dat": "dem Wochenende",
+          "acc": "das Wochenende"
+        },
+        {
+          "order": 5,
+          "word": "die Musik",
+          "meaning": "音樂",
+          "example": "Meine Schwester hört gerne Musik.",
+          "zh": "我的姊姊或妹妹喜歡聽音樂。",
+          "plural": "die Musiken（極少使用，通常只用單數）",
+          "nom": "die Musik",
+          "gen": "der Musik",
+          "dat": "der Musik",
+          "acc": "die Musik"
+        },
+        {
+          "order": 6,
+          "word": "schwimmen",
+          "meaning": "游泳",
+          "example": "Wir schwimmen im Schwimmbad.",
+          "zh": "我們在游泳池裡游泳。",
+          "forms": [
+            "schwimme",
+            "schwimmst",
+            "schwimmt",
+            "schwimmen",
+            "schwimmt",
+            "schwimmen"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "springen",
+          "meaning": "跳躍",
+          "example": "Das Kind springt sehr hoch.",
+          "zh": "那個孩子跳得很高。",
+          "forms": [
+            "springe",
+            "springst",
+            "springt",
+            "springen",
+            "springt",
+            "springen"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "tanzen",
+          "meaning": "跳舞",
+          "example": "Meine Schwester tanzt gerne.",
+          "zh": "我的姊姊或妹妹喜歡跳舞。",
+          "forms": [
+            "tanze",
+            "tanzt",
+            "tanzt",
+            "tanzen",
+            "tanzt",
+            "tanzen"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "singen",
+          "meaning": "唱歌",
+          "example": "Die Kinder singen zusammen.",
+          "zh": "孩子們一起唱歌。",
+          "forms": [
+            "singe",
+            "singst",
+            "singt",
+            "singen",
+            "singt",
+            "singen"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "gewinnen",
+          "meaning": "贏、獲勝",
+          "example": "Wir gewinnen das Spiel.",
+          "zh": "我們贏得這場比賽。",
+          "forms": [
+            "gewinne",
+            "gewinnst",
+            "gewinnt",
+            "gewinnen",
+            "gewinnt",
+            "gewinnen"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    },
+    {
+      "unit": 3,
+      "day": 3,
+      "date": "2026-11-28",
+      "title": "第 3 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "der Supermarkt",
+          "meaning": "超級市場",
+          "example": "Meine Mutter kauft Brot im Supermarkt.",
+          "zh": "我媽媽在超級市場買麵包。",
+          "plural": "die Supermärkte",
+          "nom": "der Supermarkt",
+          "gen": "des Supermarkts",
+          "dat": "dem Supermarkt",
+          "acc": "den Supermarkt"
+        },
+        {
+          "order": 2,
+          "word": "das Geld",
+          "meaning": "錢、金錢",
+          "example": "Ich brauche Geld für das Buch.",
+          "zh": "我需要錢來買這本書。",
+          "plural": "die Gelder（多指款項、資金，日常通常使用單數）",
+          "nom": "das Geld",
+          "gen": "des Geldes",
+          "dat": "dem Geld",
+          "acc": "das Geld"
+        },
+        {
+          "order": 3,
+          "word": "der Bahnhof",
+          "meaning": "火車站",
+          "example": "Wir fahren zum Bahnhof.",
+          "zh": "我們搭車去火車站。",
+          "plural": "die Bahnhöfe",
+          "nom": "der Bahnhof",
+          "gen": "des Bahnhofs",
+          "dat": "dem Bahnhof",
+          "acc": "den Bahnhof"
+        },
+        {
+          "order": 4,
+          "word": "der Zug",
+          "meaning": "火車",
+          "example": "Mein Vater fährt mit dem Zug.",
+          "zh": "我爸爸搭火車。",
+          "plural": "die Züge",
+          "nom": "der Zug",
+          "gen": "des Zuges",
+          "dat": "dem Zug",
+          "acc": "den Zug"
+        },
+        {
+          "order": 5,
+          "word": "die Fahrkarte",
+          "meaning": "車票",
+          "example": "Ich kaufe eine Fahrkarte.",
+          "zh": "我買一張車票。",
+          "plural": "die Fahrkarten",
+          "nom": "die Fahrkarte",
+          "gen": "der Fahrkarte",
+          "dat": "der Fahrkarte",
+          "acc": "die Fahrkarte"
+        },
+        {
+          "order": 6,
+          "word": "verkaufen",
+          "meaning": "販賣、出售",
+          "example": "Der Mann verkauft Äpfel.",
+          "zh": "那位男子販賣蘋果。",
+          "forms": [
+            "verkaufe",
+            "verkaufst",
+            "verkauft",
+            "verkaufen",
+            "verkauft",
+            "verkaufen"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "kosten",
+          "meaning": "價值、售價為、花費",
+          "example": "Das Buch kostet zehn Euro.",
+          "zh": "這本書售價十歐元。",
+          "forms": [
+            "koste",
+            "kostest",
+            "kostet",
+            "kosten",
+            "kostet",
+            "kosten"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "schenken",
+          "meaning": "贈送、送禮物",
+          "example": "Ich schenke meinem Bruder ein Buch.",
+          "zh": "我送給哥哥或弟弟一本書。",
+          "forms": [
+            "schenke",
+            "schenkst",
+            "schenkt",
+            "schenken",
+            "schenkt",
+            "schenken"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "verlieren",
+          "meaning": "遺失、失去、輸掉",
+          "example": "Das Kind verliert seine Fahrkarte.",
+          "zh": "那個孩子弄丟了自己的車票。",
+          "forms": [
+            "verliere",
+            "verlierst",
+            "verliert",
+            "verlieren",
+            "verliert",
+            "verlieren"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "besuchen",
+          "meaning": "拜訪、探望、參觀",
+          "example": "Am Wochenende besuche ich meinen Freund.",
+          "zh": "週末我去拜訪我的朋友。",
+          "forms": [
+            "besuche",
+            "besuchst",
+            "besucht",
+            "besuchen",
+            "besucht",
+            "besuchen"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    },
+    {
+      "unit": 3,
+      "day": 4,
+      "date": "2026-11-29",
+      "title": "第 4 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "der Kopf",
+          "meaning": "頭、頭部",
+          "example": "Mein Kopf tut weh.",
+          "zh": "我的頭很痛。",
+          "plural": "die Köpfe",
+          "nom": "der Kopf",
+          "gen": "des Kopfes",
+          "dat": "dem Kopf",
+          "acc": "den Kopf"
+        },
+        {
+          "order": 2,
+          "word": "die Hand",
+          "meaning": "手",
+          "example": "Ich schreibe mit der rechten Hand.",
+          "zh": "我用右手寫字。",
+          "plural": "die Hände",
+          "nom": "die Hand",
+          "gen": "der Hand",
+          "dat": "der Hand",
+          "acc": "die Hand"
+        },
+        {
+          "order": 3,
+          "word": "der Fuß",
+          "meaning": "腳、足部",
+          "example": "Mein rechter Fuß tut weh.",
+          "zh": "我的右腳很痛。",
+          "plural": "die Füße",
+          "nom": "der Fuß",
+          "gen": "des Fußes",
+          "dat": "dem Fuß",
+          "acc": "den Fuß"
+        },
+        {
+          "order": 4,
+          "word": "das Auge",
+          "meaning": "眼睛",
+          "example": "Ich schließe meine Augen.",
+          "zh": "我閉上雙眼。",
+          "plural": "die Augen",
+          "nom": "das Auge",
+          "gen": "des Auges",
+          "dat": "dem Auge",
+          "acc": "das Auge"
+        },
+        {
+          "order": 5,
+          "word": "der Arzt",
+          "meaning": "醫生（男性）",
+          "example": "Meine Mutter geht zum Arzt.",
+          "zh": "我媽媽去看醫生。",
+          "plural": "die Ärzte",
+          "nom": "der Arzt",
+          "gen": "des Arztes",
+          "dat": "dem Arzt",
+          "acc": "den Arzt"
+        },
+        {
+          "order": 6,
+          "word": "können",
+          "meaning": "能夠、會",
+          "example": "Ich kann Fahrrad fahren.",
+          "zh": "我會騎腳踏車。",
+          "forms": [
+            "kann",
+            "kannst",
+            "kann",
+            "können",
+            "könnt",
+            "können"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "müssen",
+          "meaning": "必須、不得不",
+          "example": "Du musst deine Hausaufgaben machen.",
+          "zh": "你必須做家庭作業。",
+          "forms": [
+            "muss",
+            "musst",
+            "muss",
+            "müssen",
+            "müsst",
+            "müssen"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "wollen",
+          "meaning": "想要、打算",
+          "example": "Wir wollen im Park spielen.",
+          "zh": "我們想在公園裡玩耍。",
+          "forms": [
+            "will",
+            "willst",
+            "will",
+            "wollen",
+            "wollt",
+            "wollen"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "lachen",
+          "meaning": "笑、大笑",
+          "example": "Die Kinder lachen zusammen.",
+          "zh": "孩子們一起笑。",
+          "forms": [
+            "lache",
+            "lachst",
+            "lacht",
+            "lachen",
+            "lacht",
+            "lachen"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "weinen",
+          "meaning": "哭、哭泣",
+          "example": "Das Kind weint, weil es traurig ist.",
+          "zh": "那個孩子因為傷心而哭泣。",
+          "forms": [
+            "weine",
+            "weinst",
+            "weint",
+            "weinen",
+            "weint",
+            "weinen"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    },
+    {
+      "unit": 3,
+      "day": 5,
+      "date": "2026-11-30",
+      "title": "第 5 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "der Wald",
+          "meaning": "森林",
+          "example": "Wir laufen durch den Wald.",
+          "zh": "我們穿過森林。",
+          "plural": "die Wälder",
+          "nom": "der Wald",
+          "gen": "des Waldes",
+          "dat": "dem Wald",
+          "acc": "den Wald"
+        },
+        {
+          "order": 2,
+          "word": "der Baum",
+          "meaning": "樹、樹木",
+          "example": "Der Hund sitzt unter dem Baum.",
+          "zh": "那隻狗坐在樹下。",
+          "plural": "die Bäume",
+          "nom": "der Baum",
+          "gen": "des Baumes",
+          "dat": "dem Baum",
+          "acc": "den Baum"
+        },
+        {
+          "order": 3,
+          "word": "der Berg",
+          "meaning": "山、高山",
+          "example": "Auf dem Berg liegt Schnee.",
+          "zh": "山上有積雪。",
+          "plural": "die Berge",
+          "nom": "der Berg",
+          "gen": "des Berges",
+          "dat": "dem Berg",
+          "acc": "den Berg"
+        },
+        {
+          "order": 4,
+          "word": "der Schnee",
+          "meaning": "雪、積雪",
+          "example": "Die Kinder spielen im Schnee.",
+          "zh": "孩子們在雪地裡玩耍。",
+          "plural": "日常通常不使用複數",
+          "nom": "der Schnee",
+          "gen": "des Schnees",
+          "dat": "dem Schnee",
+          "acc": "den Schnee"
+        },
+        {
+          "order": 5,
+          "word": "die Sonne",
+          "meaning": "太陽",
+          "example": "Die Sonne scheint heute.",
+          "zh": "今天陽光普照。",
+          "plural": "die Sonnen（通常用於天文學，日常多用單數）",
+          "nom": "die Sonne",
+          "gen": "der Sonne",
+          "dat": "der Sonne",
+          "acc": "die Sonne"
+        },
+        {
+          "order": 6,
+          "word": "schneien",
+          "meaning": "下雪",
+          "example": "Es schneit heute.",
+          "zh": "今天下雪了。",
+          "forms": [
+            "schneie",
+            "schneist",
+            "schneit",
+            "schneien",
+            "schneit",
+            "schneien"
+          ],
+          "note": "描述天氣時通常說 Es schneit；其他人稱在普通日常對話幾乎不使用。"
+        },
+        {
+          "order": 7,
+          "word": "regnen",
+          "meaning": "下雨",
+          "example": "Es regnet den ganzen Tag.",
+          "zh": "一整天都在下雨。",
+          "forms": [
+            "regne",
+            "regnest",
+            "regnet",
+            "regnen",
+            "regnet",
+            "regnen"
+          ],
+          "note": "描述天氣時通常說 Es regnet；其他人稱在普通日常對話幾乎不使用。"
+        },
+        {
+          "order": 8,
+          "word": "scheinen",
+          "meaning": "照耀、發光",
+          "example": "Die Sonne scheint, aber es ist kalt.",
+          "zh": "陽光普照，但是天氣很冷。",
+          "forms": [
+            "scheine",
+            "scheinst",
+            "scheint",
+            "scheinen",
+            "scheint",
+            "scheinen"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "wandern",
+          "meaning": "健行、徒步旅行",
+          "example": "Meine Familie wandert gerne in den Bergen.",
+          "zh": "我的家人喜歡在山區健行。",
+          "forms": [
+            "wandere",
+            "wanderst",
+            "wandert",
+            "wandern",
+            "wandert",
+            "wandern"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "klettern",
+          "meaning": "攀爬、攀登",
+          "example": "Mein Bruder klettert auf einen Baum.",
+          "zh": "我的哥哥或弟弟爬上一棵樹。",
+          "forms": [
+            "klettere",
+            "kletterst",
+            "klettert",
+            "klettern",
+            "klettert",
+            "klettern"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    }
+  ]
+}
