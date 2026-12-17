@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-17",
-  "version": 3,
+  "version": 4,
   "lessons": [
     {
       "date": "2026-12-13",
@@ -825,7 +825,692 @@
           "hint": "合口味"
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "unit": 5,
+      "day": 5,
+      "theme": "早晨生活",
+      "learned": false,
+      "status": "已發布，可立即學習；尚未提交成績",
+      "nouns": [
+        {
+          "word": "die Zahnbürste",
+          "meaning": "牙刷",
+          "plural": "die Zahnbürsten",
+          "gen": "der Zahnbürste",
+          "dat": "der Zahnbürste",
+          "acc": "die Zahnbürste",
+          "example": "Ich brauche eine neue Zahnbürste.",
+          "zh": "我需要一支新牙刷。",
+          "icon": "🪥"
+        },
+        {
+          "word": "der Spiegel",
+          "meaning": "鏡子",
+          "plural": "die Spiegel",
+          "gen": "des Spiegels",
+          "dat": "dem Spiegel",
+          "acc": "den Spiegel",
+          "example": "Ich sehe mich im Spiegel.",
+          "zh": "我在鏡子裡看見自己。",
+          "icon": "🪞"
+        },
+        {
+          "word": "der Wecker",
+          "meaning": "鬧鐘",
+          "plural": "die Wecker",
+          "gen": "des Weckers",
+          "dat": "dem Wecker",
+          "acc": "den Wecker",
+          "example": "Der Wecker klingelt um sieben Uhr.",
+          "zh": "鬧鐘七點響。",
+          "icon": "⏰"
+        },
+        {
+          "word": "die Seife",
+          "meaning": "肥皂",
+          "plural": "die Seifen",
+          "gen": "der Seife",
+          "dat": "der Seife",
+          "acc": "die Seife",
+          "example": "Ich wasche meine Hände mit Seife.",
+          "zh": "我用肥皂洗手。",
+          "icon": "🧼"
+        },
+        {
+          "word": "das Frühstück",
+          "meaning": "早餐",
+          "plural": "die Frühstücke（少用）",
+          "gen": "des Frühstücks",
+          "dat": "dem Frühstück",
+          "acc": "das Frühstück",
+          "example": "Zum Frühstück esse ich Brot.",
+          "zh": "早餐我吃麵包。",
+          "icon": "🥐"
+        }
+      ],
+      "verbs": [
+        {
+          "word": "aufstehen",
+          "meaning": "起床",
+          "forms": [
+            "stehe auf",
+            "stehst auf",
+            "steht auf",
+            "stehen auf",
+            "steht auf",
+            "stehen auf"
+          ],
+          "example": "Ich stehe um sieben Uhr auf.",
+          "zh": "我七點起床。",
+          "icon": "🛏️"
+        },
+        {
+          "word": "duschen",
+          "meaning": "淋浴",
+          "forms": [
+            "dusche",
+            "duschst",
+            "duscht",
+            "duschen",
+            "duscht",
+            "duschen"
+          ],
+          "example": "Ich dusche am Morgen.",
+          "zh": "我早上洗澡。",
+          "icon": "🚿"
+        },
+        {
+          "word": "kämmen",
+          "meaning": "梳頭",
+          "forms": [
+            "kämme",
+            "kämmst",
+            "kämmt",
+            "kämmen",
+            "kämmt",
+            "kämmen"
+          ],
+          "example": "Ich kämme meine Haare.",
+          "zh": "我梳頭。",
+          "icon": "🪮"
+        },
+        {
+          "word": "klingeln",
+          "meaning": "響鈴",
+          "forms": [
+            "klingele",
+            "klingelst",
+            "klingelt",
+            "klingeln",
+            "klingelt",
+            "klingeln"
+          ],
+          "example": "Mein Wecker klingelt jeden Morgen.",
+          "zh": "我的鬧鐘每天早上響。",
+          "icon": "🔔"
+        },
+        {
+          "word": "aufräumen",
+          "meaning": "整理、收拾（房間、物品）",
+          "forms": [
+            "räume auf",
+            "räumst auf",
+            "räumt auf",
+            "räumen auf",
+            "räumt auf",
+            "räumen auf"
+          ],
+          "example": "Ich räume mein Zimmer auf.",
+          "zh": "我整理我的房間。",
+          "icon": "🧹"
+        }
+      ],
+      "review": [
+        {
+          "word": "der Käse",
+          "sentence": "Ich esse das Brot mit ___.",
+          "hint": "起司（第三格；不加冠詞）",
+          "answer": "Käse",
+          "zh": "我吃加起司的麵包。",
+          "grammar": "mit 後使用第三格；此處不使用冠詞。"
+        },
+        {
+          "word": "die Tüte",
+          "sentence": "Die Verkäuferin gibt mir ___.",
+          "hint": "袋子（第四格、不定冠詞）",
+          "answer": "eine Tüte",
+          "zh": "店員給我一個袋子。"
+        },
+        {
+          "word": "backen",
+          "sentence": "Mein Vater ___ heute Brot.",
+          "hint": "烘焙（er，現在式）",
+          "answer": "bäckt",
+          "alternatives": [
+            "backt"
+          ],
+          "zh": "我爸爸今天烤麵包。"
+        },
+        {
+          "word": "wählen",
+          "sentence": "Du ___ ein Brötchen.",
+          "hint": "選擇（du，現在式）",
+          "answer": "wählst",
+          "zh": "你選了一個小圓麵包。"
+        },
+        {
+          "word": "liefern",
+          "sentence": "Wir ___ das Essen nach Hause.",
+          "hint": "配送（wir，現在式）",
+          "answer": "liefern",
+          "zh": "我們把食物送到家。"
+        }
+      ],
+      "post": [
+        {
+          "word": "die Zahnbürste",
+          "sentence": "Ich brauche ___ zum Zähneputzen.",
+          "hint": "牙刷（第四格、不定冠詞）",
+          "answer": "eine Zahnbürste",
+          "zh": "我需要一支牙刷來刷牙。"
+        },
+        {
+          "word": "der Spiegel",
+          "sentence": "Ich schaue in ___.",
+          "hint": "鏡子（第四格、定冠詞）",
+          "answer": "den Spiegel",
+          "zh": "我照鏡子。"
+        },
+        {
+          "word": "der Wecker",
+          "sentence": "___ klingelt um sieben Uhr.",
+          "hint": "鬧鐘（第一格、定冠詞）",
+          "answer": "Der Wecker",
+          "zh": "鬧鐘在七點鐘響。"
+        },
+        {
+          "word": "aufstehen",
+          "sentence": "Ich ___ jeden Morgen um sieben Uhr auf.",
+          "hint": "起床（ich，現在式）",
+          "answer": "stehe",
+          "zh": "我每天早上七點起床。"
+        },
+        {
+          "word": "aufräumen",
+          "sentence": "Du ___ dein Zimmer auf.",
+          "hint": "整理房間（du，現在式）",
+          "answer": "räumst",
+          "zh": "你整理房間。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "unit": 5,
+      "day": 6,
+      "theme": "第五單元50詞大考",
+      "status": "已發布，今日可作答",
+      "exam": [
+        {
+          "type": "noun",
+          "word": "der Stundenplan",
+          "sentence": "___ steht an der Wand.",
+          "hint": "課表（第一格）",
+          "answer": "Der Stundenplan",
+          "zh": "課表掛在牆上。",
+          "grammar": "第一格"
+        },
+        {
+          "type": "noun",
+          "word": "die Pause",
+          "sentence": "In ___ spielen die Kinder.",
+          "hint": "休息時間（第三格）",
+          "answer": "der Pause",
+          "zh": "孩子們在下課時間玩。",
+          "grammar": "第三格"
+        },
+        {
+          "type": "noun",
+          "word": "die Prüfung",
+          "sentence": "Morgen haben wir ___.",
+          "hint": "考試（第四格（不定冠詞））",
+          "answer": "eine Prüfung",
+          "zh": "明天我們有一場考試。",
+          "grammar": "第四格（不定冠詞）"
+        },
+        {
+          "type": "noun",
+          "word": "die Note",
+          "sentence": "Ich habe ___ bekommen.",
+          "hint": "分數、成績（第四格（不定冠詞））",
+          "answer": "eine Note",
+          "zh": "我得到一個成績。",
+          "grammar": "第四格（不定冠詞）"
+        },
+        {
+          "type": "noun",
+          "word": "das Wörterbuch",
+          "sentence": "Ich suche das Wort in ___.",
+          "hint": "字典（第三格）",
+          "answer": "dem Wörterbuch",
+          "zh": "我在字典裡找這個單字。",
+          "grammar": "第三格"
+        },
+        {
+          "type": "noun",
+          "word": "der Rucksack",
+          "sentence": "___ ist sehr schwer.",
+          "hint": "背包（第一格）",
+          "answer": "Der Rucksack",
+          "zh": "這個背包很重。",
+          "grammar": "第一格"
+        },
+        {
+          "type": "noun",
+          "word": "die Bibliothek",
+          "sentence": "Wir lernen in ___.",
+          "hint": "圖書館（第三格）",
+          "answer": "der Bibliothek",
+          "zh": "我們在圖書館學習。",
+          "grammar": "第三格"
+        },
+        {
+          "type": "noun",
+          "word": "das Lineal",
+          "sentence": "Ich zeichne eine Linie mit ___.",
+          "hint": "直尺（第三格）",
+          "answer": "dem Lineal",
+          "zh": "我用尺畫一條線。",
+          "grammar": "第三格"
+        },
+        {
+          "type": "noun",
+          "word": "die Kreide",
+          "sentence": "Die Lehrerin schreibt mit ___.",
+          "hint": "粉筆（第三格（不加冠詞））",
+          "answer": "Kreide",
+          "zh": "老師用粉筆寫字。",
+          "grammar": "第三格（不加冠詞）"
+        },
+        {
+          "type": "noun",
+          "word": "das Arbeitsblatt",
+          "sentence": "Der Schüler liest ___.",
+          "hint": "學習單（第四格（定冠詞））",
+          "answer": "das Arbeitsblatt",
+          "zh": "學生閱讀學習單。",
+          "grammar": "第四格（定冠詞）"
+        },
+        {
+          "type": "noun",
+          "word": "der Wind",
+          "sentence": "___ ist heute stark.",
+          "hint": "風（第一格）",
+          "answer": "Der Wind",
+          "zh": "今天風很大。",
+          "grammar": "第一格"
+        },
+        {
+          "type": "noun",
+          "word": "die Wolke",
+          "sentence": "Ich sehe ___ am Himmel.",
+          "hint": "雲（第四格（不定冠詞））",
+          "answer": "eine Wolke",
+          "zh": "我在天空看到一朵雲。",
+          "grammar": "第四格（不定冠詞）"
+        },
+        {
+          "type": "noun",
+          "word": "das Gewitter",
+          "sentence": "Heute kommt ___.",
+          "hint": "雷雨（第一格）",
+          "answer": "das Gewitter",
+          "zh": "今天有雷雨要來。",
+          "grammar": "第一格"
+        },
+        {
+          "type": "noun",
+          "word": "der Regenschirm",
+          "sentence": "Ich nehme ___ mit.",
+          "hint": "雨傘（第四格（定冠詞））",
+          "answer": "den Regenschirm",
+          "zh": "我帶上雨傘。",
+          "grammar": "第四格（定冠詞）"
+        },
+        {
+          "type": "noun",
+          "word": "die Pfütze",
+          "sentence": "Das Kind springt in ___.",
+          "hint": "水窪（第四格（定冠詞））",
+          "answer": "die Pfütze",
+          "zh": "孩子跳進水窪裡。",
+          "grammar": "第四格（定冠詞）"
+        },
+        {
+          "type": "noun",
+          "word": "die Bäckerei",
+          "sentence": "Wir kaufen Brot in ___.",
+          "hint": "麵包店（第三格）",
+          "answer": "der Bäckerei",
+          "zh": "我們在麵包店買麵包。",
+          "grammar": "第三格"
+        },
+        {
+          "type": "noun",
+          "word": "das Brötchen",
+          "sentence": "Ich esse ___ zum Frühstück.",
+          "hint": "小圓麵包（第四格（不定冠詞））",
+          "answer": "ein Brötchen",
+          "zh": "早餐我吃一個小圓麵包。",
+          "grammar": "第四格（不定冠詞）"
+        },
+        {
+          "type": "noun",
+          "word": "der Käse",
+          "sentence": "Ich esse Brot mit ___.",
+          "hint": "起司（第三格（不加冠詞））",
+          "answer": "Käse",
+          "zh": "我吃加起司的麵包。",
+          "grammar": "第三格（不加冠詞）"
+        },
+        {
+          "type": "noun",
+          "word": "die Tüte",
+          "sentence": "Haben Sie ___ für mich?",
+          "hint": "袋子（第四格（不定冠詞））",
+          "answer": "eine Tüte",
+          "zh": "您有袋子可以給我嗎？",
+          "grammar": "第四格（不定冠詞）"
+        },
+        {
+          "type": "noun",
+          "word": "die Münze",
+          "sentence": "Ich bezahle mit ___.",
+          "hint": "硬幣（第三格（不定冠詞））",
+          "answer": "einer Münze",
+          "zh": "我用一枚硬幣付款。",
+          "grammar": "第三格（不定冠詞）"
+        },
+        {
+          "type": "noun",
+          "word": "die Zahnbürste",
+          "sentence": "Ich putze meine Zähne mit ___.",
+          "hint": "牙刷（第三格（定冠詞））",
+          "answer": "der Zahnbürste",
+          "zh": "我用牙刷刷牙。",
+          "grammar": "第三格（定冠詞）"
+        },
+        {
+          "type": "noun",
+          "word": "der Spiegel",
+          "sentence": "Ich schaue in ___.",
+          "hint": "鏡子（第四格（定冠詞））",
+          "answer": "den Spiegel",
+          "zh": "我照鏡子。",
+          "grammar": "第四格（定冠詞）"
+        },
+        {
+          "type": "noun",
+          "word": "der Wecker",
+          "sentence": "___ klingelt um sieben Uhr.",
+          "hint": "鬧鐘（第一格）",
+          "answer": "Der Wecker",
+          "zh": "鬧鐘七點鐘響。",
+          "grammar": "第一格"
+        },
+        {
+          "type": "noun",
+          "word": "die Seife",
+          "sentence": "Ich wasche meine Hände mit ___.",
+          "hint": "肥皂（第三格（不加冠詞））",
+          "answer": "Seife",
+          "zh": "我用肥皂洗手。",
+          "grammar": "第三格（不加冠詞）"
+        },
+        {
+          "type": "noun",
+          "word": "das Frühstück",
+          "sentence": "Nach ___ gehe ich zur Schule.",
+          "hint": "早餐（第三格）",
+          "answer": "dem Frühstück",
+          "zh": "早餐後我去學校。",
+          "grammar": "第三格"
+        },
+        {
+          "type": "verb",
+          "word": "rechnen",
+          "sentence": "Wir ___ in der Schule.",
+          "hint": "計算（wir，現在式）",
+          "answer": "rechnen",
+          "alternatives": [],
+          "zh": "我們在學校計算。"
+        },
+        {
+          "type": "verb",
+          "word": "zählen",
+          "sentence": "Du ___ die Äpfel.",
+          "hint": "數數（du，現在式）",
+          "answer": "zählst",
+          "alternatives": [],
+          "zh": "你數蘋果。"
+        },
+        {
+          "type": "verb",
+          "word": "wiederholen",
+          "sentence": "Ich ___ die neuen Wörter.",
+          "hint": "複習、重複（ich，現在式）",
+          "answer": "wiederhole",
+          "alternatives": [],
+          "zh": "我複習新詞。"
+        },
+        {
+          "type": "verb",
+          "word": "kontrollieren",
+          "sentence": "Die Lehrerin ___ die Hausaufgaben.",
+          "hint": "檢查（er/sie/es，現在式）",
+          "answer": "kontrolliert",
+          "alternatives": [],
+          "zh": "老師檢查家庭作業。"
+        },
+        {
+          "type": "verb",
+          "word": "verbessern",
+          "sentence": "Du ___ deine Fehler.",
+          "hint": "改善、訂正（du，現在式）",
+          "answer": "verbesserst",
+          "alternatives": [],
+          "zh": "你訂正自己的錯誤。"
+        },
+        {
+          "type": "verb",
+          "word": "zeichnen",
+          "sentence": "Meine Schwester ___ ein Bild.",
+          "hint": "畫圖（er/sie/es，現在式）",
+          "answer": "zeichnet",
+          "alternatives": [],
+          "zh": "我姊姊或妹妹畫畫。"
+        },
+        {
+          "type": "verb",
+          "word": "ausleihen",
+          "sentence": "Ich ___ mir ein Buch aus.",
+          "hint": "借用（ich，現在式）",
+          "answer": "leihe",
+          "alternatives": [],
+          "zh": "我借一本書。"
+        },
+        {
+          "type": "verb",
+          "word": "markieren",
+          "sentence": "Wir ___ die wichtigsten Wörter.",
+          "hint": "標記（wir，現在式）",
+          "answer": "markieren",
+          "alternatives": [],
+          "zh": "我們標記最重要的單字。"
+        },
+        {
+          "type": "verb",
+          "word": "ausfüllen",
+          "sentence": "Du ___ das Blatt aus.",
+          "hint": "填寫（du，現在式）",
+          "answer": "füllst",
+          "alternatives": [],
+          "zh": "你填寫那張紙。"
+        },
+        {
+          "type": "verb",
+          "word": "unterstreichen",
+          "sentence": "Er ___ den Satz.",
+          "hint": "畫底線（er/sie/es，現在式）",
+          "answer": "unterstreicht",
+          "alternatives": [],
+          "zh": "他在句子底下畫線。"
+        },
+        {
+          "type": "verb",
+          "word": "blitzen",
+          "sentence": "Es ___ am Himmel.",
+          "hint": "閃電（er/sie/es，現在式）",
+          "answer": "blitzt",
+          "alternatives": [],
+          "zh": "天空閃電了。"
+        },
+        {
+          "type": "verb",
+          "word": "donnern",
+          "sentence": "Es ___ laut.",
+          "hint": "打雷（er/sie/es，現在式）",
+          "answer": "donnert",
+          "alternatives": [],
+          "zh": "雷聲很響。"
+        },
+        {
+          "type": "verb",
+          "word": "wehen",
+          "sentence": "Der Wind ___ heute stark.",
+          "hint": "吹（風）（er/sie/es，現在式）",
+          "answer": "weht",
+          "alternatives": [],
+          "zh": "今天風刮得很強。"
+        },
+        {
+          "type": "verb",
+          "word": "mitnehmen",
+          "sentence": "Ich ___ meinen Regenschirm mit.",
+          "hint": "隨身帶上（ich，現在式）",
+          "answer": "nehme",
+          "alternatives": [],
+          "zh": "我帶著雨傘。"
+        },
+        {
+          "type": "verb",
+          "word": "aufhören",
+          "sentence": "Der Regen ___ bald auf.",
+          "hint": "停止（er/sie/es，現在式）",
+          "answer": "hört",
+          "alternatives": [],
+          "zh": "雨很快會停。"
+        },
+        {
+          "type": "verb",
+          "word": "frühstücken",
+          "sentence": "Wir ___ zusammen.",
+          "hint": "吃早餐（wir，現在式）",
+          "answer": "frühstücken",
+          "alternatives": [],
+          "zh": "我們一起吃早餐。"
+        },
+        {
+          "type": "verb",
+          "word": "backen",
+          "sentence": "Der Bäcker ___ frisches Brot.",
+          "hint": "烘焙（er/sie/es，現在式）",
+          "answer": "bäckt",
+          "alternatives": [
+            "backt"
+          ],
+          "zh": "麵包師傅烤新鮮麵包。"
+        },
+        {
+          "type": "verb",
+          "word": "wählen",
+          "sentence": "Du ___ ein Brötchen.",
+          "hint": "選擇（du，現在式）",
+          "answer": "wählst",
+          "alternatives": [],
+          "zh": "你選了一個小圓麵包。"
+        },
+        {
+          "type": "verb",
+          "word": "schmecken",
+          "sentence": "Der Käse ___ gut.",
+          "hint": "嚐起來、合口味（er/sie/es，現在式）",
+          "answer": "schmeckt",
+          "alternatives": [],
+          "zh": "起司很好吃。"
+        },
+        {
+          "type": "verb",
+          "word": "liefern",
+          "sentence": "Sie ___ das Essen nach Hause.",
+          "hint": "配送、送貨（sie/Sie，現在式）",
+          "answer": "liefern",
+          "alternatives": [],
+          "zh": "他們把食物送到家。"
+        },
+        {
+          "type": "verb",
+          "word": "aufstehen",
+          "sentence": "Ich ___ jeden Morgen um sieben Uhr auf.",
+          "hint": "起床（ich，現在式）",
+          "answer": "stehe",
+          "alternatives": [],
+          "zh": "我每天早上七點起床。"
+        },
+        {
+          "type": "verb",
+          "word": "duschen",
+          "sentence": "Er ___ jeden Morgen.",
+          "hint": "淋浴（er/sie/es，現在式）",
+          "answer": "duscht",
+          "alternatives": [],
+          "zh": "他每天早上洗澡。"
+        },
+        {
+          "type": "verb",
+          "word": "kämmen",
+          "sentence": "Du ___ deine Haare.",
+          "hint": "梳頭（du，現在式）",
+          "answer": "kämmst",
+          "alternatives": [],
+          "zh": "你梳頭髮。"
+        },
+        {
+          "type": "verb",
+          "word": "klingeln",
+          "sentence": "Der Wecker ___ um sechs Uhr.",
+          "hint": "響鈴（er/sie/es，現在式）",
+          "answer": "klingelt",
+          "alternatives": [],
+          "zh": "鬧鐘六點鐘響。"
+        },
+        {
+          "type": "verb",
+          "word": "aufräumen",
+          "sentence": "Wir ___ das Zimmer auf.",
+          "hint": "整理、收拾（房間、物品）（wir，現在式）",
+          "answer": "räumen",
+          "alternatives": [],
+          "zh": "我們整理房間。"
+        }
+      ],
+      "nouns": [],
+      "verbs": [],
+      "review": [],
+      "post": []
     }
   ],
-  "status": "第五單元目前確認已學第1至4天共40詞；原先早晨／運動／數位課未學，已移至下週待學；原50詞大考暫停，待正式學滿50詞後重建"
+  "status": "第5單元第5課正式日期12月16日，現可學習；12月17日50詞大考；12月18日固定休息。課程發布不代表學生已作答。"
 }
