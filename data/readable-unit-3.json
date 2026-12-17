@@ -2,7 +2,7 @@
   "unit": 3,
   "updated": "2026-12-17",
   "source": "data/original-unit-3.json",
-  "status": "可閱讀原版版型：已核對200詞結構、例句與現存詞形；對已經確認的 -s/-es 變體完整列出。原本未提供可作答大考題目，不偽造試卷。",
+  "status": "保留全部正確詞形，包括罕見但有效的複數及第二格變體；非日常常用形式以括號或註解標示。保留完整例句與翻譯。",
   "lessons": [
     {
       "unit": 3,
@@ -209,11 +209,12 @@
           "meaning": "音樂",
           "example": "Meine Schwester hört gerne Musik.",
           "zh": "我的姊姊或妹妹喜歡聽音樂。",
-          "plural": "日常通常不使用複數（特殊語境例外）",
+          "plural": "die Musiken（極少使用；日常通常用單數）",
           "nom": "die Musik",
           "gen": "der Musik",
           "dat": "der Musik",
-          "acc": "die Musik"
+          "acc": "die Musik",
+          "note": "「音樂」通常用單數 die Musik；不必把少見複數當作常用形式。"
         },
         {
           "order": 6,
@@ -632,11 +633,12 @@
           "meaning": "雪、積雪",
           "example": "Die Kinder spielen im Schnee.",
           "zh": "孩子們在雪地裡玩耍。",
-          "plural": "日常通常不使用複數",
+          "plural": "日常通常無複數",
           "nom": "der Schnee",
           "gen": "des Schnees",
           "dat": "dem Schnee",
-          "acc": "den Schnee"
+          "acc": "den Schnee",
+          "note": "原教材標示日常無複數；一般談下雪與積雪都使用單數。"
         },
         {
           "order": 5,
