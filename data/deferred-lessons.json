@@ -207,7 +207,9 @@
       "learned": false,
       "duplicateSkipped": [
         "frühstücken（12月14日已在麵包店課學過，不能再算新詞）"
-      ]
+      ],
+      "status": "待學／未納入已學進度",
+      "note": "9個不重複詞，第10個動詞須正式發課前新增並去重（frühstücken已學過）"
     },
     {
       "date": "2026-12-15",
@@ -423,10 +425,11 @@
         }
       ],
       "originalDate": "2026-12-15",
-      "plannedDate": "2026-12-22",
+      "plannedDate": "2026-12-24",
       "originalDay": 4,
       "planned": true,
-      "learned": false
+      "learned": false,
+      "status": "待學／未納入已學進度"
     },
     {
       "date": "2026-12-16",
@@ -642,10 +645,11 @@
         }
       ],
       "originalDate": "2026-12-16",
-      "plannedDate": "2026-12-23",
+      "plannedDate": "2026-12-25",
       "originalDay": 5,
       "planned": true,
-      "learned": false
+      "learned": false,
+      "status": "待學／未納入已學進度"
     }
   ],
   "priorExam": {
