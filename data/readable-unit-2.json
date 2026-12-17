@@ -2,7 +2,7 @@
   "unit": 2,
   "updated": "2026-12-17",
   "source": "data/original-unit-2.json",
-  "status": "逐詞還原的閱讀版，原始檔保留；罕見詞形改以註解呈現",
+  "status": "可閱讀原版版型：已核對200詞結構、例句與現存詞形；對已經確認的 -s/-es 變體完整列出。原本未提供可作答大考題目，不偽造試卷。",
   "lessons": [
     {
       "unit": 2,
@@ -54,7 +54,7 @@
           "zh": "我用這支筆寫字。",
           "plural": "die Stifte",
           "nom": "der Stift",
-          "gen": "des Stiftes",
+          "gen": "des Stiftes / des Stifts",
           "dat": "dem Stift",
           "acc": "den Stift"
         },
@@ -308,7 +308,7 @@
           "zh": "孩子在床上睡覺。",
           "plural": "die Betten",
           "nom": "das Bett",
-          "gen": "des Bettes",
+          "gen": "des Bettes / des Betts",
           "dat": "dem Bett",
           "acc": "das Bett"
         },
@@ -344,7 +344,7 @@
           "zh": "我正在找我的鞋子。",
           "plural": "die Schuhe",
           "nom": "der Schuh",
-          "gen": "des Schuhes",
+          "gen": "des Schuhes / des Schuhs",
           "dat": "dem Schuh",
           "acc": "den Schuh"
         },
