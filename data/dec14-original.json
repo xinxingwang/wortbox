@@ -1,0 +1,150 @@
+{
+  "updated": "2026-12-17",
+  "source": "原始 day503.js、day504.js；2026-12-14 的實際補充課程",
+  "lessons": [
+    {
+      "id": "storm",
+      "unit": 5,
+      "date": "2026-12-14",
+      "originalDay": 3,
+      "title": "放學路上的雷雨",
+      "markdown": "# 放學路上的雷雨 · Gewitter nach der Schule\n2026 年 12 月 14 日 · A1 · 第 5 單元第 3 天 · 30 / 50 詞\n## 今天的 10 個新詞\n**1. der Wind**　風\n複數　die Winde\n|第一格|第二格|第三格|第四格|\n|---|---|---|---|\n|der Wind|des Windes|dem Wind|den Wind|\n**Der Wind ist heute stark.** 今天風很大。\n---\n**2. die Wolke**　雲\n複數　die Wolken\n|第一格|第二格|第三格|第四格|\n|---|---|---|---|\n|die Wolke|der Wolke|der Wolke|die Wolke|\n**Ich sehe eine dunkle Wolke.** 我看見一朵烏雲。\n---\n**3. das Gewitter**　雷雨\n複數　die Gewitter\n|第一格|第二格|第三格|第四格|\n|---|---|---|---|\n|das Gewitter|des Gewitters|dem Gewitter|das Gewitter|\n**Ein Gewitter kommt.** 雷雨要來了。\n---\n**4. der Regenschirm**　雨傘\n複數　die Regenschirme\n|第一格|第二格|第三格|第四格|\n|---|---|---|---|\n|der Regenschirm|des Regenschirms|dem Regenschirm|den Regenschirm|\n**Ich nehme den Regenschirm mit.** 我帶上雨傘。\n---\n**5. die Pfütze**　水窪\n複數　die Pfützen\n|第一格|第二格|第三格|第四格|\n|---|---|---|---|\n|die Pfütze|der Pfütze|der Pfütze|die Pfütze|\n**Der Hund springt in die Pfütze.** 狗跳進水窪。\n---\n**6. blitzen**　閃電\n|ich|du|er / sie / es|wir|ihr|sie / Sie|\n|---|---|---|---|---|---|\n|blitze|blitzt|blitzt|blitzen|blitzt|blitzen|\n**Es blitzt.** 閃電了。\n---\n**7. donnern**　打雷\n|ich|du|er / sie / es|wir|ihr|sie / Sie|\n|---|---|---|---|---|---|\n|donnere|donnerst|donnert|donnern|donnert|donnern|\n**Es donnert laut.** 雷聲很響。\n---\n**8. wehen**　吹（風）\n|ich|du|er / sie / es|wir|ihr|sie / Sie|\n|---|---|---|---|---|---|\n|wehe|wehst|weht|wehen|weht|wehen|\n**Der Wind weht heute stark.** 今天風刮得很大。\n---\n**9. mitnehmen**　隨身帶上\n|ich|du|er / sie / es|wir|ihr|sie / Sie|\n|---|---|---|---|---|---|\n|nehme mit|nimmst mit|nimmt mit|nehmen mit|nehmt mit|nehmen mit|\n**Nimmst du einen Regenschirm mit?** 你會帶傘嗎？\n---\n**10. aufhören**　停止\n|ich|du|er / sie / es|wir|ihr|sie / Sie|\n|---|---|---|---|---|---|\n|höre auf|hörst auf|hört auf|hören auf|hört auf|hören auf|\n**Der Regen hört auf.** 雨停了。\n---\n## 文法小練習\n說天氣時常用 es。Es blitzt und es donnert. 閃電又打雷。\nmitnehmen 和 aufhören 是可分動詞。問句 Nimmst du den Schirm mit? 和陳述句 Der Regen hört auf. 都把前綴放在句尾。\n## 放學後的對話\n**Mia** · Wie ist das Wetter heute?　今天天氣怎麼樣？\n**Leo** · Es regnet und der Wind weht stark.　下著雨，風也很大。\n**Mia** · Hast du einen Regenschirm dabei?　你帶傘了嗎？\n**Leo** · Ja, aber es blitzt schon. Warten wir hier in der Schule?　帶了，但已經閃電了。我們在學校裡等一會兒好嗎？\n**Mia** · Ja, wir warten, bis das Gewitter vorbei ist.　好，我們等雷雨過去。\n",
+      "review": [
+        {
+          "sentence": "Die Lehrerin legt ___ neben die Tafel.",
+          "answer": "die Kreide",
+          "word": "die Kreide",
+          "hint": "粉筆"
+        },
+        {
+          "sentence": "Auf ___ stehen fünf Fragen.",
+          "answer": "dem Arbeitsblatt",
+          "word": "das Arbeitsblatt",
+          "hint": "學習單"
+        },
+        {
+          "sentence": "Du ___ dir heute ein Buch aus.",
+          "answer": "leihst",
+          "word": "ausleihen",
+          "hint": "借閱"
+        },
+        {
+          "sentence": "Mia ___ die neuen Wörter gelb.",
+          "answer": "markiert",
+          "word": "markieren",
+          "hint": "標記"
+        },
+        {
+          "sentence": "Wir ___ das Verb mit einem roten Stift.",
+          "answer": "unterstreichen",
+          "word": "unterstreichen",
+          "hint": "畫底線"
+        }
+      ],
+      "post": [
+        {
+          "sentence": "Heute ist ___ sehr stark.",
+          "answer": "der Wind",
+          "word": "der Wind",
+          "hint": "風"
+        },
+        {
+          "sentence": "Am Himmel sehe ich ___.",
+          "answer": "die Wolke",
+          "word": "die Wolke",
+          "hint": "雲"
+        },
+        {
+          "sentence": "Ich nehme ___ mit.",
+          "answer": "den Regenschirm",
+          "word": "der Regenschirm",
+          "hint": "雨傘"
+        },
+        {
+          "sentence": "Es blitzt und es ___.",
+          "answer": "donnert",
+          "word": "donnern",
+          "hint": "打雷"
+        },
+        {
+          "sentence": "Der Regen ___ endlich auf.",
+          "answer": "hört",
+          "word": "aufhören",
+          "hint": "停止"
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "unit": 5,
+      "date": "2026-12-14",
+      "originalDay": 4,
+      "title": "在麵包店買早餐",
+      "markdown": "# 在麵包店買早餐 · In der Bäckerei\n2026 年 12 月 14 日 · A1 · 第 5 單元第 4 天 · 40 / 50 詞\n## 今天的 10 個新詞\n**1. die Bäckerei**　麵包店\n複數　die Bäckereien\n|第一格|第二格|第三格|第四格|\n|---|---|---|---|\n|die Bäckerei|der Bäckerei|der Bäckerei|die Bäckerei|\n**Wir gehen in die Bäckerei.** 我們走進麵包店。\n---\n**2. das Brötchen**　小圓麵包\n複數　die Brötchen\n|第一格|第二格|第三格|第四格|\n|---|---|---|---|\n|das Brötchen|des Brötchens|dem Brötchen|das Brötchen|\n**Ich möchte zwei Brötchen.** 我想要兩個小圓麵包。\n---\n**3. der Käse**　起司\n複數　die Käse（不同種類）\n|第一格|第二格|第三格|第四格|\n|---|---|---|---|\n|der Käse|des Käses|dem Käse|den Käse|\n**Der Käse schmeckt gut.** 這個起司很好吃。\n---\n**4. die Tüte**　袋子\n複數　die Tüten\n|第一格|第二格|第三格|第四格|\n|---|---|---|---|\n|die Tüte|der Tüte|der Tüte|die Tüte|\n**Brauchen Sie eine Tüte?** 您需要袋子嗎？\n---\n**5. die Münze**　硬幣\n複數　die Münzen\n|第一格|第二格|第三格|第四格|\n|---|---|---|---|\n|die Münze|der Münze|der Münze|die Münze|\n**Ich bezahle mit einer Münze.** 我用一枚硬幣付款。\n---\n**6. frühstücken**　吃早餐\n|ich|du|er / sie / es|wir|ihr|sie / Sie|\n|---|---|---|---|---|---|\n|frühstücke|frühstückst|frühstückt|frühstücken|frühstückt|frühstücken|\n**Wir frühstücken um acht Uhr.** 我們八點吃早餐。\n---\n**7. backen**　烘焙\n|ich|du|er / sie / es|wir|ihr|sie / Sie|\n|---|---|---|---|---|---|\n|backe|bäckst|bäckt|backen|backt|backen|\n**Mein Vater bäckt Brot.** 爸爸烤麵包。\n---\n**8. wählen**　選擇\n|ich|du|er / sie / es|wir|ihr|sie / Sie|\n|---|---|---|---|---|---|\n|wähle|wählst|wählt|wählen|wählt|wählen|\n**Ich wähle das kleine Brötchen.** 我選小的那個麵包。\n---\n**9. schmecken**　嚐起來、合口味\n|ich|du|er / sie / es|wir|ihr|sie / Sie|\n|---|---|---|---|---|---|\n|schmecke|schmeckst|schmeckt|schmecken|schmeckt|schmecken|\n**Schmeckt dir der Käse?** 你覺得這個起司好吃嗎？\n---\n**10. liefern**　配送、送貨\n|ich|du|er / sie / es|wir|ihr|sie / Sie|\n|---|---|---|---|---|---|\n|liefere|lieferst|liefert|liefern|liefert|liefern|\n**Die Bäckerei liefert auch nach Hause.** 這家麵包店也提供外送服務。\n---\n## 文法重點\n**Das Brötchen schmeckt mir.** 我覺得這個小圓麵包很好吃。\n**Die Brötchen schmecken mir.** 我覺得這些小圓麵包很好吃。\n食物是主詞，動詞跟著食物的單複數變化。表示「誰覺得好吃」時用第三格，例如 mir、dir。\nbacken 也可以說 du backst、er backt。\n## 換你來點餐\n**Verkäuferin** · Guten Morgen! Was darf es sein?　早安！您想買什麼？\n**Leo** · Zwei Brötchen mit Käse, bitte.　請給我兩個夾起司的小圓麵包。\n**Verkäuferin** · Zum Mitnehmen?　要外帶嗎？\n**Leo** · Ja, bitte. Wie viel kostet das?　對，謝謝。總共多少錢？\n**Verkäuferin** · Vier Euro, bitte.　四歐元，謝謝。\n**輪到你了** · 如果只想買一個，你會怎麼說？\n",
+      "review": [
+        {
+          "sentence": "Heute kommt ___.",
+          "answer": "das Gewitter",
+          "word": "das Gewitter",
+          "hint": "雷雨"
+        },
+        {
+          "sentence": "Der Hund steht in ___.",
+          "answer": "der Pfütze",
+          "word": "die Pfütze",
+          "hint": "水窪"
+        },
+        {
+          "sentence": "Es ___ und donnert.",
+          "answer": "blitzt",
+          "word": "blitzen",
+          "hint": "閃電"
+        },
+        {
+          "sentence": "Der Wind ___ stark.",
+          "answer": "weht",
+          "word": "wehen",
+          "hint": "吹"
+        },
+        {
+          "sentence": "Du ___ deinen Rucksack mit.",
+          "answer": "nimmst",
+          "word": "mitnehmen",
+          "hint": "帶上"
+        }
+      ],
+      "post": [
+        {
+          "sentence": "Wir gehen in ___.",
+          "answer": "die Bäckerei",
+          "word": "die Bäckerei",
+          "hint": "麵包店"
+        },
+        {
+          "sentence": "Ich esse ___ mit Butter.",
+          "answer": "das Brötchen",
+          "word": "das Brötchen",
+          "hint": "小圓麵包"
+        },
+        {
+          "sentence": "Ich bezahle mit ___.",
+          "answer": "der Münze",
+          "word": "die Münze",
+          "hint": "硬幣"
+        },
+        {
+          "sentence": "Wann ___ du?",
+          "answer": "frühstückst",
+          "word": "frühstücken",
+          "hint": "吃早餐"
+        },
+        {
+          "sentence": "Wie ___ dir die Brötchen?",
+          "answer": "schmecken",
+          "word": "schmecken",
+          "hint": "合口味"
+        }
+      ]
+    }
+  ]
+}
