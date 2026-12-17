@@ -1,0 +1,733 @@
+{
+  "unit": 1,
+  "updated": "2026-12-17",
+  "source": "data/original-unit-1.json",
+  "status": "逐詞還原的閱讀版，原始檔保留；罕見詞形改以註解呈現",
+  "lessons": [
+    {
+      "unit": 1,
+      "day": 1,
+      "date": "2026-11-12",
+      "title": "第 1 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "der Lehrer",
+          "meaning": "老師（男）",
+          "example": "Der Lehrer ist nett.",
+          "zh": "老師很友善。",
+          "plural": "die Lehrer",
+          "nom": "der Lehrer",
+          "gen": "des Lehrers",
+          "dat": "dem Lehrer",
+          "acc": "den Lehrer"
+        },
+        {
+          "order": 2,
+          "word": "die Schule",
+          "meaning": "學校",
+          "example": "Ich gehe in die Schule.",
+          "zh": "我去學校。",
+          "plural": "die Schulen",
+          "nom": "die Schule",
+          "gen": "der Schule",
+          "dat": "der Schule",
+          "acc": "die Schule"
+        },
+        {
+          "order": 3,
+          "word": "das Kind",
+          "meaning": "孩子",
+          "example": "Das Kind spielt.",
+          "zh": "孩子在玩。",
+          "plural": "die Kinder",
+          "nom": "das Kind",
+          "gen": "des Kindes",
+          "dat": "dem Kind",
+          "acc": "das Kind"
+        },
+        {
+          "order": 4,
+          "word": "der Freund",
+          "meaning": "朋友（男）",
+          "example": "Ich spiele mit meinem Freund.",
+          "zh": "我和朋友一起玩。",
+          "plural": "die Freunde",
+          "nom": "der Freund",
+          "gen": "des Freundes",
+          "dat": "dem Freund",
+          "acc": "den Freund"
+        },
+        {
+          "order": 5,
+          "word": "die Hausaufgabe",
+          "meaning": "家庭作業",
+          "example": "Ich mache meine Hausaufgaben.",
+          "zh": "我做家庭作業。",
+          "plural": "die Hausaufgaben",
+          "nom": "die Hausaufgabe",
+          "gen": "der Hausaufgabe",
+          "dat": "der Hausaufgabe",
+          "acc": "die Hausaufgabe"
+        },
+        {
+          "order": 6,
+          "word": "gehen",
+          "meaning": "走、去",
+          "example": "Ich gehe nach Hause.",
+          "zh": "我回家。",
+          "forms": [
+            "gehe",
+            "gehst",
+            "geht",
+            "gehen",
+            "geht",
+            "gehen"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "machen",
+          "meaning": "做",
+          "example": "Was machst du?",
+          "zh": "你在做什麼？",
+          "forms": [
+            "mache",
+            "machst",
+            "macht",
+            "machen",
+            "macht",
+            "machen"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "lernen",
+          "meaning": "學習",
+          "example": "Wir lernen Deutsch.",
+          "zh": "我們學習德語。",
+          "forms": [
+            "lerne",
+            "lernst",
+            "lernt",
+            "lernen",
+            "lernt",
+            "lernen"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "essen",
+          "meaning": "吃",
+          "example": "Ich esse einen Apfel.",
+          "zh": "我吃一個蘋果。",
+          "forms": [
+            "esse",
+            "isst",
+            "isst",
+            "essen",
+            "esst",
+            "essen"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "sprechen",
+          "meaning": "說、講話",
+          "example": "Sprichst du Deutsch?",
+          "zh": "你會說德語嗎？",
+          "forms": [
+            "spreche",
+            "sprichst",
+            "spricht",
+            "sprechen",
+            "sprecht",
+            "sprechen"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    },
+    {
+      "unit": 1,
+      "day": 2,
+      "date": "2026-11-13",
+      "title": "第 2 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "der Tisch",
+          "meaning": "桌子",
+          "example": "Das Buch liegt auf dem Tisch.",
+          "zh": "書放在桌子上。",
+          "plural": "die Tische",
+          "nom": "der Tisch",
+          "gen": "des Tisches",
+          "dat": "dem Tisch",
+          "acc": "den Tisch"
+        },
+        {
+          "order": 2,
+          "word": "das Buch",
+          "meaning": "書",
+          "example": "Ich lese ein Buch.",
+          "zh": "我正在讀一本書。",
+          "plural": "die Bücher",
+          "nom": "das Buch",
+          "gen": "des Buches",
+          "dat": "dem Buch",
+          "acc": "das Buch"
+        },
+        {
+          "order": 3,
+          "word": "die Mutter",
+          "meaning": "母親、媽媽",
+          "example": "Meine Mutter ist zu Hause.",
+          "zh": "我媽媽在家裡。",
+          "plural": "die Mütter",
+          "nom": "die Mutter",
+          "gen": "der Mutter",
+          "dat": "der Mutter",
+          "acc": "die Mutter"
+        },
+        {
+          "order": 4,
+          "word": "der Apfel",
+          "meaning": "蘋果",
+          "example": "Ich esse einen Apfel.",
+          "zh": "我吃一顆蘋果。",
+          "plural": "die Äpfel",
+          "nom": "der Apfel",
+          "gen": "des Apfels",
+          "dat": "dem Apfel",
+          "acc": "den Apfel"
+        },
+        {
+          "order": 5,
+          "word": "das Haus",
+          "meaning": "房子",
+          "example": "Das Haus ist groß.",
+          "zh": "這棟房子很大。",
+          "plural": "die Häuser",
+          "nom": "das Haus",
+          "gen": "des Hauses",
+          "dat": "dem Haus",
+          "acc": "das Haus"
+        },
+        {
+          "order": 6,
+          "word": "sein",
+          "meaning": "是、處於某種狀態",
+          "example": "Ich bin zwölf Jahre alt.",
+          "zh": "我十二歲。",
+          "forms": [
+            "bin",
+            "bist",
+            "ist",
+            "sind",
+            "seid",
+            "sind"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "haben",
+          "meaning": "有",
+          "example": "Ich habe einen Bruder.",
+          "zh": "我有一個兄弟。",
+          "forms": [
+            "habe",
+            "hast",
+            "hat",
+            "haben",
+            "habt",
+            "haben"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "kommen",
+          "meaning": "來、來自",
+          "example": "Ich komme aus China.",
+          "zh": "我來自中國。",
+          "forms": [
+            "komme",
+            "kommst",
+            "kommt",
+            "kommen",
+            "kommt",
+            "kommen"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "trinken",
+          "meaning": "喝",
+          "example": "Ich trinke Wasser.",
+          "zh": "我喝水。",
+          "forms": [
+            "trinke",
+            "trinkst",
+            "trinkt",
+            "trinken",
+            "trinkt",
+            "trinken"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "spielen",
+          "meaning": "玩、玩耍、進行球類活動",
+          "example": "Wir spielen Fußball.",
+          "zh": "我們踢足球。",
+          "forms": [
+            "spiele",
+            "spielst",
+            "spielt",
+            "spielen",
+            "spielt",
+            "spielen"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    },
+    {
+      "unit": 1,
+      "day": 3,
+      "date": "2026-11-14",
+      "title": "第 3 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "der Vater",
+          "meaning": "父親、爸爸",
+          "example": "Mein Vater arbeitet heute.",
+          "zh": "我爸爸今天上班。",
+          "plural": "die Väter",
+          "nom": "der Vater",
+          "gen": "des Vaters",
+          "dat": "dem Vater",
+          "acc": "den Vater"
+        },
+        {
+          "order": 2,
+          "word": "die Schwester",
+          "meaning": "姊姊、妹妹",
+          "example": "Meine Schwester ist zehn Jahre alt.",
+          "zh": "我的姊姊或妹妹十歲。",
+          "plural": "die Schwestern",
+          "nom": "die Schwester",
+          "gen": "der Schwester",
+          "dat": "der Schwester",
+          "acc": "die Schwester"
+        },
+        {
+          "order": 3,
+          "word": "der Stuhl",
+          "meaning": "椅子",
+          "example": "Der Stuhl steht neben dem Tisch.",
+          "zh": "椅子放在桌子旁邊。",
+          "plural": "die Stühle",
+          "nom": "der Stuhl",
+          "gen": "des Stuhls",
+          "dat": "dem Stuhl",
+          "acc": "den Stuhl"
+        },
+        {
+          "order": 4,
+          "word": "die Tasche",
+          "meaning": "袋子、包包",
+          "example": "Meine Tasche ist schwer.",
+          "zh": "我的包包很重。",
+          "plural": "die Taschen",
+          "nom": "die Tasche",
+          "gen": "der Tasche",
+          "dat": "der Tasche",
+          "acc": "die Tasche"
+        },
+        {
+          "order": 5,
+          "word": "der Hund",
+          "meaning": "狗",
+          "example": "Der Hund schläft auf dem Sofa.",
+          "zh": "狗睡在沙發上。",
+          "plural": "die Hunde",
+          "nom": "der Hund",
+          "gen": "des Hundes",
+          "dat": "dem Hund",
+          "acc": "den Hund"
+        },
+        {
+          "order": 6,
+          "word": "fahren",
+          "meaning": "搭車、開車、行駛",
+          "example": "Ich fahre mit dem Bus zur Schule.",
+          "zh": "我搭公車去學校。",
+          "forms": [
+            "fahre",
+            "fährst",
+            "fährt",
+            "fahren",
+            "fahrt",
+            "fahren"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "sehen",
+          "meaning": "看見",
+          "example": "Ich sehe einen Hund.",
+          "zh": "我看見一隻狗。",
+          "forms": [
+            "sehe",
+            "siehst",
+            "sieht",
+            "sehen",
+            "seht",
+            "sehen"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "kaufen",
+          "meaning": "買、購買",
+          "example": "Wir kaufen Brot.",
+          "zh": "我們買麵包。",
+          "forms": [
+            "kaufe",
+            "kaufst",
+            "kauft",
+            "kaufen",
+            "kauft",
+            "kaufen"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "schlafen",
+          "meaning": "睡覺",
+          "example": "Ich schlafe acht Stunden.",
+          "zh": "我睡八個小時。",
+          "forms": [
+            "schlafe",
+            "schläfst",
+            "schläft",
+            "schlafen",
+            "schlaft",
+            "schlafen"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "laufen",
+          "meaning": "跑、步行",
+          "example": "Der Junge läuft schnell.",
+          "zh": "那個男孩跑得很快。",
+          "forms": [
+            "laufe",
+            "läufst",
+            "läuft",
+            "laufen",
+            "lauft",
+            "laufen"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    },
+    {
+      "unit": 1,
+      "day": 4,
+      "date": "2026-11-15",
+      "title": "第 4 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "das Wasser",
+          "meaning": "水",
+          "example": "Das Wasser ist kalt.",
+          "zh": "水很冷。",
+          "plural": "日常用法通常不使用複數（不同水種另有專門用法）",
+          "nom": "das Wasser",
+          "gen": "des Wassers",
+          "dat": "dem Wasser",
+          "acc": "das Wasser"
+        },
+        {
+          "order": 2,
+          "word": "die Tür",
+          "meaning": "門",
+          "example": "Die Tür ist offen.",
+          "zh": "門是開著的。",
+          "plural": "die Türen",
+          "nom": "die Tür",
+          "gen": "der Tür",
+          "dat": "der Tür",
+          "acc": "die Tür"
+        },
+        {
+          "order": 3,
+          "word": "das Fenster",
+          "meaning": "窗戶",
+          "example": "Das Fenster ist groß.",
+          "zh": "窗戶很大。",
+          "plural": "die Fenster",
+          "nom": "das Fenster",
+          "gen": "des Fensters",
+          "dat": "dem Fenster",
+          "acc": "das Fenster"
+        },
+        {
+          "order": 4,
+          "word": "der Bruder",
+          "meaning": "兄弟（哥哥／弟弟）",
+          "example": "Mein Bruder spielt Fußball.",
+          "zh": "我的哥哥或弟弟在踢足球。",
+          "plural": "die Brüder",
+          "nom": "der Bruder",
+          "gen": "des Bruders",
+          "dat": "dem Bruder",
+          "acc": "den Bruder"
+        },
+        {
+          "order": 5,
+          "word": "die Zeit",
+          "meaning": "時間",
+          "example": "Ich habe heute keine Zeit.",
+          "zh": "我今天沒有時間。",
+          "plural": "die Zeiten（表示不同時期、時代）",
+          "nom": "die Zeit",
+          "gen": "der Zeit",
+          "dat": "der Zeit",
+          "acc": "die Zeit"
+        },
+        {
+          "order": 6,
+          "word": "lesen",
+          "meaning": "閱讀",
+          "example": "Ich lese ein Buch.",
+          "zh": "我正在讀一本書。",
+          "forms": [
+            "lese",
+            "liest",
+            "liest",
+            "lesen",
+            "lest",
+            "lesen"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "schreiben",
+          "meaning": "寫",
+          "example": "Ich schreibe einen Satz.",
+          "zh": "我寫一個句子。",
+          "forms": [
+            "schreibe",
+            "schreibst",
+            "schreibt",
+            "schreiben",
+            "schreibt",
+            "schreiben"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "helfen",
+          "meaning": "幫助",
+          "example": "Ich helfe meiner Mutter.",
+          "zh": "我幫助我的媽媽。",
+          "forms": [
+            "helfe",
+            "hilfst",
+            "hilft",
+            "helfen",
+            "helft",
+            "helfen"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "brauchen",
+          "meaning": "需要",
+          "example": "Ich brauche Wasser.",
+          "zh": "我需要水。",
+          "forms": [
+            "brauche",
+            "brauchst",
+            "braucht",
+            "brauchen",
+            "braucht",
+            "brauchen"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "finden",
+          "meaning": "找到、覺得",
+          "example": "Ich finde das Buch interessant.",
+          "zh": "我覺得這本書很有趣。",
+          "forms": [
+            "finde",
+            "findest",
+            "findet",
+            "finden",
+            "findet",
+            "finden"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    },
+    {
+      "unit": 1,
+      "day": 5,
+      "date": "2026-11-16",
+      "title": "第 5 天",
+      "words": [
+        {
+          "order": 1,
+          "word": "die Familie",
+          "meaning": "家庭、家人",
+          "example": "Meine Familie wohnt in Deutschland.",
+          "zh": "我的家人住在德國。",
+          "plural": "die Familien",
+          "nom": "die Familie",
+          "gen": "der Familie",
+          "dat": "der Familie",
+          "acc": "die Familie"
+        },
+        {
+          "order": 2,
+          "word": "der Tag",
+          "meaning": "天、日子",
+          "example": "Heute ist ein schöner Tag.",
+          "zh": "今天是美好的一天。",
+          "plural": "die Tage",
+          "nom": "der Tag",
+          "gen": "des Tages",
+          "dat": "dem Tag",
+          "acc": "den Tag"
+        },
+        {
+          "order": 3,
+          "word": "das Zimmer",
+          "meaning": "房間",
+          "example": "Mein Zimmer ist klein.",
+          "zh": "我的房間很小。",
+          "plural": "die Zimmer",
+          "nom": "das Zimmer",
+          "gen": "des Zimmers",
+          "dat": "dem Zimmer",
+          "acc": "das Zimmer"
+        },
+        {
+          "order": 4,
+          "word": "der Ball",
+          "meaning": "球",
+          "example": "Der Ball liegt unter dem Tisch.",
+          "zh": "球在桌子下面。",
+          "plural": "die Bälle",
+          "nom": "der Ball",
+          "gen": "des Balls",
+          "dat": "dem Ball",
+          "acc": "den Ball"
+        },
+        {
+          "order": 5,
+          "word": "die Frage",
+          "meaning": "問題、提問",
+          "example": "Ich habe eine Frage.",
+          "zh": "我有一個問題。",
+          "plural": "die Fragen",
+          "nom": "die Frage",
+          "gen": "der Frage",
+          "dat": "der Frage",
+          "acc": "die Frage"
+        },
+        {
+          "order": 6,
+          "word": "wohnen",
+          "meaning": "居住",
+          "example": "Wir wohnen in Deutschland.",
+          "zh": "我們住在德國。",
+          "forms": [
+            "wohne",
+            "wohnst",
+            "wohnt",
+            "wohnen",
+            "wohnt",
+            "wohnen"
+          ]
+        },
+        {
+          "order": 7,
+          "word": "fragen",
+          "meaning": "問、詢問",
+          "example": "Ich frage den Lehrer.",
+          "zh": "我問老師。",
+          "forms": [
+            "frage",
+            "fragst",
+            "fragt",
+            "fragen",
+            "fragt",
+            "fragen"
+          ]
+        },
+        {
+          "order": 8,
+          "word": "antworten",
+          "meaning": "回答",
+          "example": "Ich antworte dem Lehrer.",
+          "zh": "我回答老師。",
+          "forms": [
+            "antworte",
+            "antwortest",
+            "antwortet",
+            "antworten",
+            "antwortet",
+            "antworten"
+          ]
+        },
+        {
+          "order": 9,
+          "word": "geben",
+          "meaning": "給",
+          "example": "Ich gebe dem Kind einen Ball.",
+          "zh": "我給孩子一顆球。",
+          "forms": [
+            "gebe",
+            "gibst",
+            "gibt",
+            "geben",
+            "gebt",
+            "geben"
+          ]
+        },
+        {
+          "order": 10,
+          "word": "nehmen",
+          "meaning": "拿、取",
+          "example": "Ich nehme das Buch.",
+          "zh": "我拿這本書。",
+          "forms": [
+            "nehme",
+            "nimmst",
+            "nimmt",
+            "nehmen",
+            "nehmt",
+            "nehmen"
+          ]
+        }
+      ],
+      "source": "user-uploaded-lessons.js",
+      "warnings": []
+    }
+  ]
+}
