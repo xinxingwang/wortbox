@@ -12,7 +12,7 @@
           "word": "der Stundenplan",
           "meaning": "課表",
           "plural": "die Stundenpläne",
-          "gen": "des Stundenplans",
+          "gen": "des Stundenplans / des Stundenplanes",
           "dat": "dem Stundenplan",
           "acc": "den Stundenplan",
           "example": "Der Stundenplan hängt an der Wand.",
@@ -56,7 +56,7 @@
           "word": "das Wörterbuch",
           "meaning": "字典",
           "plural": "die Wörterbücher",
-          "gen": "des Wörterbuchs",
+          "gen": "des Wörterbuchs / des Wörterbuches",
           "dat": "dem Wörterbuch",
           "acc": "das Wörterbuch",
           "example": "Ich suche das Wort im Wörterbuch.",
@@ -235,7 +235,7 @@
           "word": "das Arbeitsblatt",
           "meaning": "學習單",
           "plural": "die Arbeitsblätter",
-          "gen": "des Arbeitsblatts",
+          "gen": "des Arbeitsblatts / des Arbeitsblattes",
           "dat": "dem Arbeitsblatt",
           "acc": "das Arbeitsblatt",
           "example": "Ich lese das Arbeitsblatt.",
@@ -409,7 +409,7 @@
           "word": "der Wind",
           "meaning": "風",
           "plural": "die Winde",
-          "gen": "des Windes",
+          "gen": "des Winds / des Windes",
           "dat": "dem Wind",
           "acc": "den Wind",
           "example": "Der Wind ist heute stark.",
@@ -442,7 +442,7 @@
           "word": "der Regenschirm",
           "meaning": "雨傘",
           "plural": "die Regenschirme",
-          "gen": "des Regenschirms",
+          "gen": "des Regenschirms / des Regenschirmes",
           "dat": "dem Regenschirm",
           "acc": "den Regenschirm",
           "example": "Ich nehme den Regenschirm mit.",
@@ -490,7 +490,13 @@
           ],
           "example": "Es donnert laut.",
           "zh": "雷聲很響。",
-          "icon": "📝"
+          "icon": "📝",
+          "variants": {
+            "0": [
+              "donnere",
+              "donnre"
+            ]
+          }
         },
         {
           "word": "wehen",
@@ -697,7 +703,17 @@
           ],
           "example": "Mein Vater bäckt Brot.",
           "zh": "爸爸烤麵包。",
-          "icon": "📝"
+          "icon": "📝",
+          "variants": {
+            "1": [
+              "bäckst",
+              "backst"
+            ],
+            "2": [
+              "bäckt",
+              "backt"
+            ]
+          }
         },
         {
           "word": "wählen",
