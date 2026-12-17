@@ -2,7 +2,7 @@
   "unit": 3,
   "updated": "2026-12-17",
   "source": "data/original-unit-3.json",
-  "status": "逐詞還原的閱讀版，原始檔保留；罕見詞形改以註解呈現",
+  "status": "可閱讀原版版型：已核對200詞結構、例句與現存詞形；對已經確認的 -s/-es 變體完整列出。原本未提供可作答大考題目，不偽造試卷。",
   "lessons": [
     {
       "unit": 3,
@@ -209,7 +209,7 @@
           "meaning": "音樂",
           "example": "Meine Schwester hört gerne Musik.",
           "zh": "我的姊姊或妹妹喜歡聽音樂。",
-          "plural": "die Musiken（極少使用，通常只用單數）",
+          "plural": "日常通常不使用複數（特殊語境例外）",
           "nom": "die Musik",
           "gen": "der Musik",
           "dat": "der Musik",
@@ -344,7 +344,7 @@
           "zh": "我爸爸搭火車。",
           "plural": "die Züge",
           "nom": "der Zug",
-          "gen": "des Zuges",
+          "gen": "des Zuges / des Zugs",
           "dat": "dem Zug",
           "acc": "den Zug"
         },
@@ -610,7 +610,7 @@
           "zh": "那隻狗坐在樹下。",
           "plural": "die Bäume",
           "nom": "der Baum",
-          "gen": "des Baumes",
+          "gen": "des Baumes / des Baums",
           "dat": "dem Baum",
           "acc": "den Baum"
         },
