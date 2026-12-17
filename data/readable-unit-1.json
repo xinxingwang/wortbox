@@ -2,7 +2,7 @@
   "unit": 1,
   "updated": "2026-12-17",
   "source": "data/original-unit-1.json",
-  "status": "逐詞還原的閱讀版，原始檔保留；罕見詞形改以註解呈現",
+  "status": "可閱讀原版版型：已核對200詞結構、例句與現存詞形；對已經確認的 -s/-es 變體完整列出。原本未提供可作答大考題目，不偽造試卷。",
   "lessons": [
     {
       "unit": 1,
@@ -175,7 +175,7 @@
           "zh": "我正在讀一本書。",
           "plural": "die Bücher",
           "nom": "das Buch",
-          "gen": "des Buches",
+          "gen": "des Buches / des Buchs",
           "dat": "dem Buch",
           "acc": "das Buch"
         },
@@ -634,7 +634,7 @@
           "zh": "球在桌子下面。",
           "plural": "die Bälle",
           "nom": "der Ball",
-          "gen": "des Balls",
+          "gen": "des Balls / des Balles",
           "dat": "dem Ball",
           "acc": "den Ball"
         },
