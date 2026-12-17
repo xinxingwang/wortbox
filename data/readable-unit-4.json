@@ -2,7 +2,7 @@
   "unit": 4,
   "updated": "2026-12-17",
   "source": "data/original-unit-4.json",
-  "status": "可閱讀原版版型：已核對200詞結構、例句與現存詞形；對已經確認的 -s/-es 變體完整列出。原本未提供可作答大考題目，不偽造試卷。",
+  "status": "保留全部正確詞形，包括罕見但有效的複數及第二格變體；非日常常用形式以括號或註解標示。保留完整例句與翻譯。",
   "lessons": [
     {
       "unit": 4,
@@ -318,11 +318,12 @@
           "meaning": "發燒",
           "example": "Das Kind hat Fieber.",
           "zh": "那個孩子發燒了。",
-          "plural": "日常通常不使用複數",
+          "plural": "die Fieber（日常很少使用）",
           "nom": "das Fieber",
           "gen": "des Fiebers",
           "dat": "dem Fieber",
-          "acc": "das Fieber"
+          "acc": "das Fieber",
+          "note": "平常說發燒用單數 Fieber；複數 die Fieber 是正確但少見的形式。"
         },
         {
           "order": 3,
@@ -596,11 +597,12 @@
           "meaning": "圍巾",
           "example": "Mein Bruder trägt einen blauen Schal.",
           "zh": "我的哥哥或弟弟戴著一條藍色圍巾。",
-          "plural": "die Schals（常用）；另一個正確但少見的形式：die Schale",
+          "plural": "die Schals / die Schale（die Schale 作為圍巾的複數較少見）",
           "nom": "der Schal",
           "gen": "des Schals / des Schales",
           "dat": "dem Schal",
-          "acc": "den Schal"
+          "acc": "den Schal",
+          "note": "德語日常通常說 die Schals，但 die Schale 也是 der Schal 的另一個複數，不應省略。"
         },
         {
           "order": 2,
