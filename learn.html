@@ -1,0 +1,192 @@
+<!doctype html><html lang="zh-Hant-TW"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wortbox · 德語學習櫃 · 2026-12-17 修正版</title><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1100px;padding:24px 5% 80px;background:#faf7ef;color:#173c36;font:16px/1.65 "Segoe UI",sans-serif}a,button{color:inherit;text-decoration:none;cursor:pointer}header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}header{border-bottom:1px solid #d5dad1;padding-bottom:18px;font-size:14px}header b{font:bold 26px Georgia}header b:before{content:'▦ ';color:#d15332}h1{font-size:clamp(28px,5vw,46px);margin:28px 0 4px}p{margin:6px 0}nav{justify-content:start;margin:24px 0}button,.back{border:1px solid #c8d1c8;border-radius:22px;background:transparent;padding:8px 15px;font:inherit;font-size:14px}button.active,button:hover,.back:hover{background:#173c36;color:white}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,45%),1fr));gap:15px}.drawer{background:#d9e8dc;padding:18px;border:1px solid #173c3622;border-radius:13px;box-shadow:0 4px #b6cabc;transition:.18s}.drawer:hover{transform:translateY(-4px)}.exam{background:#f8dfac;box-shadow:0 4px #dfbe82}.latest{background:#175449;color:white;box-shadow:0 4px #103a32}.drawer strong{display:block;font: bold 34px Georgia;margin:12px 0 4px}.drawer:after{content:'';display:block;width:46px;height:7px;border-radius:6px;background:#14332b55;box-shadow:0 1px #ffffff80;margin:18px auto 0}.latest:after{background:#fff9}small{font-size:13px}article{max-width:780px;margin:20px auto;background:white;padding:clamp(16px,4vw,40px);border-radius:18px;overflow-wrap:anywhere}h2{font-size:21px;margin-top:30px;color:#a54426}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:14px}td{padding:7px;border:1px solid #dee5dd}tr:first-child{background:#e5efe7;font-weight:bold}hr{border:0;border-top:1px solid #ddd;margin:23px 0}aside{font-size:14px;color:#526962;margin:16px 0}footer{margin-top:22px}@media(max-width:500px){.drawer{padding:12px;font-size:14px}section{gap:10px}button{padding:6px 10px}}
+</style>
+<header><a href="#"><b>Wortbox</b>　A1 <small style="font:12px Segoe UI,sans-serif">12/17 修正版</small></a><a href="https://chatgpt.com/c/6af5d499-407c-83eb-b446-b257b627b71c" target="_blank" rel="noopener">開啟原對話 ↗</a></header>
+<style>
+#tools{margin-top:24px}#tools section{grid-template-columns:repeat(auto-fill,minmax(min(190px,45%),1fr))}
+#speak{background:#175449;color:white;box-shadow:0 4px #103a32}#speak:after{background:#fff9}
+</style>
+<div id="tools"><section><a class="drawer" id="speak" href="#voice" onclick="if(getStore().voiceUrl){openVoice();return false}"><small id="range">綜合練習</small><strong aria-hidden="true">▂▅▇▃▆▂</strong>德語口說練習</a>
+<div id="searchTools"><label for="wordSearch">搜尋德語單字或中文意思</label><div class="searchrow"><input id="wordSearch" type="search" autocomplete="off" placeholder="例如：Schule、學校、arbeiten" aria-label="搜尋德語單字或中文意思"><button id="micSearch" type="button" title="使用語音輸入">🎙 語音</button><button id="goSearch" type="button">搜尋</button></div><div class="searchHint">輸入後按 Enter 即可搜尋，也可以使用麥克風；已學詞直接連到原課程，未學詞會另外建立新詞卡，不算入已學進度。</div><div id="searchResults" aria-live="polite"></div></div>
+<a class="drawer exam" href="#review"><small>交卷後即時更新</small><strong id="count">—</strong>需要再次鞏固的單字</a></section>
+<aside>口說練習可綁定固定的 ChatGPT 對話；所有已提交測驗與錯題會保存在本裝置。</aside></div>
+<style>
+.picture{display:block;width:min(128px,100%);aspect-ratio:1;margin:10px auto;background-repeat:no-repeat;background-color:white}
+.illustrated{clear:both;border-top:1px solid #e4eee8;padding-top:16px;text-align:center;font-size:21px;color:#175449}
+.grammar{display:block;width:100%;max-width:620px;margin:18px auto}
+.postures{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}
+.postures figure{margin:0;text-align:center;background:#f3f7f4;padding:8px 0;border-radius:12px}
+.postures img{display:block;width:90%;max-width:110px;margin:auto}
+.postures small{display:block}
+</style>
+<style>
+/* Functional controls only: leave all original layout selectors untouched. */
+.quizrow{border-bottom:1px solid #e3ebe5;padding:13px 0}.quizrow label{display:block;font-weight:600}.quizrow input{display:block;max-width:95%;width:490px;padding:11px;margin:6px 0;border:1px solid #b9cbbf;border-radius:10px;font-size:16px}.quizrow .hint{font-size:13px;color:#526962}.result{padding:10px;border-radius:7px;background:#edf5ee;margin-top:8px}.bad{color:#aa2d2d}.good{color:#147345}.primary{background:#173c36;color:white}.pictureIcon{font-size:45px;padding:12px;display:inline-block;background:#e5efe7;border-radius:15px}.deckwords{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.vocab{border:1px solid #dfe6dc;padding:15px;border-radius:12px}.vocab h3{margin:9px 0 0}.vocab table{font-size:13px}.vocab th{background:#e5efe7}.vocab td,.vocab th{border:1px solid #d9e3da;padding:5px 8px;text-align:left}.warning{padding:12px 15px;background:#fff0d4;border-radius:10px}.lessonHeading{font-size:22px;margin-top:25px}.oldcourse h3{font-size:19px;color:#175449}.oldcourse p{margin:8px 0}.oldcourse table{max-width:100%}.oldcourse pre{white-space:pre-wrap;overflow:auto}.reviewCard{padding:16px;border:1px solid #d9e3da;border-radius:12px;background:white}
+
+/* 搜尋固定在口說練習旁，手機版自動改為單欄。 */
+#tools section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;align-items:stretch}
+#tools #searchTools{grid-column:span 2;margin:0;padding:19px 22px;min-width:0;background:#e8f0e9;border:2px solid #175449;box-shadow:0 4px #b6cabc}
+#tools #searchTools label{font-size:23px;margin:0 0 12px;font-weight:750;color:#173c36}
+#tools #wordSearch{min-height:56px;font-size:19px;padding:12px 15px;flex:1 1 270px;min-width:0}
+#tools #goSearch,#tools #micSearch{font-size:17px;font-weight:650;min-height:52px;padding:10px 18px;background:#fff}
+#tools #goSearch{background:#175449;color:#fff}
+#tools #searchResults{max-height:520px;overflow:auto}
+@media(max-width:850px){#tools section{grid-template-columns:repeat(2,minmax(0,1fr))}#tools #searchTools{grid-column:span 1}}
+@media(max-width:650px){#tools section{grid-template-columns:1fr}#tools #searchTools{grid-column:auto}#tools #wordSearch{flex-basis:100%}#tools #goSearch,#tools #micSearch{flex:1}}
+
+/* Original Wortbox reading layout: one pictured word at a time; rows, not tables or a tile grid. */
+article:has(.wordCollection){max-width:1020px;width:100%;box-shadow:none}
+.studyWord{display:block;border-bottom:1px solid #e1e6e1;margin:0;padding:24px 0 30px}
+.wordTop{display:flex;align-items:center;gap:22px;min-height:180px;margin-bottom:20px}
+.wordPicture{display:grid;place-items:center;flex:0 0 185px;width:185px;height:185px;border-radius:20px;border:1px solid #e9eee7;background:#f9faf7;font-size:76px}
+.wordIdentity{min-width:0;font-size:18px}.wordIdentity strong{display:block;color:#202b27;font-size:21px;margin:6px 0 10px}.wordIdentity p{margin:8px 0}
+.inflectionRows{display:block;width:100%;margin:16px 0 26px}.inflectionRow{display:grid;grid-template-columns: minmax(0,62%) minmax(0,38%);gap:10px;padding:13px 0;border-bottom:1px solid #edf0ec;font-size:17px}
+.inflectionRow:last-child{border-bottom:0}.inflectionRow.heading{font-weight:750;border-bottom:1px solid #e0e6df}
+.inflectionRow .formValue{overflow-wrap:anywhere;white-space:normal}.exampleSentence{font-size:18px;margin:25px 0 18px}.exampleTranslation{font-size:18px;color:#303b36;margin:18px 0 6px}
+.studyNote{font-size:14px;color:#526962}.studyWord p{line-height:1.75}
+.oldcourse table,.oldcourse .mdTable{width:100%}.mdRow{display:grid;grid-template-columns:minmax(0,52%) minmax(0,48%);gap:12px;padding:9px 0;border-bottom:1px solid #edf0ec}.mdRow.heading{font-weight:700}
+.wordCollection{display:block}.wordCollection h2{color:#222;font-size:25px;margin:28px 0 8px}
+@media(max-width:600px){.wordTop{gap:14px;min-height:104px}.wordPicture{flex-basis:100px;width:100px;height:100px;font-size:45px}.wordIdentity{font-size:15px}.wordIdentity strong{font-size:19px}.inflectionRow{font-size:15px;grid-template-columns:50% 50%}.exampleSentence,.exampleTranslation{font-size:16px}}
+</style>
+<nav id="tracking" style="margin-top:16px"><a class="back" href="#records">查看每日成績與備份</a><a class="back" href="#voice">設定固定口說對話</a></nav><main></main><script>
+const main=document.querySelector('main');
+let DATA={lessons:[]},OLD={},READABLE={},DEFERRED={lessons:[]},LEGACY=null,filter=0;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function nfmt(d){return d.slice(5,7).replace(/^0/,'')+'/'+d.slice(8,10).replace(/^0/,'')}
+let EXTRA={lessons:[]};
+function allEntries(){let a=[];for(let u=1;u<=4;u++)for(const d of OLD[u]?.lessons||[])a.push({u,day:d.day,date:d.date,title:d.day===6?'50 詞大考':d.title||'第 '+d.day+' 天',original:d});for(const d of DATA.lessons||[])a.push({u:d.unit,day:d.day,date:d.date,title:d.day===6?'50 詞大考':(d.theme||'第 '+d.day+' 天')+' · 第'+d.day+'天',modern:d});for(const d of EXTRA.lessons||[])if(!(DATA.lessons||[]).some(l=>l.originalId===d.id))a.push({u:5,day:d.originalDay,date:d.date,title:d.title+'（原版補充）',extra:d});return a.sort((a,b)=>a.date.localeCompare(b.date)||a.u-b.u||a.day-b.day)}
+// Persistent local records: answers, scores, error questions and personal voice chat URL.
+const STORE='wortbox-progress-v3';
+function getStore(){try{const x=JSON.parse(localStorage.getItem(STORE)||'{}');return {attempts:x.attempts||{},drafts:x.drafts||{},wrong:x.wrong||{},voiceUrl:x.voiceUrl||''}}catch{return {attempts:{},drafts:{},wrong:{},voiceUrl:''}}}
+function saveStore(s){try{localStorage.setItem(STORE,JSON.stringify(s));return true}catch(e){alert('瀏覽器無法儲存紀錄：'+e.message);return false}}
+function mistakes(){const p=getStore();return Object.entries(p.wrong).map(([id,q])=>({...q,id})).sort((a,b)=>a.at.localeCompare(b.at)).reverse()}
+function resultKey(l,kind){return 'unit'+l.unit+'-day'+(l.originalId?'supp-'+l.originalId:l.day)+'-'+kind}
+function recordAnswerSet(l,kind,qs,answers,points){const p=getStore(),key=resultKey(l,kind),at=new Date().toISOString();let earned=0;const items=qs.map((q,i)=>{const a=answers[i].trim().normalize('NFC').replace(/\s+/g,' '),ok=[q.answer,...(q.alternatives||[])].includes(a);if(ok)earned+=points;const wk=key+'-'+i;if(!ok)p.wrong[wk]={source:key,index:i,unit:l.unit,day:l.day,kind,date:l.date,at,word:q.word||q.answer,sentence:q.sentence,hint:q.hint,answer:q.answer,submitted:a,zh:q.zh||'',grammar:q.grammar||''};else delete p.wrong[wk];return {answer:a,correct:ok}});(p.attempts[key]||(p.attempts[key]=[])).push({at,score:earned,total:qs.length*points,items});delete p.drafts[key];saveStore(p);counts();return {score:earned,items}}
+function quizHistory(key){const a=getStore().attempts[key]||[];return a.length?'<div class="result">已儲存 '+a.length+' 次作答 · 最近一次 '+a[a.length-1].score+'/'+a[a.length-1].total+' · '+new Date(a[a.length-1].at).toLocaleString('zh-TW')+'</div>':'<aside>尚未交卷；作答內容會自動暫存。</aside>'}
+function bindQuizDraft(form,key){const state=getStore(),draft=state.drafts[key]||{};Array.from(form.querySelectorAll('input')).forEach(input=>{input.value=draft[input.name]||'';input.addEventListener('input',()=>{const p=getStore();(p.drafts[key]||(p.drafts[key]={}))[input.name]=input.value;saveStore(p)})})}
+function saveBackup(){const blob=new Blob([JSON.stringify({app:'Wortbox',version:3,exportedAt:new Date().toISOString(),progress:getStore()},null,2)],{type:'application/json'});const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download='wortbox-progress-'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),5000)}
+function importBackup(file){if(!file)return;const reader=new FileReader();reader.onload=()=>{try{const j=JSON.parse(reader.result);if(j.app!=='Wortbox'||!j.progress?.attempts)throw Error('不是有效的 Wortbox 備份');if(!confirm('匯入將取代這台裝置現有的測驗紀錄，確定嗎？'))return;saveStore(j.progress);render()}catch(e){alert('匯入失敗：'+e.message)}};reader.readAsText(file)}
+function recordCenter(){const p=getStore(),rows=Object.entries(p.attempts).flatMap(([key,arr])=>arr.map((v,i)=>({key,i,score:v.score,total:v.total,at:v.at}))).sort((a,b)=>b.at.localeCompare(a.at));const oldScores=[];for(let u=5;u<=5;u++)for(let d=1;d<=6;d++)for(let k of ['review','post']){const legacy='wortbox-score-q-'+u+'-'+d+'-'+k;try{const r=JSON.parse(localStorage.getItem(legacy)||'null');if(r)oldScores.push({key:'舊版 '+u+'-'+d+' '+k,score:r.score,total:100,at:r.at})}catch{}}try{const x=JSON.parse(localStorage.getItem('wortbox-unit5-exam')||'null');if(x)oldScores.push({key:'舊版 第5單元大考',score:x.score,total:100,at:x.at})}catch{}
+ main.innerHTML='<nav><a class="back" href="#">← 學習櫃</a></nav><h1>每日測驗紀錄</h1><p>前測、後測、大考及原版12月14日補充課程，交卷後會在這台瀏覽器保存分數、答案與錯題。沒有交卷的日期不會假設已完成。</p><article><h2>備份與還原</h2><p>這些紀錄只存在本瀏覽器，不會自動跨電腦或手機同步。建議定期匯出備份。</p><button onclick="saveBackup()">下載全部紀錄</button> <label>匯入備份 <input type="file" accept="application/json" onchange="importBackup(this.files[0])"></label></article><article><h2>已完成測驗</h2>'+(rows.length?rows.map(r=>'<p><b>'+esc(r.key)+'</b> · '+r.score+'/'+r.total+' · '+new Date(r.at).toLocaleString('zh-TW')+' · 第'+(r.i+1)+'次</p>').join(''):'<p>目前沒有在新版提交的測驗。</p>')+(oldScores.length?'<h2>舊版已儲存的分數</h2>'+oldScores.map(r=>'<p>'+esc(r.key)+'：'+r.score+'/'+r.total+'</p>').join(''):'')+'<h2>聊天中確認過的歷史成績</h2><p>第五單元第1天後測：100/100；第2天前測：100/100；第2天後測：100/100。這些成績來自先前的學習紀錄，不會假裝成在本裝置提交的試卷。</p></article>';window.scrollTo(0,0)}
+function configureVoice(){const url=getStore().voiceUrl;main.innerHTML='<nav><a class="back" href="#">← 學習櫃</a></nav><h1>固定的德語口說對話</h1><article><p>先在 ChatGPT 建立一個專門的「德語口說練習」對話，之後複製該對話的網址貼在這裡。Wortbox 會記住這個網址，以後按口說練習就回到同一個對話，不會每次開新聊天。</p><label>專屬對話網址 <input id="voiceURL" type="url" style="width:100%;padding:12px;margin:9px 0" placeholder="https://chatgpt.com/c/…" value="'+esc(url)+'"></label><p><button class="active" onclick="saveVoiceURL()">儲存固定對話</button> <button onclick="openVoice()">開啟固定對話</button></p><aside>此功能不會自動建立 ChatGPT 對話；需先建立一次並取得對話網址。</aside></article>'}
+window.saveVoiceURL=()=>{const url=document.querySelector('#voiceURL').value.trim();if(url&&!/^https:\/\/(chatgpt\.com|chat\.openai\.com)\/c\/[A-Za-z0-9-]+(?:[?#].*)?$/.test(url)){alert('請貼上已建立的 ChatGPT 對話網址（https://chatgpt.com/c/...）。');return}const p=getStore();p.voiceUrl=url;saveStore(p);alert('已儲存。之後點口說練習將直接進入這個對話。')};
+window.openVoice=()=>{const u=getStore().voiceUrl;if(u)window.open(u,'_blank','noopener,noreferrer');else{location.hash='#voice';configureVoice()}};
+function counts(){const words=new Set();for(const e of allEntries()){if(e.modern&&e.day<=5)for(const w of [...e.modern.nouns,...e.modern.verbs])words.add(w.word);if(e.original&&e.day<=5){const r=e.original.markdown.matchAll(/^[#* ]*\d+\.\s+((?:(?:der|die|das|sich) )?[A-Za-zäöüßÄÖÜ-]+)/gm);for(const m of r)words.add(m[1])}}const s=document.querySelector('#range');if(s)s.textContent='全部已學 · '+words.size+' 詞 ↗';const c=document.querySelector('#count');if(c)c.textContent=mistakes().length+' 詞'}
+
+/* 搜尋已學課程；未學詞建立獨立的個人新詞卡，並可查公開詞典。 */
+const NEWCARD_KEY='wortbox-new-words-v1';
+function newCards(){try{return JSON.parse(localStorage.getItem(NEWCARD_KEY)||'{}')}catch{return {}}}
+function saveNewCards(cards){try{localStorage.setItem(NEWCARD_KEY,JSON.stringify(cards));return true}catch(err){alert('無法儲存新詞卡：'+err.message);return false}}
+function cleanWord(s){return String(s||'').trim().normalize('NFC').replace(/\s+/g,' ')}
+function normWord(s){return cleanWord(s).toLocaleLowerCase('de-DE')}
+function wordMatches(q,word,meaning){const needle=normWord(q);return !!needle&&(normWord(word).includes(needle)||normWord(meaning||'').includes(needle))}
+function originalVocabFromMarkdown(md){
+ const matches=String(md||'').matchAll(/^[#* ]*\d+\.\s+((?:(?:der|die|das|sich) )?[A-Za-zäöüßÄÖÜ-]+)/gm);
+ const list=[];for(const m of matches){if(list.length>=10)break;const start=m.index;const end=String(md).indexOf('\n---',start);const section=String(md).slice(start,end>=0?end:start+900);const lines=section.split('\n').map(s=>s.trim()).filter(Boolean);let meaning='';const p=lines.findIndex(x=>x.startsWith('**例句')||x.startsWith('複數：'));for(let i=1;i<Math.min(lines.length,p>0?p:7);i++){if(lines[i]&&!lines[i].startsWith('|')&&!lines[i].startsWith('#')&&!lines[i].startsWith('**')&&!lines[i].includes('格位')&&!lines[i].startsWith('複數：')){meaning=lines[i];break}}list.push({word:m[1],meaning})}return list;
+}
+function learnedWordIndex(){const rows=[],seen=new Set();for(const e of allEntries()){
+ if(e.day===6)continue;
+ let voc=e.modern?[...e.modern.nouns,...e.modern.verbs]:e.original?originalVocabFromMarkdown(e.original.markdown):e.extra?originalVocabFromMarkdown(e.extra.markdown):[];
+ for(const w of voc){const text=cleanWord(w.word);if(!text)continue;const key=e.u+'-'+e.day+'-'+(e.extra?.id||'')+'-'+normWord(text);if(seen.has(key))continue;seen.add(key);rows.push({word:text,meaning:w.meaning||'',unit:e.u,day:e.day,date:e.date,extra:e.extra?.id||'',href:e.extra?'#extra-'+e.extra.id:'#lesson-'+e.u+'-'+e.day})}
+ }return rows}
+function attachSearch(){
+ const input=document.getElementById('wordSearch'),button=document.getElementById('goSearch'),mic=document.getElementById('micSearch');if(!input)return;
+ const update=()=>showWordMatches(input.value);
+ button.addEventListener('click',update);input.addEventListener('input',update);input.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing&&e.keyCode!==229){e.preventDefault();update();const result=document.getElementById('searchResults');if(result&&result.textContent.trim())result.scrollIntoView({behavior:'smooth',block:'nearest'});}});
+ const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!Recognition){mic.disabled=true;mic.title='此瀏覽器不支援語音辨識，請使用文字搜尋';return}
+ mic.addEventListener('click',()=>{try{const rec=new Recognition();rec.lang='de-DE';rec.interimResults=false;rec.maxAlternatives=1;mic.textContent='🎙 聆聽中…';rec.onresult=e=>{input.value=e.results[0][0].transcript;update()};rec.onerror=e=>{document.getElementById('searchResults').innerHTML='<p class="warning">語音辨識未成功：'+esc(e.error)+'。請改用文字輸入，並確認麥克風權限。</p>'};rec.onend=()=>{mic.textContent='🎙 語音'};rec.start()}catch(err){mic.textContent='🎙 語音';alert('無法啟動語音辨識：'+err.message)}})
+}
+function showWordMatches(value){
+ const target=document.getElementById('searchResults');if(!target)return;
+ const q=cleanWord(value);if(!q){target.innerHTML='';return}
+ const learned=learnedWordIndex();
+ const found=learned.filter(w=>wordMatches(q,w.word,w.meaning));
+ const learnedKeys=new Set(learned.map(w=>normWord(w.word)));
+ const cards=Object.values(newCards()).filter(c=>c&&c.word&&!learnedKeys.has(normWord(c.word)));
+ const saved=cards.filter(c=>wordMatches(q,c.word,c.meaning||''));
+ const exactLearned=learnedKeys.has(normWord(q));
+ const exactSaved=saved.some(c=>normWord(c.word)===normWord(q));
+ const learnedHTML=found.length?found.slice(0,30).map(x=>'<div class="foundWord"><strong lang="de">'+esc(x.word)+'</strong>　'+esc(x.meaning)+'<p class="searchHint">第'+x.unit+'單元 · 第'+x.day+'天 · '+esc(x.date)+'</p><a class="back" href="'+x.href+'">直接開啟原課程 →</a></div>').join('')+(found.length>30?'<p class="searchHint">結果較多，請輸入更完整的詞。</p>':''):'<p class="searchHint">沒有符合的已學課程。</p>';
+ const savedHTML=saved.map(x=>'<div class="foundWord"><strong lang="de">'+esc(x.word)+'</strong>　'+esc(x.meaning||'（尚未填寫中文意思）')+'<p class="searchHint">個人新詞卡 · 尚未列入正式課程</p>'+(x.example?'<p lang="de">'+esc(x.example)+'</p>':'')+'<button type="button" class="editNewWord" data-word="'+esc(x.word)+'">查看／編輯詞卡</button></div>').join('');
+ const candidate=(!found.length&&!exactSaved)?'<div class="newWordCard"><strong lang="de">'+esc(q)+'</strong><p class="searchHint">尚未作為完整詞條收錄在已學課程或個人詞卡中。</p><button id="makeWordCard" type="button">查詞典並建立新詞卡</button></div>':'';
+ if(found.length){target.innerHTML='<section class="searchGroup searchLearned" aria-label="已學過的單字"><h3>✓ 已學過 <small>('+found.length+')</small></h3>'+learnedHTML+'</section>';return}
+ target.innerHTML='<section class="searchGroup searchLearned" aria-label="已學過的單字"><h3>✓ 已學過 <small>('+found.length+')</small></h3>'+learnedHTML+'</section><section class="searchGroup searchUnlearned" aria-label="未學過的單字"><h3>＋ 未學過／個人新詞卡 <small>('+saved.length+')</small></h3>'+(savedHTML||'<p class="searchHint">沒有符合的個人新詞卡。</p>')+candidate+'<div id="newWordPanel"></div></section>';
+ const button=document.getElementById('makeWordCard');
+ if(button)button.addEventListener('click',()=>createWordCard(q));
+ for(const b of target.querySelectorAll('.editNewWord'))b.addEventListener('click',()=>createWordCard(b.dataset.word));
+}
+async function createWordCard(word){const target=document.getElementById('newWordPanel')||document.getElementById('searchResults');if(!target)return;const original=cleanWord(word),key=normWord(original),saved=newCards()[key];target.innerHTML='<div class="newWordCard"><h2>新詞卡：<span lang="de">'+esc(original)+'</span></h2><p id="dictionaryStatus" class="searchHint">正在查詢德語詞典…</p><div id="dictionaryDescription"></div><label for="newMeaning">中文意思／備註（可自行修訂）</label><textarea id="newMeaning" placeholder="輸入意思或自己的筆記">'+esc(saved?.meaning||'')+'</textarea><label for="newExample">德語例句（可自行修訂）</label><textarea id="newExample" placeholder="輸入一個德文例句">'+esc(saved?.example||'')+'</textarea><p><button id="saveNewWord" type="button" class="primary">儲存這張新詞卡</button> <a class="back" target="_blank" rel="noopener" href="https://de.wiktionary.org/wiki/'+encodeURIComponent(original)+'">查看德語詞典 ↗</a></p><p class="searchHint">查不到可靠定義時不自動猜測意思或文法；新詞卡只儲存在這個瀏覽器。</p></div>';
+ document.getElementById('saveNewWord').addEventListener('click',()=>{const cards=newCards();cards[key]={word:original,meaning:document.getElementById('newMeaning').value.trim(),example:document.getElementById('newExample').value.trim(),updated:new Date().toISOString()};if(saveNewCards(cards))document.getElementById('dictionaryStatus').textContent='已儲存新詞卡（未計入已學詞）'});
+ try{const endpoint='https://de.wiktionary.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&origin=*&titles='+encodeURIComponent(original);const response=await fetch(endpoint,{cache:'no-store'});if(!response.ok)throw Error('HTTP '+response.status);const obj=await response.json();const page=Object.values(obj.query?.pages||{})[0];if(page&&page.extract){const snippet=page.extract.trim().slice(0,1300);document.getElementById('dictionaryDescription').innerHTML='<h3>詞典解釋（德文）</h3><p>'+esc(snippet)+'</p>';document.getElementById('dictionaryStatus').textContent='已取得公開詞典資料，可填寫中文翻譯並儲存。'}else document.getElementById('dictionaryStatus').textContent='未找到可直接提取的詞典解釋。可開啟詞典確認，或自行填寫新詞卡。'}catch(e){document.getElementById('dictionaryStatus').textContent='目前無法直接查詢詞典（可能是網路或跨網域限制），仍可建立新詞卡。'}
+}
+
+function home(){const entries=allEntries();main.innerHTML='<h1>德語學習櫃</h1><p>2026 年 · '+entries.filter(e=>e.day<=5&&!e.planned).length+' 堂詞彙課 · '+entries.filter(e=>e.day===6).length+' 場歷史大考 · 第5單元50詞教材已發布 · 12/17大考 · 12/18休息</p><nav id="units"></nav><section id="courses"></section>';
+for(let u=0;u<=5;u++){const b=document.createElement('button');b.textContent=u?'單元 '+u:'全部';b.className=u===filter?'active':'';b.onclick=()=>{filter=u;home()};main.querySelector('#units').append(b)}
+const target=main.querySelector('#courses');if(!filter||filter===5)target.insertAdjacentHTML('beforebegin','<aside>第五單元：12月16日第5課已上線，可立即學習；12月17日50詞大考；12月18日固定休息。交卷後會自動記錄成績與錯題。</aside>');for(const e of entries){if(filter&&filter!==e.u)continue;const a=document.createElement('a');a.href=e.planned?'#preview-5':e.extra?'#extra-'+e.extra.id:'#lesson-'+e.u+'-'+e.day;a.className='drawer '+(e.planned?'exam':e.day===6?'exam':'');a.innerHTML='<footer style="margin:0"><small>單元 0'+e.u+'</small><small>'+esc(e.date)+'</small></footer><strong>'+nfmt(e.date)+'</strong>'+esc(e.title)+(e.u===5&&e.day===6?' · 50題大考':'');target.append(a)}
+if(!target.children.length)target.innerHTML='<aside>此單元尚無課程。</aside>';counts()}
+function inline(s){return esc(s).replace(/\*\*(.*?)\*\*/g,'<b>$1</b>').replace(/\*(.*?)\*/g,'<i>$1</i>')}
+function originalMarkdown(md){
+ let out=[],cells=[],code=[],inCode=false;
+ function flush(){
+  if(!cells.length)return;
+  out.push('<div class="mdRows">'+cells.map((line,i)=>{
+   const a=line.trim().replace(/^\|\s*|\s*\|$/g,'').split('|').map(v=>v.trim());
+   if(a.every(v=>/^[-: ]+$/.test(v)))return '';
+   return '<div class="mdRow '+(i===0?'heading':'')+'">'+a.map(v=>'<span>'+inline(v)+'</span>').join('')+'</div>';
+  }).join('')+'</div>');cells=[];
+ }
+ for(const line of String(md||'').split('\n')){let t=line.trim();
+  if(t.startsWith('\x60\x60\x60')){flush();if(inCode){out.push('<pre>'+esc(code.join('\n'))+'</pre>');code=[]}inCode=!inCode;continue}
+  if(inCode){code.push(line);continue}
+  if(t.startsWith('|')){cells.push(t);continue}
+  flush();if(!t)continue;
+  if(/^---+$/.test(t)){out.push('<hr>');continue}
+  const m=t.match(/^(#{1,4})\s+(.+)/);if(m){let lv=Math.min(4,m[1].length+1);out.push('<h'+lv+'>'+inline(m[2])+'</h'+lv+'>');continue}
+  out.push('<p>'+inline(t)+'</p>')
+ }
+ flush();return out.join('');
+}
+function shell(e,body,notice){main.innerHTML='<nav><a class="back" href="#">← 學習櫃</a>　'+esc(e.date)+' · 單元 '+e.u+'</nav><aside>'+esc(notice)+'</aside><article>'+body+'</article><footer><a href="#">回學習櫃</a></footer>';window.scrollTo(0,0)}
+
+const PICTURE_EMOJI={
+"der Lehrer":"👨‍🏫","die Schule":"🏫","das Kind":"🧒","der Freund":"🤝","die Hausaufgabe":"📝","der Tisch":"🪑","das Buch":"📖","die Mutter":"👩","der Apfel":"🍎","das Haus":"🏠","der Vater":"👨","die Schwester":"👩","der Stuhl":"🪑","die Tasche":"👜","der Hund":"🐕","das Wasser":"💧","die Tür":"🚪","das Fenster":"🪟","der Bruder":"🧑","die Zeit":"🕒","die Familie":"👨‍👩‍👦","der Tag":"☀️","das Zimmer":"🛋️","der Ball":"⚽","die Frage":"❓",
+"der Bus":"🚌","die Straße":"🛣️","das Fahrrad":"🚲","der Stift":"🖊️","das Heft":"📒","die Milch":"🥛","das Brot":"🍞","die Banane":"🍌","der Computer":"💻","die Uhr":"⏰","das Bett":"🛏️","der Schrank":"🚪","die Jacke":"🧥","der Schuh":"👟","die Küche":"🍳","die Tomate":"🍅","die Karotte":"🥕","das Glas":"🥛","der Teller":"🍽️","der Löffel":"🥄","die Zitrone":"🍋","der Kürbis":"🎃","die Zwiebel":"🧅","die Gabel":"🍴","das Messer":"🔪",
+"das Klassenzimmer":"🏫","der Schüler":"👨‍🎓","die Tafel":"🧑‍🏫","der Bleistift":"✏️","der Radiergummi":"🧽","der Fußball":"⚽","der Park":"🌳","das Schwimmbad":"🏊","das Wochenende":"📅","die Musik":"🎵","der Supermarkt":"🛒","das Geld":"💶","der Bahnhof":"🚉","der Zug":"🚆","die Fahrkarte":"🎫","der Kopf":"🧑","die Hand":"✋","der Fuß":"🦶","das Auge":"👁️","der Arzt":"👩‍⚕️","der Wald":"🌲","der Baum":"🌳","der Berg":"⛰️","der Schnee":"❄️","die Sonne":"🌞",
+"die Hose":"👖","das T-Shirt":"👕","die Mütze":"🧢","das Geschäft":"🏪","der Preis":"💶","die Ampel":"🚦","die Brücke":"🌉","der Unfall":"🚧","die Polizei":"👮","die Kreuzung":"🚦","der Hals":"🗣️","das Fieber":"🌡️","die Spritze":"💉","die Apotheke":"💊","das Pflaster":"🩹","die Schublade":"🗄️","der Vorhang":"🪟","der Eimer":"🪣","das Handtuch":"🧺","der Staubsauger":"🧹","der Schal":"🧣","die Kerze":"🕯️","der Schlitten":"🛷","der Handschuh":"🧤","der Weihnachtsbaum":"🎄",
+"der Stundenplan":"📅","die Pause":"⏸️","die Prüfung":"📝","die Note":"💯","das Wörterbuch":"📘","der Rucksack":"🎒","die Bibliothek":"📚","das Lineal":"📏","die Kreide":"🖍️","das Arbeitsblatt":"📄","der Wind":"🌬️","die Wolke":"☁️","das Gewitter":"⛈️","der Regenschirm":"☂️","die Pfütze":"💦","die Bäckerei":"🏪","das Brötchen":"🥯","der Käse":"🧀","die Tüte":"🛍️","die Münze":"🪙"
+};
+function oneWord(w,index,noun){
+ const word=esc(w.word),icon=esc(w.icon||PICTURE_EMOJI[w.word]||(noun?'📚':'🔤'));
+ const forms=noun?[['第一格 Nominativ',w.nom||w.word],['第二格 Genitiv',w.gen],['第三格 Dativ',w.dat],['第四格 Akkusativ',w.acc]]:[['ich',w.forms?.[0]],['du',w.variants?.[1]?.join(' / ')||w.forms?.[1]],['er / sie / es',w.variants?.[2]?.join(' / ')||w.forms?.[2]],['wir',w.forms?.[3]],['ihr',w.forms?.[4]],['sie / Sie',w.forms?.[5]]];
+ const cols=forms.map(([key,value])=>'<div class="inflectionRow"><span>'+esc(key)+'</span><span class="formValue" lang="de">'+esc(value||'—')+'</span></div>').join('');
+ const plural=noun?'<p>複數： '+esc(w.plural||'—')+'</p>':'';
+ return '<section class="studyWord"><div class="wordTop"><span class="wordPicture" role="img" aria-label="'+word+'">'+icon+'</span><div class="wordIdentity"><strong>'+(index+1)+'. <span lang="de">'+word+'</span></strong><p>'+esc(w.meaning||'')+'</p>'+plural+'</div></div><div class="inflectionRows"><div class="inflectionRow heading"><span>'+(noun?'格位':'人稱')+'</span><span>完整形式</span></div>'+cols+'</div><p class="exampleSentence"><b>例句：</b> <span lang="de">'+esc(w.example||'')+'</span></p><p class="exampleTranslation">'+esc(w.zh||'')+'</p>'+(w.note?'<p class="studyNote">'+esc(w.note)+'</p>':'')+'</section>';
+}
+function studyContent(nouns,verbs){return '<div class="wordCollection"><h2>二、今日5個新名詞（Nomen）</h2>'+nouns.map((w,i)=>oneWord(w,i,true)).join('')+'<h2>三、今日5個新動詞（Verben）</h2>'+verbs.map((w,i)=>oneWord(w,i+5,false)).join('')+'</div>'}
+function showOriginal(e){
+ if(e.day===6){shell(e,'<h1>第'+e.u+'單元 · '+esc(e.title)+'</h1><p class="warning">原始檔僅保存此場考試的說明文字，沒有可還原的完整題目與答案；為避免出錯，暫不顯示虛構的互動試卷。</p><details><summary>查看原始考試說明</summary><div class="oldcourse">'+originalMarkdown(e.original.markdown)+'</div></details>','原始考試說明 · 無法還原原題');return}
+ const src=READABLE[e.u]?.lessons?.find(l=>l.day===e.day);
+ if(!src){shell(e,'<div class="warning">教材資料載入中或不可用，請重新整理。</div>','原始教材');return}
+ const nouns=src.words.filter(w=>w.order<=5),verbs=src.words.filter(w=>w.order>5);
+ const body='<h1>第'+e.u+'單元 · 第'+e.day+'天</h1><p>'+esc(e.date)+'</p>'+studyContent(nouns,verbs)+'<details style="margin-top:24px"><summary>查看當日原教材的補充文法與說明</summary><div class="oldcourse">'+originalMarkdown(e.original.markdown)+'</div></details>';
+ shell(e,body,'原始課程的逐詞閱讀版：圖片、完整四格／六人稱變位及例句，保留原始教材供核對。')
+}
+function nounTable(n){return oneWord(n,0,true)}
+function verbTable(v){return oneWord(v,5,false)}
+function vocabCards(ws,noun){return '<div class="wordCollection">'+ws.map((w,i)=>oneWord(w,i+(noun?0:5),noun)).join('')+'</div>'}
+function quizPart(lesson,kind){const qs=lesson[kind]||[];if(!qs.length)return '';const key=resultKey(lesson,kind);return '<h2>'+(kind==='review'?'昨日複習（100分）':'今日後測（100分）')+'</h2>'+quizHistory(key)+'<form id="q-'+kind+'">'+qs.map((q,i)=>'<div class="quizrow"><label>'+(i+1)+'. <span lang="de">'+esc(q.sentence)+'</span></label><div class="hint">提示：'+esc(q.hint)+'</div><input name="a'+i+'" required autocomplete="off" placeholder="填寫德語答案"><div id="r-'+kind+'-'+i+'"></div></div>').join('')+'<p><button class="primary" type="submit">提交並批改（自動保存）</button> <strong id="score-'+kind+'"></strong></p></form>'}
+function feedback(q,ok,a){return '<div class="result"><b class="'+(ok?'good':'bad')+'">'+(ok?'✓ 正確':'✗ 需訂正，已加入複習')+'</b><p>你的答案：'+esc(a||'（未填）')+' · 正確答案：'+esc(q.answer)+'</p><p lang="de">'+esc(q.sentence.replace('___',q.answer))+'</p><p>'+esc(q.zh||'')+'</p><small>'+esc(q.grammar||'')+'</small></div>'}
+function wireQuiz(lesson,kind){const qs=lesson[kind]||[];if(!qs.length)return;const form=document.getElementById('q-'+kind),key=resultKey(lesson,kind);bindQuizDraft(form,key);form.addEventListener('submit',ev=>{ev.preventDefault();const answers=qs.map((_,i)=>form.elements['a'+i].value);const res=recordAnswerSet(lesson,kind,qs,answers,20);qs.forEach((q,i)=>document.getElementById('r-'+kind+'-'+i).innerHTML=feedback(q,res.items[i].correct,answers[i]));document.getElementById('score-'+kind).textContent=res.score+'/100 · 已保存；可訂正後重考';form.insertAdjacentHTML('beforeend',quizHistory(key));})}
+function showExtra(e){const l=e.extra,quizzes={unit:5,day:'supp-'+l.id,date:l.date,review:l.review,post:l.post};let body='<h1>'+esc(l.title)+'</h1><p class="warning">這是你上傳的 12 月14日原版實際課程，與重新編排的第5單元第3、4天不同，兩份都保留，不互相覆蓋。</p>'+quizPart(quizzes,'review')+'<div class="oldcourse">'+originalMarkdown(l.markdown)+'</div>'+quizPart(quizzes,'post');shell(e,body,'原始 day503.js / day504.js · 保留原版課程及5題前後測');wireQuiz(quizzes,'review');wireQuiz(quizzes,'post')}
+function showPlanned(){const l=DEFERRED.lessons?.find(x=>x.theme==='早晨生活');if(!l){home();return}const e={u:5,date:l.plannedDate||'2026-12-21'};const n=l.nouns||[],v=l.verbs||[];const body='<h1>第五單元 · 第5課（待學預覽）</h1><p class="warning">這堂課預計下週學習，目前尚未學過，不計入已學40詞，也不計入考試。因「frühstücken」已在第4課學過，這裡只有9個不同的新詞；正式上課前會補足第10個並重新校對測驗。</p>'+studyContent(n,v)+'<p class="studyNote">正式發布及學習完成後，才會加入第五單元的正式進度。</p>';shell(e,body,'待學課程預覽 · 無測驗與成績紀錄')}
+function showModern(e){const l=e.modern;if(l.day===5&&l.theme!=='早晨生活'){main.innerHTML='<article><h2>課程版本不符</h2><p>第五單元第五課應為12月16日「早晨生活」，目前載入的資料不正確。請重新整理頁面。</p><button onclick="location.reload()">重新載入</button></article>';return}if(l.day===6){showExam(e);return}const source=l.originalId?(EXTRA.lessons||[]).find(x=>x.id===l.originalId):null;let supplement='';if(source){const md=source.markdown;const p=md.indexOf('## 文法');if(p>=0)supplement='<h2>當日原始文法與對話</h2><div class="oldcourse">'+originalMarkdown(md.slice(p))+'</div>';}const body='<h1>第'+e.u+'單元 · 第'+e.day+'天</h1><p>'+esc(l.theme)+'</p>'+quizPart(l,'review')+'<h2>5個名詞</h2>'+vocabCards(l.nouns,true)+'<h2>5個動詞</h2>'+vocabCards(l.verbs,false)+supplement+quizPart(l,'post');shell(e,body,'按實際學習紀錄整理 · 所有正確的第二格和動詞變化形式均保留。');wireQuiz(l,'review');wireQuiz(l,'post')}
+function showExam(e){const qs=e.modern.exam||[],l=e.modern,key=resultKey(l,'exam');let body='<h1>第'+e.u+'單元 · 50詞大考</h1><p>25題名詞＋25題動詞，每題2分，滿分100分。</p><div class="warning">可隨時離開，答案會暫存。提交後自動記錄成績與所有錯題。</div>'+quizHistory(key)+'<form id="finalExam">';for(let i=0;i<qs.length;i++){if(i===0)body+='<h2>第一部分：名詞</h2>';if(i===25)body+='<h2>第二部分：動詞</h2>';const q=qs[i];body+='<div class="quizrow"><label>'+(i+1)+'. <span lang="de">'+esc(q.sentence)+'</span></label><div class="hint">提示：'+esc(q.hint)+'</div><input name="exam'+i+'" required autocomplete="off" placeholder="填寫德語答案"><div id="er'+i+'"></div></div>'}body+='<p><button class="primary" type="submit">提交50題並批改（自動保存）</button> <strong id="examScore"></strong></p></form>';shell(e,body,'原版 Wortbox 版面 · 互動50詞大考');const form=document.getElementById('finalExam');bindQuizDraft(form,key);form.addEventListener('submit',ev=>{ev.preventDefault();const answers=qs.map((_,i)=>form.elements['exam'+i].value);const res=recordAnswerSet(l,'exam',qs,answers,2);qs.forEach((q,i)=>document.getElementById('er'+i).innerHTML=feedback(q,res.items[i].correct,answers[i]));document.getElementById('examScore').textContent=res.score+'/100 · 已記錄錯題，可再次重考';form.insertAdjacentHTML('beforeend',quizHistory(key));document.getElementById('examScore').scrollIntoView({block:'center',behavior:'smooth'})})}
+function review(){const items=mistakes();main.innerHTML='<nav><a class="back" href="#">← 學習櫃</a></nav><h1>需要再次鞏固的單字與錯題</h1><p>每次交卷後，所有答錯的題目會自動進來。重新填寫正確答案才能移出；不會直接顯示答案讓你跳過練習。</p>'+(items.length?'<article><p>目前 '+items.length+' 題待複習。</p>'+items.map((q,i)=>'<div class="quizrow"><label>'+(i+1)+'. <span lang="de">'+esc(q.sentence||'')+'</span></label><small>'+esc(q.date||'')+' · '+esc(q.source||'')+' · 提示：'+esc(q.hint||'')+'</small><form data-wrong="'+esc(q.id)+'"><input name="answer" required autocomplete="off" placeholder="重新填寫答案"><button type="submit">再次作答</button><div class="review-feedback"></div></form></div>').join('')+'</article>':'<article><p>目前沒有待複習的錯題。完成每日前測、後測或大考後，錯題會自動出現在這裡。</p></article>');for(const form of main.querySelectorAll('form[data-wrong]'))form.addEventListener('submit',ev=>{ev.preventDefault();const id=form.dataset.wrong,p=getStore(),q=p.wrong[id];if(!q){review();return}const answer=form.elements.answer.value.trim().normalize('NFC').replace(/\s+/g,' ');if(answer===q.answer){delete p.wrong[id];saveStore(p);review()}else{form.querySelector('.review-feedback').innerHTML='<div class="result bad">還不正確。請再試一次；題目會繼續保留。</div>'}});counts()}
+function render(){const hash=location.hash;if(hash==='#preview-5'){location.replace('#lesson-5-5');return}if(hash==='#review'){review();return}if(hash==='#records'){recordCenter();return}if(hash==='#voice'){configureVoice();return}const ex=hash.match(/^#extra-([a-z]+)$/);if(ex){const l=EXTRA.lessons.find(x=>x.id===ex[1]);if(l)showExtra({u:5,day:l.originalDay,date:l.date,extra:l});else home();return}const m=hash.match(/^#lesson-(\d+)-(\d+)$/);if(!m){home();return}const e=allEntries().find(x=>!x.extra&&x.u===Number(m[1])&&x.day===Number(m[2]));if(!e){home();return}if(e.original)showOriginal(e);else showModern(e)}
+function getJSON(path){return fetch(path+'?edition=20261217-final-'+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(path+': HTTP '+r.status);return r.json()})}
+async function init(){try{const paths=['data/lessons.json',...[1,2,3,4].map(i=>'data/original-unit-'+i+'.json'),'data/dec14-original.json',...[1,2,3,4].map(i=>'data/readable-unit-'+i+'.json'),'data/deferred-lessons.json'];const all=await Promise.all(paths.map(p=>getJSON(p)));DATA=all[0];for(let i=1;i<=4;i++){OLD[i]=all[i];READABLE[i]=all[i+5]}EXTRA=all[5];DEFERRED=all[10];render();attachSearch()}catch(err){main.innerHTML='<h1>無法載入課程</h1><p>'+esc(err.message)+'</p><p>請從 GitHub Pages 網址開啟 Wortbox，並重新整理網頁。</p>'}}
+window.addEventListener('hashchange',render);init();
+</script></html>
