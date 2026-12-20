@@ -1,8 +1,8 @@
 {
   "unit": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-20",
   "source": "data/original-unit-1.json",
-  "status": "保留全部正確詞形，包括罕見但有效的複數及第二格變體；非日常常用形式以括號或註解標示。保留完整例句與翻譯。",
+  "status": "詞形二次核對：維持原版逐詞格式，已根據 Duden 補齊確認可用的全部 -s/-es 第二格形式；只保留確定的變體。",
   "lessons": [
     {
       "unit": 1,
@@ -163,7 +163,7 @@
           "zh": "書放在桌子上。",
           "plural": "die Tische",
           "nom": "der Tisch",
-          "gen": "des Tisches",
+          "gen": "des Tisches / des Tischs",
           "dat": "dem Tisch",
           "acc": "den Tisch"
         },
@@ -332,7 +332,7 @@
           "zh": "椅子放在桌子旁邊。",
           "plural": "die Stühle",
           "nom": "der Stuhl",
-          "gen": "des Stuhls",
+          "gen": "des Stuhls / des Stuhles",
           "dat": "dem Stuhl",
           "acc": "den Stuhl"
         },
@@ -356,7 +356,7 @@
           "zh": "狗睡在沙發上。",
           "plural": "die Hunde",
           "nom": "der Hund",
-          "gen": "des Hundes",
+          "gen": "des Hundes / des Hunds",
           "dat": "dem Hund",
           "acc": "den Hund"
         },
@@ -611,7 +611,7 @@
           "zh": "今天是美好的一天。",
           "plural": "die Tage",
           "nom": "der Tag",
-          "gen": "des Tages",
+          "gen": "des Tages / des Tags",
           "dat": "dem Tag",
           "acc": "den Tag"
         },
