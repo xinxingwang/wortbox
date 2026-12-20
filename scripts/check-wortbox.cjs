@@ -63,15 +63,16 @@ for(const l of future.lessons){
  for(const w of [...l.nouns,...l.verbs]){need(!seen.has(w.word),where,'duplicate prior learned '+w.word);if(!seen.has(w.word))seen.set(w.word,where);}
  for(const q of [...l.review,...l.post])quiz(q,where);
 }
-const entries=recovered.groups.flatMap(g=>g.words),oldLearned=entries.filter(w=>w.status==='already-learned'),toLearn=entries.filter(w=>w.status==='to-learn');
-need(entries.length===46&&oldLearned.length===10&&toLearn.length===36,'legacy unit 5','46 restored, 10 duplicate, 36 pending expected');
-for(const w of oldLearned)need(seen.has(w.word),'legacy '+w.word,'marked already-learned but absent');
-for(const w of toLearn)need(!seen.has(w.word),'legacy '+w.word,'pending word already in learned or scheduled');
+const entries=recovered.groups.flatMap(g=>g.words),oldLearned=entries.filter(w=>w.status==='already-learned'),optional=entries.filter(w=>w.status==='optional-candidate');
+need(entries.length===46&&oldLearned.length===10&&optional.length===36,'optional vocabulary history','expected 46 archived, 10 previously learned, 36 optional');
+need(!('queue' in recovered)&&!('assignedUnit' in recovered),'optional vocabulary history','no mandatory batch queue or assigned unit allowed');
+for(const w of oldLearned)need(seen.has(w.word),'archive '+w.word,'marked already-learned but absent');
+for(const w of optional)need(!seen.has(w.word),'archive '+w.word,'optional word already in learned or scheduled');
 const index=fs.readFileSync(path.join(root,'index.html'),'utf8'),mirror=fs.readFileSync(path.join(root,'learn.html'),'utf8');
 for(const [name,html] of [['index.html',index],['learn.html',mirror]]){
  need(!/<table(?:\s|>)/i.test(html),name,'legacy visual tables forbidden');
  need(html.includes('function oneWord(')&&html.includes('id="wordSearch"'),name,'lesson layout or word search absent');
  need(html.includes('數位生活與溝通'),name,'actual Unit 5 day 5 theme missing');
 }
-console.log('Wortbox validation: 250 learned words; 20 scheduled words; 46 recovered original words; 50 current exam questions.');
+console.log('Wortbox validation: 250 learned words; 20 scheduled words; 46 historical optional/reference words; 50 current exam questions.');
 if(errors.length){console.error(errors.join('\n'));process.exitCode=1}else console.log('PASS: no structural errors under these automated rules. Human linguistic verification still required.');
