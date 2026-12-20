@@ -1,9 +1,9 @@
 {
   "updated": "2026-12-20",
-  "status": "未學課程封存；數位生活與溝通已恢復到第五單元12月16日，第五單元大考已同步更新。",
+  "status": "剩餘未學詞安排下一週2026年12月21日（早晨生活）及12月22日（運動與休閒）；不得算入已學進度，12月26日完成後才考第六單元，12月27日休息。",
   "lessons": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "unit": 6,
       "day": 1,
       "theme": "早晨生活",
@@ -124,52 +124,31 @@
           "example": "Mein Wecker klingelt jeden Morgen.",
           "zh": "我的鬧鐘每天早上響。",
           "icon": "🔔"
+        },
+        {
+          "word": "aufwachen",
+          "meaning": "醒來",
+          "forms": [
+            "wache auf",
+            "wachst auf",
+            "wacht auf",
+            "wachen auf",
+            "wacht auf",
+            "wachen auf"
+          ],
+          "example": "Ich wache jeden Morgen um sieben Uhr auf.",
+          "zh": "我每天早上七點醒來。",
+          "icon": "🌅"
         }
       ],
-      "review": [
-        {
-          "sentence": "Der Lehrer schreibt mit ___.",
-          "hint": "粉筆（單數、第三格）",
-          "answer": "der Kreide",
-          "zh": "老師用粉筆寫字。",
-          "grammar": "mit 搭配第三格。"
-        },
-        {
-          "sentence": "Du liest ___.",
-          "hint": "學習單（單數、第四格）",
-          "answer": "das Arbeitsblatt",
-          "zh": "你閱讀學習單。",
-          "grammar": "中性第四格 das。"
-        },
-        {
-          "sentence": "Wir ___ uns zwei Bücher aus.",
-          "hint": "借用",
-          "answer": "leihen",
-          "zh": "我們借兩本書。",
-          "grammar": "可分動詞 aus 在句尾。"
-        },
-        {
-          "sentence": "Du ___ die wichtigen Wörter.",
-          "hint": "標記",
-          "answer": "markierst",
-          "zh": "你標記重要的詞。",
-          "grammar": "du：markierst。"
-        },
-        {
-          "sentence": "Ihr ___ den Satz.",
-          "hint": "畫底線",
-          "answer": "unterstreicht",
-          "zh": "你們在句子下面畫底線。",
-          "grammar": "ihr：unterstreicht。"
-        }
-      ],
+      "review": [],
       "post": [
         {
           "sentence": "Ich brauche ___.",
-          "hint": "牙刷（單數、第四格）",
+          "hint": "牙刷（單數、第四格、定冠詞）",
           "answer": "die Zahnbürste",
-          "zh": "我需要牙刷。",
-          "grammar": "陰性第四格 die。"
+          "zh": "我需要那支牙刷。",
+          "grammar": "die Zahnbürste：陰性第四格。"
         },
         {
           "sentence": "Neben ___ steht ein Stuhl.",
@@ -208,11 +187,11 @@
       "duplicateSkipped": [
         "frühstücken（12月14日已在麵包店課學過，不能再算新詞）"
       ],
-      "status": "待學／未納入已學進度",
+      "status": "2026-12-21（週一）預定新單元第1課；10詞備妥，尚未發布為已學",
       "note": "9個不重複詞，第10個動詞須正式發課前新增並去重（frühstücken已學過）"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-22",
       "unit": 6,
       "day": 2,
       "theme": "運動與休閒",
@@ -353,38 +332,38 @@
       "review": [
         {
           "sentence": "Ich wasche meine Hände mit ___.",
-          "hint": "肥皂（單數、第三格）",
+          "hint": "肥皂（單數、第三格、定冠詞）",
           "answer": "der Seife",
           "zh": "我用肥皂洗手。",
-          "grammar": "mit 第三格。"
+          "grammar": "mit 後使用第三格。"
         },
         {
           "sentence": "Nach ___ gehe ich zur Schule.",
-          "hint": "早餐（單數、第三格）",
+          "hint": "早餐（單數、第三格、定冠詞）",
           "answer": "dem Frühstück",
           "zh": "早餐後我去學校。",
-          "grammar": "nach 第三格。"
+          "grammar": "nach 後使用第三格。"
         },
         {
           "sentence": "Du ___ deine Haare.",
-          "hint": "梳頭",
+          "hint": "梳頭（du，現在式）",
           "answer": "kämmst",
           "zh": "你梳頭髮。",
-          "grammar": "du：kämmst。"
-        },
-        {
-          "sentence": "Wir ___ jeden Morgen zusammen.",
-          "hint": "吃早餐",
-          "answer": "frühstücken",
-          "zh": "我們每天早晨一起吃早餐。",
-          "grammar": "wir 用原形。"
+          "grammar": "du kämmst。"
         },
         {
           "sentence": "Der Wecker ___ um sechs Uhr.",
-          "hint": "響鈴",
+          "hint": "響鈴（er/sie/es，現在式）",
           "answer": "klingelt",
           "zh": "鬧鐘六點響。",
-          "grammar": "第三人稱單數 -t。"
+          "grammar": "der Wecker klingelt。"
+        },
+        {
+          "sentence": "Ich ___ jeden Morgen früh auf.",
+          "hint": "醒來（ich，現在式，只填變位動詞）",
+          "answer": "wache",
+          "zh": "我每天早上很早醒來。",
+          "grammar": "aufwachen 可分動詞。"
         }
       ],
       "post": [
@@ -425,11 +404,11 @@
         }
       ],
       "originalDate": "2026-12-15",
-      "plannedDate": "2026-12-24",
+      "plannedDate": "2026-12-22",
       "originalDay": 4,
       "planned": true,
       "learned": false,
-      "status": "待學／未納入已學進度"
+      "status": "2026-12-22（週二）預定新單元第2課；未計入已學詞"
     }
   ],
   "priorExam": {
