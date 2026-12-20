@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17",
-  "version": 4,
+  "updated": "2026-12-20",
+  "version": 5,
   "lessons": [
     {
       "date": "2026-12-13",
@@ -830,151 +830,151 @@
       "date": "2026-12-16",
       "unit": 5,
       "day": 5,
-      "theme": "早晨生活",
-      "learned": false,
-      "status": "已發布，可立即學習；尚未提交成績",
+      "theme": "數位生活與溝通",
+      "learned": true,
+      "status": "12月16日原實際課程內容已恢復，練習和測驗可作答；實際分數以學生作答為準",
       "nouns": [
         {
-          "word": "die Zahnbürste",
-          "meaning": "牙刷",
-          "plural": "die Zahnbürsten",
-          "gen": "der Zahnbürste",
-          "dat": "der Zahnbürste",
-          "acc": "die Zahnbürste",
-          "example": "Ich brauche eine neue Zahnbürste.",
-          "zh": "我需要一支新牙刷。",
-          "icon": "🪥"
+          "word": "das Handy",
+          "meaning": "手機",
+          "plural": "die Handys",
+          "gen": "des Handys",
+          "dat": "dem Handy",
+          "acc": "das Handy",
+          "example": "Mein Handy liegt auf dem Tisch.",
+          "zh": "我的手機在桌上。",
+          "icon": "📱"
         },
         {
-          "word": "der Spiegel",
-          "meaning": "鏡子",
-          "plural": "die Spiegel",
-          "gen": "des Spiegels",
-          "dat": "dem Spiegel",
-          "acc": "den Spiegel",
-          "example": "Ich sehe mich im Spiegel.",
-          "zh": "我在鏡子裡看見自己。",
-          "icon": "🪞"
+          "word": "die Nachricht",
+          "meaning": "訊息",
+          "plural": "die Nachrichten",
+          "gen": "der Nachricht",
+          "dat": "der Nachricht",
+          "acc": "die Nachricht",
+          "example": "Ich bekomme eine Nachricht von meinem Freund.",
+          "zh": "我收到朋友的訊息。",
+          "icon": "💬"
         },
         {
-          "word": "der Wecker",
-          "meaning": "鬧鐘",
-          "plural": "die Wecker",
-          "gen": "des Weckers",
-          "dat": "dem Wecker",
-          "acc": "den Wecker",
-          "example": "Der Wecker klingelt um sieben Uhr.",
-          "zh": "鬧鐘七點響。",
-          "icon": "⏰"
+          "word": "die Tastatur",
+          "meaning": "鍵盤",
+          "plural": "die Tastaturen",
+          "gen": "der Tastatur",
+          "dat": "der Tastatur",
+          "acc": "die Tastatur",
+          "example": "Ich schreibe mit der Tastatur.",
+          "zh": "我用鍵盤打字。",
+          "icon": "⌨️"
         },
         {
-          "word": "die Seife",
-          "meaning": "肥皂",
-          "plural": "die Seifen",
-          "gen": "der Seife",
-          "dat": "der Seife",
-          "acc": "die Seife",
-          "example": "Ich wasche meine Hände mit Seife.",
-          "zh": "我用肥皂洗手。",
-          "icon": "🧼"
+          "word": "der Bildschirm",
+          "meaning": "螢幕",
+          "plural": "die Bildschirme",
+          "gen": "des Bildschirms",
+          "dat": "dem Bildschirm",
+          "acc": "den Bildschirm",
+          "example": "Auf dem Bildschirm sehe ich ein Bild.",
+          "zh": "我在螢幕上看見圖片。",
+          "icon": "🖥️"
         },
         {
-          "word": "das Frühstück",
-          "meaning": "早餐",
-          "plural": "die Frühstücke（少用）",
-          "gen": "des Frühstücks",
-          "dat": "dem Frühstück",
-          "acc": "das Frühstück",
-          "example": "Zum Frühstück esse ich Brot.",
-          "zh": "早餐我吃麵包。",
-          "icon": "🥐"
+          "word": "das Passwort",
+          "meaning": "密碼",
+          "plural": "die Passwörter",
+          "gen": "des Passworts",
+          "dat": "dem Passwort",
+          "acc": "das Passwort",
+          "example": "Ich vergesse mein Passwort nicht.",
+          "zh": "我不忘記密碼。",
+          "icon": "🔐"
         }
       ],
       "verbs": [
         {
-          "word": "aufstehen",
-          "meaning": "起床",
+          "word": "schicken",
+          "meaning": "發送",
           "forms": [
-            "stehe auf",
-            "stehst auf",
-            "steht auf",
-            "stehen auf",
-            "steht auf",
-            "stehen auf"
+            "schicke",
+            "schickst",
+            "schickt",
+            "schicken",
+            "schickt",
+            "schicken"
           ],
-          "example": "Ich stehe um sieben Uhr auf.",
-          "zh": "我七點起床。",
-          "icon": "🛏️"
+          "example": "Ich schicke dir ein Foto.",
+          "zh": "我傳照片給你。",
+          "icon": "📤"
         },
         {
-          "word": "duschen",
-          "meaning": "淋浴",
+          "word": "telefonieren",
+          "meaning": "打電話",
           "forms": [
-            "dusche",
-            "duschst",
-            "duscht",
-            "duschen",
-            "duscht",
-            "duschen"
+            "telefoniere",
+            "telefonierst",
+            "telefoniert",
+            "telefonieren",
+            "telefoniert",
+            "telefonieren"
           ],
-          "example": "Ich dusche am Morgen.",
-          "zh": "我早上洗澡。",
-          "icon": "🚿"
+          "example": "Ich telefoniere mit meinem Freund.",
+          "zh": "我和朋友通電話。",
+          "icon": "☎️"
         },
         {
-          "word": "kämmen",
-          "meaning": "梳頭",
+          "word": "tippen",
+          "meaning": "打字",
           "forms": [
-            "kämme",
-            "kämmst",
-            "kämmt",
-            "kämmen",
-            "kämmt",
-            "kämmen"
+            "tippe",
+            "tippst",
+            "tippt",
+            "tippen",
+            "tippt",
+            "tippen"
           ],
-          "example": "Ich kämme meine Haare.",
-          "zh": "我梳頭。",
-          "icon": "🪮"
+          "example": "Du tippst sehr schnell.",
+          "zh": "你打字很快。",
+          "icon": "👨‍💻"
         },
         {
-          "word": "klingeln",
-          "meaning": "響鈴",
+          "word": "speichern",
+          "meaning": "儲存",
           "forms": [
-            "klingele",
-            "klingelst",
-            "klingelt",
-            "klingeln",
-            "klingelt",
-            "klingeln"
+            "speichere",
+            "speicherst",
+            "speichert",
+            "speichern",
+            "speichert",
+            "speichern"
           ],
-          "example": "Mein Wecker klingelt jeden Morgen.",
-          "zh": "我的鬧鐘每天早上響。",
-          "icon": "🔔"
+          "example": "Ich speichere meine Hausaufgaben.",
+          "zh": "我儲存作業。",
+          "icon": "💾"
         },
         {
-          "word": "aufräumen",
-          "meaning": "整理、收拾（房間、物品）",
+          "word": "drucken",
+          "meaning": "列印",
           "forms": [
-            "räume auf",
-            "räumst auf",
-            "räumt auf",
-            "räumen auf",
-            "räumt auf",
-            "räumen auf"
+            "drucke",
+            "druckst",
+            "druckt",
+            "drucken",
+            "druckt",
+            "drucken"
           ],
-          "example": "Ich räume mein Zimmer auf.",
-          "zh": "我整理我的房間。",
-          "icon": "🧹"
+          "example": "Der Lehrer druckt das Arbeitsblatt.",
+          "zh": "老師列印學習單。",
+          "icon": "🖨️"
         }
       ],
       "review": [
         {
           "word": "der Käse",
           "sentence": "Ich esse das Brot mit ___.",
-          "hint": "起司（第三格；不加冠詞）",
+          "hint": "起司（第三格，不加冠詞）",
           "answer": "Käse",
           "zh": "我吃加起司的麵包。",
-          "grammar": "mit 後使用第三格；此處不使用冠詞。"
+          "grammar": "mit 後用第三格，此處不帶冠詞。"
         },
         {
           "word": "die Tüte",
@@ -986,7 +986,7 @@
         {
           "word": "backen",
           "sentence": "Mein Vater ___ heute Brot.",
-          "hint": "烘焙（er，現在式）",
+          "hint": "烤麵包（er，現在式）",
           "answer": "bäckt",
           "alternatives": [
             "backt"
@@ -998,7 +998,7 @@
           "sentence": "Du ___ ein Brötchen.",
           "hint": "選擇（du，現在式）",
           "answer": "wählst",
-          "zh": "你選了一個小圓麵包。"
+          "zh": "你挑選一個小圓麵包。"
         },
         {
           "word": "liefern",
@@ -1010,48 +1010,49 @@
       ],
       "post": [
         {
-          "word": "die Zahnbürste",
-          "sentence": "Ich brauche ___ zum Zähneputzen.",
-          "hint": "牙刷（第四格、不定冠詞）",
-          "answer": "eine Zahnbürste",
-          "zh": "我需要一支牙刷來刷牙。"
+          "sentence": "Ich suche ___.",
+          "hint": "手機（單數、第四格）",
+          "answer": "das Handy",
+          "zh": "我找手機。",
+          "grammar": "中性第四格 das。"
         },
         {
-          "word": "der Spiegel",
-          "sentence": "Ich schaue in ___.",
-          "hint": "鏡子（第四格、定冠詞）",
-          "answer": "den Spiegel",
-          "zh": "我照鏡子。"
+          "sentence": "Du liest ___.",
+          "hint": "訊息（單數、第四格）",
+          "answer": "die Nachricht",
+          "zh": "你閱讀訊息。",
+          "grammar": "陰性第四格 die。"
         },
         {
-          "word": "der Wecker",
-          "sentence": "___ klingelt um sieben Uhr.",
-          "hint": "鬧鐘（第一格、定冠詞）",
-          "answer": "Der Wecker",
-          "zh": "鬧鐘在七點鐘響。"
+          "sentence": "Die Buchstaben stehen auf ___.",
+          "hint": "鍵盤（單數、第三格）",
+          "answer": "der Tastatur",
+          "zh": "字母在鍵盤上。",
+          "grammar": "auf 表示位置第三格。"
         },
         {
-          "word": "aufstehen",
-          "sentence": "Ich ___ jeden Morgen um sieben Uhr auf.",
-          "hint": "起床（ich，現在式）",
-          "answer": "stehe",
-          "zh": "我每天早上七點起床。"
+          "sentence": "Du ___ mir eine Nachricht.",
+          "hint": "發送",
+          "answer": "schickst",
+          "zh": "你發給我一則訊息。",
+          "grammar": "du：schickst。"
         },
         {
-          "word": "aufräumen",
-          "sentence": "Du ___ dein Zimmer auf.",
-          "hint": "整理房間（du，現在式）",
-          "answer": "räumst",
-          "zh": "你整理房間。"
+          "sentence": "Mein Vater ___ jeden Abend mit Oma.",
+          "hint": "打電話",
+          "answer": "telefoniert",
+          "zh": "爸爸每天晚上和奶奶通話。",
+          "grammar": "第三人稱單數。"
         }
-      ]
+      ],
+      "source": "original-unit5-day5-digital"
     },
     {
       "date": "2026-12-17",
       "unit": 5,
       "day": 6,
       "theme": "第五單元50詞大考",
-      "status": "已發布，今日可作答",
+      "status": "12月17日大考：已按照真正的電子產品第5課更新50題；每個詞考1次。",
       "exam": [
         {
           "type": "noun",
@@ -1235,48 +1236,43 @@
         },
         {
           "type": "noun",
-          "word": "die Zahnbürste",
-          "sentence": "Ich putze meine Zähne mit ___.",
-          "hint": "牙刷（第三格（定冠詞））",
-          "answer": "der Zahnbürste",
-          "zh": "我用牙刷刷牙。",
-          "grammar": "第三格（定冠詞）"
+          "word": "das Handy",
+          "sentence": "Ich suche ___.",
+          "hint": "手機（單數、第四格）",
+          "answer": "das Handy",
+          "zh": "我在找手機。"
         },
         {
           "type": "noun",
-          "word": "der Spiegel",
-          "sentence": "Ich schaue in ___.",
-          "hint": "鏡子（第四格（定冠詞））",
-          "answer": "den Spiegel",
-          "zh": "我照鏡子。",
-          "grammar": "第四格（定冠詞）"
+          "word": "die Nachricht",
+          "sentence": "Ich lese ___.",
+          "hint": "訊息（單數、第四格）",
+          "answer": "die Nachricht",
+          "zh": "我閱讀訊息。"
         },
         {
           "type": "noun",
-          "word": "der Wecker",
-          "sentence": "___ klingelt um sieben Uhr.",
-          "hint": "鬧鐘（第一格）",
-          "answer": "Der Wecker",
-          "zh": "鬧鐘七點鐘響。",
-          "grammar": "第一格"
+          "word": "die Tastatur",
+          "sentence": "Ich schreibe auf ___.",
+          "hint": "鍵盤（單數、第三格）",
+          "answer": "der Tastatur",
+          "zh": "我在鍵盤上打字。"
         },
         {
           "type": "noun",
-          "word": "die Seife",
-          "sentence": "Ich wasche meine Hände mit ___.",
-          "hint": "肥皂（第三格（不加冠詞））",
-          "answer": "Seife",
-          "zh": "我用肥皂洗手。",
-          "grammar": "第三格（不加冠詞）"
+          "word": "der Bildschirm",
+          "sentence": "Ich sehe das Foto auf ___.",
+          "hint": "螢幕（單數、第三格）",
+          "answer": "dem Bildschirm",
+          "zh": "我在螢幕上看照片。"
         },
         {
           "type": "noun",
-          "word": "das Frühstück",
-          "sentence": "Nach ___ gehe ich zur Schule.",
-          "hint": "早餐（第三格）",
-          "answer": "dem Frühstück",
-          "zh": "早餐後我去學校。",
-          "grammar": "第三格"
+          "word": "das Passwort",
+          "sentence": "Ich habe ___ vergessen.",
+          "hint": "密碼（單數、第四格、定冠詞）",
+          "answer": "das Passwort",
+          "zh": "我忘記了密碼。"
         },
         {
           "type": "verb",
@@ -1462,48 +1458,43 @@
         },
         {
           "type": "verb",
-          "word": "aufstehen",
-          "sentence": "Ich ___ jeden Morgen um sieben Uhr auf.",
-          "hint": "起床（ich，現在式）",
-          "answer": "stehe",
-          "alternatives": [],
-          "zh": "我每天早上七點起床。"
+          "word": "schicken",
+          "sentence": "Ich ___ dir ein Foto.",
+          "hint": "發送（ich，現在式）",
+          "answer": "schicke",
+          "zh": "我傳一張照片給你。"
         },
         {
           "type": "verb",
-          "word": "duschen",
-          "sentence": "Er ___ jeden Morgen.",
-          "hint": "淋浴（er/sie/es，現在式）",
-          "answer": "duscht",
-          "alternatives": [],
-          "zh": "他每天早上洗澡。"
+          "word": "telefonieren",
+          "sentence": "Er ___ mit seiner Oma.",
+          "hint": "打電話（er，現在式）",
+          "answer": "telefoniert",
+          "zh": "他和奶奶通電話。"
         },
         {
           "type": "verb",
-          "word": "kämmen",
-          "sentence": "Du ___ deine Haare.",
-          "hint": "梳頭（du，現在式）",
-          "answer": "kämmst",
-          "alternatives": [],
-          "zh": "你梳頭髮。"
+          "word": "tippen",
+          "sentence": "Du ___ sehr schnell.",
+          "hint": "打字（du，現在式）",
+          "answer": "tippst",
+          "zh": "你打字很快。"
         },
         {
           "type": "verb",
-          "word": "klingeln",
-          "sentence": "Der Wecker ___ um sechs Uhr.",
-          "hint": "響鈴（er/sie/es，現在式）",
-          "answer": "klingelt",
-          "alternatives": [],
-          "zh": "鬧鐘六點鐘響。"
+          "word": "speichern",
+          "sentence": "Wir ___ die Datei.",
+          "hint": "儲存（wir，現在式）",
+          "answer": "speichern",
+          "zh": "我們儲存檔案。"
         },
         {
           "type": "verb",
-          "word": "aufräumen",
-          "sentence": "Wir ___ das Zimmer auf.",
-          "hint": "整理、收拾（房間、物品）（wir，現在式）",
-          "answer": "räumen",
-          "alternatives": [],
-          "zh": "我們整理房間。"
+          "word": "drucken",
+          "sentence": "Der Lehrer ___ das Arbeitsblatt.",
+          "hint": "列印（er，現在式）",
+          "answer": "druckt",
+          "zh": "老師列印學習單。"
         }
       ],
       "nouns": [],
@@ -1512,5 +1503,5 @@
       "post": []
     }
   ],
-  "status": "第5單元第5課正式日期12月16日，現可學習；12月17日50詞大考；12月18日固定休息。課程發布不代表學生已作答。"
+  "status": "第五單元第5課正式12月16日：數位生活與溝通（電子產品），並非早晨生活；12月17日大考50題；12月18日休息。"
 }
