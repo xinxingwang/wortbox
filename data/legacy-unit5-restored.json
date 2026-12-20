@@ -1,8 +1,8 @@
 {
-  "title": "第六單元 · 從重置前舊版找回的詞彙",
+  "title": "歷史備查：重置前詞彙（非獨立課程）",
   "updated": "2026-12-20",
   "source": "2026年12月10日至13日舊版原始推送記錄＋第4課校正版；當時於第4天後作廢重置，未找到舊版第5天新詞推送，不能捏造",
-  "status": "歸屬第六單元後續待學區；原始舊版第五單元詞表共46詞，其中10詞在第1至4單元已學過、其餘36詞待學。不可在新版第五單元顯示或計分。",
+  "status": "只作為後續各單元選詞的可選來源；無固定排課、不可集中補學或獨立顯示。依日常高頻度自然穿插，且不得與已學或已排課詞彙重複。",
   "groups": [
     {
       "day": "2026-12-10",
@@ -25,12 +25,12 @@
         {
           "word": "die Gitarre",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "das Schachspiel",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "das Schwimmbad",
@@ -40,22 +40,22 @@
         {
           "word": "die Kamera",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "das Puzzle",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "fotografieren",
           "type": "verb",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "sammeln",
           "type": "verb",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "üben",
@@ -65,7 +65,7 @@
         {
           "word": "basteln",
           "type": "verb",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "klettern",
@@ -95,47 +95,47 @@
         {
           "word": "der Schmetterling",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "die Wiese",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "die Blume",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "das Eichhörnchen",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "der Teich",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "beobachten",
           "type": "verb",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "füttern",
           "type": "verb",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "wachsen",
           "type": "verb",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "riechen",
           "type": "verb",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "gießen",
@@ -165,52 +165,52 @@
         {
           "word": "der Koffer",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "das Hotel",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "der Reisepass",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "das Flugzeug",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "der Strand",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "buchen",
           "type": "verb",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "landen",
           "type": "verb",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "reisen",
           "type": "verb",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "ankommen",
           "type": "verb",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "besichtigen",
           "type": "verb",
-          "status": "to-learn"
+          "status": "optional-candidate"
         }
       ]
     },
@@ -235,7 +235,7 @@
         {
           "word": "die Pfanne",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "der Löffel",
@@ -245,12 +245,12 @@
         {
           "word": "die Schüssel",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "das Schneidebrett",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "die Zwiebel",
@@ -265,7 +265,7 @@
         {
           "word": "braten",
           "type": "verb",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "schälen",
@@ -301,115 +301,40 @@
         {
           "word": "der Topf",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "der Herd",
           "type": "noun",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "mischen",
           "type": "verb",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "würzen",
           "type": "verb",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "servieren",
           "type": "verb",
-          "status": "to-learn"
+          "status": "optional-candidate"
         },
         {
           "word": "aufwärmen",
           "type": "verb",
-          "status": "to-learn"
+          "status": "optional-candidate"
         }
       ]
-    }
-  ],
-  "queue": [
-    {
-      "batch": 1,
-      "nouns": [
-        "die Gitarre",
-        "das Schachspiel",
-        "die Kamera",
-        "das Puzzle",
-        "der Schmetterling"
-      ],
-      "verbs": [
-        "fotografieren",
-        "sammeln",
-        "basteln",
-        "beobachten",
-        "füttern"
-      ],
-      "count": 10,
-      "note": "尚未正式編成新課；不足5名詞＋5動詞的日子須補充全新高頻詞，核對完整文法後才正式發布"
-    },
-    {
-      "batch": 2,
-      "nouns": [
-        "die Wiese",
-        "die Blume",
-        "das Eichhörnchen",
-        "der Teich",
-        "der Koffer"
-      ],
-      "verbs": [
-        "wachsen",
-        "riechen",
-        "buchen",
-        "landen",
-        "reisen"
-      ],
-      "count": 10,
-      "note": "尚未正式編成新課；不足5名詞＋5動詞的日子須補充全新高頻詞，核對完整文法後才正式發布"
-    },
-    {
-      "batch": 3,
-      "nouns": [
-        "das Hotel",
-        "der Reisepass",
-        "das Flugzeug",
-        "der Strand",
-        "die Pfanne"
-      ],
-      "verbs": [
-        "ankommen",
-        "besichtigen",
-        "braten",
-        "mischen",
-        "würzen"
-      ],
-      "count": 10,
-      "note": "尚未正式編成新課；不足5名詞＋5動詞的日子須補充全新高頻詞，核對完整文法後才正式發布"
-    },
-    {
-      "batch": 4,
-      "nouns": [
-        "die Schüssel",
-        "das Schneidebrett",
-        "der Topf",
-        "der Herd"
-      ],
-      "verbs": [
-        "servieren",
-        "aufwärmen"
-      ],
-      "count": 6,
-      "note": "尚未正式編成新課；不足5名詞＋5動詞的日子須補充全新高頻詞，核對完整文法後才正式發布"
     }
   ],
   "counts": {
     "total": 46,
     "alreadyLearned": 10,
-    "toLearn": 36
+    "optionalCandidates": 36
   },
-  "assignedUnit": 6,
-  "sourceUnit": 5
+  "oldSourceUnit": 5
 }
