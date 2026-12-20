@@ -1,8 +1,8 @@
 {
   "unit": 2,
-  "updated": "2026-12-17",
+  "updated": "2026-12-20",
   "source": "data/original-unit-2.json",
-  "status": "保留全部正確詞形，包括罕見但有效的複數及第二格變體；非日常常用形式以括號或註解標示。保留完整例句與翻譯。",
+  "status": "詞形二次核對：維持原版逐詞格式，已根據 Duden 補齊確認可用的全部 -s/-es 第二格形式；只保留確定的變體。",
   "lessons": [
     {
       "unit": 2,
@@ -42,7 +42,7 @@
           "zh": "我的哥哥或弟弟有一輛新的腳踏車。",
           "plural": "die Fahrräder",
           "nom": "das Fahrrad",
-          "gen": "des Fahrrads",
+          "gen": "des Fahrrads / des Fahrrades",
           "dat": "dem Fahrrad",
           "acc": "das Fahrrad"
         },
@@ -66,7 +66,7 @@
           "zh": "練習簿放在桌子上。",
           "plural": "die Hefte",
           "nom": "das Heft",
-          "gen": "des Heftes",
+          "gen": "des Heftes / des Hefts",
           "dat": "dem Heft",
           "acc": "das Heft"
         },
@@ -176,7 +176,7 @@
           "zh": "我爸爸買新鮮的麵包。",
           "plural": "die Brote（不同麵包或整條麵包）",
           "nom": "das Brot",
-          "gen": "des Brotes",
+          "gen": "des Brotes / des Brots",
           "dat": "dem Brot",
           "acc": "das Brot"
         },
@@ -321,7 +321,7 @@
           "zh": "包包在櫃子裡。",
           "plural": "die Schränke",
           "nom": "der Schrank",
-          "gen": "des Schrankes",
+          "gen": "des Schranks / des Schrankes",
           "dat": "dem Schrank",
           "acc": "den Schrank"
         },
