@@ -1,0 +1,413 @@
+{
+  "title": "重置前第五單元原始詞彙恢復區",
+  "updated": "2026-12-20",
+  "source": "2026年12月10日至13日舊版原始推送記錄＋第4課校正版；當時於第4天後作廢重置，未找到舊版第5天新詞推送，不能捏造",
+  "status": "已恢復並加入後續課程待學池；不得算已學、不得納入第5單元12/17原考試",
+  "groups": [
+    {
+      "day": "2026-12-10",
+      "title": "樂器、娛樂與興趣",
+      "nouns": [
+        "die Gitarre",
+        "das Schachspiel",
+        "das Schwimmbad",
+        "die Kamera",
+        "das Puzzle"
+      ],
+      "verbs": [
+        "fotografieren",
+        "sammeln",
+        "üben",
+        "basteln",
+        "klettern"
+      ],
+      "words": [
+        {
+          "word": "die Gitarre",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "das Schachspiel",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "das Schwimmbad",
+          "type": "noun",
+          "status": "already-learned"
+        },
+        {
+          "word": "die Kamera",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "das Puzzle",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "fotografieren",
+          "type": "verb",
+          "status": "to-learn"
+        },
+        {
+          "word": "sammeln",
+          "type": "verb",
+          "status": "to-learn"
+        },
+        {
+          "word": "üben",
+          "type": "verb",
+          "status": "already-learned"
+        },
+        {
+          "word": "basteln",
+          "type": "verb",
+          "status": "to-learn"
+        },
+        {
+          "word": "klettern",
+          "type": "verb",
+          "status": "already-learned"
+        }
+      ]
+    },
+    {
+      "day": "2026-12-11",
+      "title": "自然與動物",
+      "nouns": [
+        "der Schmetterling",
+        "die Wiese",
+        "die Blume",
+        "das Eichhörnchen",
+        "der Teich"
+      ],
+      "verbs": [
+        "beobachten",
+        "füttern",
+        "wachsen",
+        "riechen",
+        "gießen"
+      ],
+      "words": [
+        {
+          "word": "der Schmetterling",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "die Wiese",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "die Blume",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "das Eichhörnchen",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "der Teich",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "beobachten",
+          "type": "verb",
+          "status": "to-learn"
+        },
+        {
+          "word": "füttern",
+          "type": "verb",
+          "status": "to-learn"
+        },
+        {
+          "word": "wachsen",
+          "type": "verb",
+          "status": "to-learn"
+        },
+        {
+          "word": "riechen",
+          "type": "verb",
+          "status": "to-learn"
+        },
+        {
+          "word": "gießen",
+          "type": "verb",
+          "status": "already-learned"
+        }
+      ]
+    },
+    {
+      "day": "2026-12-12",
+      "title": "旅行",
+      "nouns": [
+        "der Koffer",
+        "das Hotel",
+        "der Reisepass",
+        "das Flugzeug",
+        "der Strand"
+      ],
+      "verbs": [
+        "buchen",
+        "landen",
+        "reisen",
+        "ankommen",
+        "besichtigen"
+      ],
+      "words": [
+        {
+          "word": "der Koffer",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "das Hotel",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "der Reisepass",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "das Flugzeug",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "der Strand",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "buchen",
+          "type": "verb",
+          "status": "to-learn"
+        },
+        {
+          "word": "landen",
+          "type": "verb",
+          "status": "to-learn"
+        },
+        {
+          "word": "reisen",
+          "type": "verb",
+          "status": "to-learn"
+        },
+        {
+          "word": "ankommen",
+          "type": "verb",
+          "status": "to-learn"
+        },
+        {
+          "word": "besichtigen",
+          "type": "verb",
+          "status": "to-learn"
+        }
+      ]
+    },
+    {
+      "day": "2026-12-13",
+      "title": "廚房與料理（舊版第4課）",
+      "nouns": [
+        "die Pfanne",
+        "der Löffel",
+        "die Schüssel",
+        "das Schneidebrett",
+        "die Zwiebel"
+      ],
+      "verbs": [
+        "schneiden",
+        "braten",
+        "schälen",
+        "rühren",
+        "probieren"
+      ],
+      "words": [
+        {
+          "word": "die Pfanne",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "der Löffel",
+          "type": "noun",
+          "status": "already-learned"
+        },
+        {
+          "word": "die Schüssel",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "das Schneidebrett",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "die Zwiebel",
+          "type": "noun",
+          "status": "already-learned"
+        },
+        {
+          "word": "schneiden",
+          "type": "verb",
+          "status": "already-learned"
+        },
+        {
+          "word": "braten",
+          "type": "verb",
+          "status": "to-learn"
+        },
+        {
+          "word": "schälen",
+          "type": "verb",
+          "status": "already-learned"
+        },
+        {
+          "word": "rühren",
+          "type": "verb",
+          "status": "already-learned"
+        },
+        {
+          "word": "probieren",
+          "type": "verb",
+          "status": "already-learned"
+        }
+      ]
+    },
+    {
+      "day": "2026-12-13-correction",
+      "title": "第4課修正版補充詞",
+      "nouns": [
+        "der Topf",
+        "der Herd"
+      ],
+      "verbs": [
+        "mischen",
+        "würzen",
+        "servieren",
+        "aufwärmen"
+      ],
+      "words": [
+        {
+          "word": "der Topf",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "der Herd",
+          "type": "noun",
+          "status": "to-learn"
+        },
+        {
+          "word": "mischen",
+          "type": "verb",
+          "status": "to-learn"
+        },
+        {
+          "word": "würzen",
+          "type": "verb",
+          "status": "to-learn"
+        },
+        {
+          "word": "servieren",
+          "type": "verb",
+          "status": "to-learn"
+        },
+        {
+          "word": "aufwärmen",
+          "type": "verb",
+          "status": "to-learn"
+        }
+      ]
+    }
+  ],
+  "queue": [
+    {
+      "batch": 1,
+      "nouns": [
+        "die Gitarre",
+        "das Schachspiel",
+        "die Kamera",
+        "das Puzzle",
+        "der Schmetterling"
+      ],
+      "verbs": [
+        "fotografieren",
+        "sammeln",
+        "basteln",
+        "beobachten",
+        "füttern"
+      ],
+      "count": 10,
+      "note": "尚未正式編成新課；不足5名詞＋5動詞的日子須補充全新高頻詞，核對完整文法後才正式發布"
+    },
+    {
+      "batch": 2,
+      "nouns": [
+        "die Wiese",
+        "die Blume",
+        "das Eichhörnchen",
+        "der Teich",
+        "der Koffer"
+      ],
+      "verbs": [
+        "wachsen",
+        "riechen",
+        "buchen",
+        "landen",
+        "reisen"
+      ],
+      "count": 10,
+      "note": "尚未正式編成新課；不足5名詞＋5動詞的日子須補充全新高頻詞，核對完整文法後才正式發布"
+    },
+    {
+      "batch": 3,
+      "nouns": [
+        "das Hotel",
+        "der Reisepass",
+        "das Flugzeug",
+        "der Strand",
+        "die Pfanne"
+      ],
+      "verbs": [
+        "ankommen",
+        "besichtigen",
+        "braten",
+        "mischen",
+        "würzen"
+      ],
+      "count": 10,
+      "note": "尚未正式編成新課；不足5名詞＋5動詞的日子須補充全新高頻詞，核對完整文法後才正式發布"
+    },
+    {
+      "batch": 4,
+      "nouns": [
+        "die Schüssel",
+        "das Schneidebrett",
+        "der Topf",
+        "der Herd"
+      ],
+      "verbs": [
+        "servieren",
+        "aufwärmen"
+      ],
+      "count": 6,
+      "note": "尚未正式編成新課；不足5名詞＋5動詞的日子須補充全新高頻詞，核對完整文法後才正式發布"
+    }
+  ],
+  "counts": {
+    "total": 46,
+    "alreadyLearned": 10,
+    "toLearn": 36
+  }
+}
