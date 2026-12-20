@@ -1,0 +1,27 @@
+name: Wortbox curriculum quality check
+on:
+  push:
+    paths:
+      - 'data/**'
+      - 'index.html'
+      - 'learn.html'
+      - 'scripts/check-wortbox.cjs'
+      - '.github/workflows/wortbox-audit.yml'
+  pull_request:
+    paths:
+      - 'data/**'
+      - 'index.html'
+      - 'learn.html'
+      - 'scripts/check-wortbox.cjs'
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate Wortbox data and exam alignment
+        run: node scripts/check-wortbox.cjs
