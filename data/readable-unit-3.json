@@ -1,8 +1,8 @@
 {
   "unit": 3,
-  "updated": "2026-12-17",
+  "updated": "2026-12-20",
   "source": "data/original-unit-3.json",
-  "status": "保留全部正確詞形，包括罕見但有效的複數及第二格變體；非日常常用形式以括號或註解標示。保留完整例句與翻譯。",
+  "status": "詞形二次核對：維持原版逐詞格式，已根據 Duden 補齊確認可用的全部 -s/-es 第二格形式；只保留確定的變體。",
   "lessons": [
     {
       "unit": 3,
@@ -187,7 +187,7 @@
           "zh": "我們今天去游泳館。",
           "plural": "die Schwimmbäder",
           "nom": "das Schwimmbad",
-          "gen": "des Schwimmbades",
+          "gen": "des Schwimmbades / des Schwimmbads",
           "dat": "dem Schwimmbad",
           "acc": "das Schwimmbad"
         },
@@ -309,7 +309,7 @@
           "zh": "我媽媽在超級市場買麵包。",
           "plural": "die Supermärkte",
           "nom": "der Supermarkt",
-          "gen": "des Supermarkts",
+          "gen": "des Supermarkts / des Supermarktes",
           "dat": "dem Supermarkt",
           "acc": "den Supermarkt"
         },
@@ -333,7 +333,7 @@
           "zh": "我們搭車去火車站。",
           "plural": "die Bahnhöfe",
           "nom": "der Bahnhof",
-          "gen": "des Bahnhofs",
+          "gen": "des Bahnhofs / des Bahnhofes",
           "dat": "dem Bahnhof",
           "acc": "den Bahnhof"
         },
@@ -454,7 +454,7 @@
           "zh": "我的頭很痛。",
           "plural": "die Köpfe",
           "nom": "der Kopf",
-          "gen": "des Kopfes",
+          "gen": "des Kopfes / des Kopfs",
           "dat": "dem Kopf",
           "acc": "den Kopf"
         },
@@ -599,7 +599,7 @@
           "zh": "我們穿過森林。",
           "plural": "die Wälder",
           "nom": "der Wald",
-          "gen": "des Waldes",
+          "gen": "des Waldes / des Walds",
           "dat": "dem Wald",
           "acc": "den Wald"
         },
@@ -623,7 +623,7 @@
           "zh": "山上有積雪。",
           "plural": "die Berge",
           "nom": "der Berg",
-          "gen": "des Berges",
+          "gen": "des Berges / des Bergs",
           "dat": "dem Berg",
           "acc": "den Berg"
         },
